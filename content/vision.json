@@ -1,0 +1,31 @@
+{
+  "published": false,
+  "holding": {
+    "heading": {
+      "ne": "काठमाडौंका लागि भिजन",
+      "en": "Vision for Kathmandu",
+      "translation_needs_review": true
+    },
+    "message": {
+      "ne": "हाम्रो काठमाडौं योजना तयार हुँदैछ। तपाईंको वडामा के फेरिनुपर्छ, हामीलाई भन्नुहोस्।",
+      "en": "Our plan for Kathmandu is being prepared. Tell us what needs to change in your ward.",
+      "translation_needs_review": true
+    },
+    "wards_label": {
+      "ne": "काठमाडौं महानगरपालिकाका ३२ वडा — आफ्नो वडा छान्नुहोस्",
+      "en": "Kathmandu Metropolitan City · 32 Wards — choose your ward",
+      "translation_needs_review": true
+    },
+    "wards_hint": {
+      "ne": "वडा नं. १ देखि ३२ मध्ये कुनै वडा छानी समस्या वा सुझाव पठाउनुहोस्।",
+      "en": "Select a ward from 1 to 32 to share a local issue or priority.",
+      "translation_needs_review": true
+    },
+    "cta": {
+      "ne": "वडागत सुझाव दिनुहोस्",
+      "en": "Share your ward priority",
+      "translation_needs_review": true
+    }
+  },
+  "themes": []
+}

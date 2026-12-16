@@ -1,0 +1,62 @@
+{
+  "lang": "en",
+  "site_name": "Sumana Shrestha",
+  "title_home": "Sumana Shrestha for Mayor of Kathmandu | सुमना श्रेष्ठ",
+  "description_home": "Meet Sumana Shrestha, see her public record and take part in her campaign for Mayor of Kathmandu.",
+  "skip_to_content": "Skip to main content",
+  "preview_banner": "Preview build — includes unverified items (hidden in production build)",
+  "unverified_badge": "Unverified",
+  "nav": [
+    { "key": "about", "label": "About", "href": "/en/about/" },
+    { "key": "vision", "label": "Vision", "href": "/en/vision/" },
+    { "key": "work", "label": "Her Work", "href": "/en/work/" },
+    { "key": "news", "label": "News & Media", "href": "/en/news/" },
+    { "key": "events", "label": "Events", "href": "/en/events/" }
+  ],
+  "cta_join": { "label": "Get Involved", "href": "/en/get-involved/" },
+  "lang_switch": { "label": "नेपाली", "aria": "नेपालीमा हेर्नुहोस्", "href": "/" },
+  "menu_open": "Open navigation menu",
+  "menu_close": "Close navigation menu",
+  "hero_primary": { "label": "Explore the Vision", "href": "/en/vision/" },
+  "hero_secondary": { "label": "Explore Her Work", "href": "/en/work/" },
+  "story_link": { "label": "Read her full story", "href": "/en/about/" },
+  "work_section": {
+    "heading": "Her Public Record",
+    "lead": "Documented work across civic campaigns, Federal Parliament, and the Education Ministry — parliamentary proposals are labelled separately from city pledges.",
+    "all_link": "View all work",
+    "source_label": "Source",
+    "categories": {
+      "civic": "Civic",
+      "ministry": "Ministry",
+      "parliament": "Parliament",
+      "initiatives": "Initiatives"
+    },
+    "statuses": {
+      "Done": "Done",
+      "Initiated": "Initiated",
+      "Raised": "Raised",
+      "Proposed": "Proposed"
+    }
+  },
+  "news_section": {
+    "heading": "News & Writing",
+    "all_link": "All news & media",
+    "source_label": "Read source"
+  },
+  "join_band": {
+    "heading": "Take part in Kathmandu's campaign",
+    "body": "Kathmandu changes when its residents take part. Give some time, share a skill, or tell us about a problem in your ward.",
+    "button": "Get Involved"
+  },
+  "footer": {
+    "tagline": "Sumana Shrestha, candidate for Mayor of Kathmandu Metropolitan City.",
+    "nav_heading": "Pages",
+    "connect_heading": "Connect",
+    "contact_label": "Contact",
+    "contact_href": "/en/contact/",
+    "privacy_label": "Privacy Policy (draft)",
+    "privacy_href": "/en/privacy/",
+    "copyright": "© 2026 [Campaign legal name pending]",
+    "pending_note": "Campaign office address, phone and official email will be added once confirmed."
+  }
+}

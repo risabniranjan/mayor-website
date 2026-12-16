@@ -1,0 +1,43 @@
+{
+  "items": [
+    {
+      "id": "singha-durbar-portrait",
+      "src": "/assets/images/sumana-singhadurbar.webp",
+      "category": "Portrait",
+      "caption_ne": "सिंहदरबार अगाडि सुमना श्रेष्ठ (प्रकाशनअघि मूल तस्वीर र अनुमति पुष्टि बाँकी)",
+      "caption_en": "Sumana Shrestha at Singha Durbar (provisional caption; original file & permission to confirm)",
+      "alt_ne": "सिंहदरबार अगाडि सुमना श्रेष्ठको तस्वीर",
+      "alt_en": "Sumana Shrestha at Singha Durbar",
+      "date": "2024",
+      "credit": "sumanashrestha.com.np (to confirm)",
+      "permission": false,
+      "verified": false
+    },
+    {
+      "id": "education-ministry-desk",
+      "src": "/assets/images/sumana-ed-ministry.webp",
+      "category": "Public appearances",
+      "caption_ne": "शिक्षा, विज्ञान तथा प्रविधि मन्त्रालय कार्यकाल (प्रोभिजनल)",
+      "caption_en": "Sumana Shrestha, education ministry period (provisional)",
+      "alt_ne": "शिक्षा मन्त्रालयको कार्यकक्षमा सुमना श्रेष्ठ",
+      "alt_en": "Sumana Shrestha, education ministry period",
+      "date": "2024",
+      "credit": "sumanashrestha.com.np (to confirm)",
+      "permission": false,
+      "verified": false
+    },
+    {
+      "id": "parliament-podium",
+      "src": "/assets/images/sumana-dash2.webp",
+      "category": "Public appearances",
+      "caption_ne": "प्रतिनिधिसभाको रोस्टममा सुमना श्रेष्ठ (प्रोभिजनल)",
+      "caption_en": "Sumana Shrestha, parliamentary work (provisional)",
+      "alt_ne": "संसद्‍मा बोल्दै सुमना श्रेष्ठ",
+      "alt_en": "Sumana Shrestha speaking in Parliament",
+      "date": "2023",
+      "credit": "onlinekhabar.com / sumanashrestha.com.np (to confirm)",
+      "permission": false,
+      "verified": false
+    }
+  ]
+}

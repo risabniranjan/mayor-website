@@ -1,0 +1,14 @@
+{
+  "empty_state": {
+    "heading": {
+      "ne": "कार्यक्रमहरू",
+      "en": "Events"
+    },
+    "message": {
+      "ne": "हालसम्म कुनै कार्यक्रम घोषणा गरिएको छैन। आगामी भेटघाट र समुदायिक संवादको जानकारीका लागि आधिकारिक सामाजिक सञ्जालमा जोडिनुहोस्।",
+      "en": "No events announced yet. Follow our official channels for upcoming community conversations and ward visits.",
+      "translation_needs_review": true
+    }
+  },
+  "events": []
+}

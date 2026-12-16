@@ -1,0 +1,104 @@
+{
+  "items": [
+    {
+      "id": "candidacy-announcement-2026",
+      "type": "announcement",
+      "lead": true,
+      "date": "2026-11-18",
+      "date_label": { "ne": "२ मंसिर २०८३ (१८ नोभेम्बर २०२६)", "en": "18 November 2026" },
+      "outlet": { "ne": "घोषणा · फेसबुक र समाचार कभरेज", "en": "Announcement · Public statement" },
+      "title": {
+        "ne": "सुमना श्रेष्ठद्वारा काठमाडौं महानगरपालिकाको मेयर पदमा उम्मेदवारी घोषणा",
+        "en": "Sumana Shrestha announces candidacy for Mayor of Kathmandu",
+        "translation_needs_review": false
+      },
+      "summary": {
+        "ne": "सामाजिक सञ्जालमार्फत उनले आफ्नो जीवन र कर्मबाट आर्जन गरेको ज्ञान, सीप, अनुभव र विज्ञता अब काठमाडौंको समृद्धि, सुशासन र रूपान्तरणका लागि समर्पित गर्ने उल्लेख गर्दै आगामी स्थानीय निर्वाचनमा काठमाडौं महानगरपालिकाको मेयर पदमा उम्मेदवारी दिने घोषणा गरिन्।",
+        "en": "In a public Facebook post, she stated that the knowledge, skills and experience gained through her life and work are now dedicated to Kathmandu's prosperity, good governance and transformation, declaring her candidacy for the coming local elections.",
+        "translation_needs_review": false
+      },
+      "source": "https://kathmandupost.com/national/2026/11/18/ex-minister-sumana-shrestha-announces-bid-for-kathmandu-mayor",
+      "verified": true
+    },
+    {
+      "id": "op-ed-citizens-debate-2026",
+      "type": "article",
+      "lead": false,
+      "date": "2026-11-10",
+      "date_label": { "ne": "१० नोभेम्बर २०२६", "en": "10 November 2026" },
+      "outlet": { "ne": "अनलाइनखबर", "en": "OnlineKhabar" },
+      "title": {
+        "ne": "देश बदल्ने बहसमा नागरिक किन हराइरहेका छन् ?",
+        "en": "Why are citizens getting lost in the debate about changing the country?",
+        "translation_needs_review": true
+      },
+      "summary": {
+        "ne": "राज्य वा सरकारले मात्रै देश फेर्न सक्छ भन्ने एकाङ्गी सोचबाट मुक्त भई नागरिकको जनजीविका र आकांक्षामा बहस केन्द्रित गर्नुपर्ने विचार।",
+        "en": "Opinion essay examining why public discourse should move beyond single-actor expectations toward citizens' everyday livelihoods and civic participation.",
+        "translation_needs_review": true
+      },
+      "source": "https://www.onlinekhabar.com/2026/11/2055137/why-are-citizens-getting-lost-in-the-debate-about-changing-the-country",
+      "verified": true
+    },
+    {
+      "id": "op-ed-access-to-justice-2025",
+      "type": "article",
+      "lead": false,
+      "date": "2025-08-08",
+      "date_label": { "ne": "८ अगस्ट २०२५", "en": "8 August 2025" },
+      "outlet": { "ne": "नयाँ पत्रिका", "en": "Naya Patrika" },
+      "title": {
+        "ne": "न्यायमा पहुँच — लोकतन्त्रको मेरुदण्ड",
+        "en": "Access to justice — backbone of democracy",
+        "translation_needs_review": true
+      },
+      "summary": {
+        "ne": "न्यायमा सहज र भरपर्दो पहुँच भए मात्र लोकतन्त्रले दिनुपर्ने कानुनी राज्यको सुरक्षाकवच महसुस गर्न सकिने विश्लेषण।",
+        "en": "Op-ed on reliable, accessible justice as the foundation of democratic accountability and rule of law.",
+        "translation_needs_review": true
+      },
+      "source": "https://www.nayapatrikadaily.com/news-details/174803/2025-08-08",
+      "verified": true
+    },
+    {
+      "id": "op-ed-why-nepal-is-stuck-2024",
+      "type": "article",
+      "lead": false,
+      "date": "2024-12-17",
+      "date_label": { "ne": "१७ डिसेम्बर २०२४", "en": "17 December 2024" },
+      "outlet": { "ne": "नेपाली टाइम्स", "en": "Nepali Times" },
+      "title": {
+        "ne": "नेपाल किन अड्किएको छ (Why Nepal is stuck)",
+        "en": "Why Nepal is stuck",
+        "translation_needs_review": true
+      },
+      "summary": {
+        "ne": "वैकल्पिक राजनीतिले स्वीकारोक्ति, मौनता र निर्भरताको संस्कृतिविरुद्ध लड्नुपर्ने तर्क।",
+        "en": "Commentary arguing that alternative politics must challenge cultures of acceptance, silence, and dependency.",
+        "translation_needs_review": false
+      },
+      "source": "https://nepalitimes.com/opinion/why-nepal-is-stuck-4tn5fon0",
+      "verified": true
+    },
+    {
+      "id": "op-ed-sick-leave-date-check",
+      "type": "article",
+      "lead": false,
+      "date": "2019-04-28",
+      "date_label": { "ne": "मिति पुष्टि बाँकी (२०१९-०४-२८ सूचीकृत)", "en": "Date conflict (listed 2019-04-28)" },
+      "outlet": { "ne": "माइरिपब्लिका", "en": "myRepublica" },
+      "title": {
+        "ne": "Nepal is on sick leave, but what next?",
+        "en": "Nepal is on sick leave, but what next?",
+        "translation_needs_review": false
+      },
+      "summary": {
+        "ne": "कोभिड प्रभावित अर्थतन्त्र र साना तथा मझौला उद्यमबारे लेखिएको लेख; पुरानो वेबसाइटमा मिति २०१९ उल्लेख भएकाले पुष्टि बाँकी।",
+        "en": "Essay on COVID-era economic sustainability and SMEs; listed as 2019-04-28 on the archive site (date mismatch to verify).",
+        "translation_needs_review": true
+      },
+      "source": "https://sumanashrestha.com.np/en/media/articles/",
+      "verified": false
+    }
+  ]
+}

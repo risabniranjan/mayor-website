@@ -1,0 +1,2628 @@
+{
+  "wards": [
+    {
+      "id": 1,
+      "slug": "ward-01",
+      "number_label": "01",
+      "name": {
+        "ne": "वडा नं. 1",
+        "en": "Ward 1"
+      },
+      "area_note": {
+        "ne": "TO BE FILLED — यस वडाको स्थानीय परिचय र मुख्य स्थानहरू अभियानबाट थपिनेछ।",
+        "en": "TO BE FILLED — Local neighbourhood profile and key landmarks to be supplied by the campaign."
+      },
+      "stats": [
+        {
+          "label": {
+            "ne": "जनसंख्या",
+            "en": "Population"
+          },
+          "value": "TO BE FILLED"
+        },
+        {
+          "label": {
+            "ne": "क्षेत्रफल",
+            "en": "Area"
+          },
+          "value": "TO BE FILLED"
+        },
+        {
+          "label": {
+            "ne": "मतदाता संख्या",
+            "en": "Registered Voters"
+          },
+          "value": "TO BE FILLED"
+        }
+      ],
+      "priorities": [
+        {
+          "icon": "droplets",
+          "title": {
+            "ne": "खानेपानी र सरसफाइ",
+            "en": "Water & Sanitation"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — वडागत खानेपानी र फोहोर व्यवस्थापन योजना।",
+            "en": "TO BE FILLED — Ward-level drinking water and waste management priorities."
+          }
+        },
+        {
+          "icon": "route",
+          "title": {
+            "ne": "सडक र पैदलयात्री सुरक्षा",
+            "en": "Roads & Walkability"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — सुरक्षित फुटपाथ, सडक बत्ती र ट्राफिक सुधार।",
+            "en": "TO BE FILLED — Safer footpaths, street lighting, and local mobility."
+          }
+        },
+        {
+          "icon": "graduation-cap",
+          "title": {
+            "ne": "सामुदायिक विद्यालय र स्वास्थ्य",
+            "en": "Public Schools & Health"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — वडाभित्रका विद्यालय र आधारभूत स्वास्थ्य केन्द्र सुधार।",
+            "en": "TO BE FILLED — Strengthening community schools and primary health clinics."
+          }
+        },
+        {
+          "icon": "trees",
+          "title": {
+            "ne": "सार्वजनिक स्थान र सम्पदा",
+            "en": "Public Spaces & Heritage"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — खुला चौर, पाटी–पौवा र स्थानीय सम्पदा संरक्षण।",
+            "en": "TO BE FILLED — Protecting open spaces, parks, and local heritage."
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "slug": "ward-02",
+      "number_label": "02",
+      "name": {
+        "ne": "वडा नं. 2",
+        "en": "Ward 2"
+      },
+      "area_note": {
+        "ne": "TO BE FILLED — यस वडाको स्थानीय परिचय र मुख्य स्थानहरू अभियानबाट थपिनेछ।",
+        "en": "TO BE FILLED — Local neighbourhood profile and key landmarks to be supplied by the campaign."
+      },
+      "stats": [
+        {
+          "label": {
+            "ne": "जनसंख्या",
+            "en": "Population"
+          },
+          "value": "TO BE FILLED"
+        },
+        {
+          "label": {
+            "ne": "क्षेत्रफल",
+            "en": "Area"
+          },
+          "value": "TO BE FILLED"
+        },
+        {
+          "label": {
+            "ne": "मतदाता संख्या",
+            "en": "Registered Voters"
+          },
+          "value": "TO BE FILLED"
+        }
+      ],
+      "priorities": [
+        {
+          "icon": "droplets",
+          "title": {
+            "ne": "खानेपानी र सरसफाइ",
+            "en": "Water & Sanitation"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — वडागत खानेपानी र फोहोर व्यवस्थापन योजना।",
+            "en": "TO BE FILLED — Ward-level drinking water and waste management priorities."
+          }
+        },
+        {
+          "icon": "route",
+          "title": {
+            "ne": "सडक र पैदलयात्री सुरक्षा",
+            "en": "Roads & Walkability"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — सुरक्षित फुटपाथ, सडक बत्ती र ट्राफिक सुधार।",
+            "en": "TO BE FILLED — Safer footpaths, street lighting, and local mobility."
+          }
+        },
+        {
+          "icon": "graduation-cap",
+          "title": {
+            "ne": "सामुदायिक विद्यालय र स्वास्थ्य",
+            "en": "Public Schools & Health"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — वडाभित्रका विद्यालय र आधारभूत स्वास्थ्य केन्द्र सुधार।",
+            "en": "TO BE FILLED — Strengthening community schools and primary health clinics."
+          }
+        },
+        {
+          "icon": "trees",
+          "title": {
+            "ne": "सार्वजनिक स्थान र सम्पदा",
+            "en": "Public Spaces & Heritage"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — खुला चौर, पाटी–पौवा र स्थानीय सम्पदा संरक्षण।",
+            "en": "TO BE FILLED — Protecting open spaces, parks, and local heritage."
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "slug": "ward-03",
+      "number_label": "03",
+      "name": {
+        "ne": "वडा नं. 3",
+        "en": "Ward 3"
+      },
+      "area_note": {
+        "ne": "TO BE FILLED — यस वडाको स्थानीय परिचय र मुख्य स्थानहरू अभियानबाट थपिनेछ।",
+        "en": "TO BE FILLED — Local neighbourhood profile and key landmarks to be supplied by the campaign."
+      },
+      "stats": [
+        {
+          "label": {
+            "ne": "जनसंख्या",
+            "en": "Population"
+          },
+          "value": "TO BE FILLED"
+        },
+        {
+          "label": {
+            "ne": "क्षेत्रफल",
+            "en": "Area"
+          },
+          "value": "TO BE FILLED"
+        },
+        {
+          "label": {
+            "ne": "मतदाता संख्या",
+            "en": "Registered Voters"
+          },
+          "value": "TO BE FILLED"
+        }
+      ],
+      "priorities": [
+        {
+          "icon": "droplets",
+          "title": {
+            "ne": "खानेपानी र सरसफाइ",
+            "en": "Water & Sanitation"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — वडागत खानेपानी र फोहोर व्यवस्थापन योजना।",
+            "en": "TO BE FILLED — Ward-level drinking water and waste management priorities."
+          }
+        },
+        {
+          "icon": "route",
+          "title": {
+            "ne": "सडक र पैदलयात्री सुरक्षा",
+            "en": "Roads & Walkability"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — सुरक्षित फुटपाथ, सडक बत्ती र ट्राफिक सुधार।",
+            "en": "TO BE FILLED — Safer footpaths, street lighting, and local mobility."
+          }
+        },
+        {
+          "icon": "graduation-cap",
+          "title": {
+            "ne": "सामुदायिक विद्यालय र स्वास्थ्य",
+            "en": "Public Schools & Health"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — वडाभित्रका विद्यालय र आधारभूत स्वास्थ्य केन्द्र सुधार।",
+            "en": "TO BE FILLED — Strengthening community schools and primary health clinics."
+          }
+        },
+        {
+          "icon": "trees",
+          "title": {
+            "ne": "सार्वजनिक स्थान र सम्पदा",
+            "en": "Public Spaces & Heritage"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — खुला चौर, पाटी–पौवा र स्थानीय सम्पदा संरक्षण।",
+            "en": "TO BE FILLED — Protecting open spaces, parks, and local heritage."
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "slug": "ward-04",
+      "number_label": "04",
+      "name": {
+        "ne": "वडा नं. 4",
+        "en": "Ward 4"
+      },
+      "area_note": {
+        "ne": "TO BE FILLED — यस वडाको स्थानीय परिचय र मुख्य स्थानहरू अभियानबाट थपिनेछ।",
+        "en": "TO BE FILLED — Local neighbourhood profile and key landmarks to be supplied by the campaign."
+      },
+      "stats": [
+        {
+          "label": {
+            "ne": "जनसंख्या",
+            "en": "Population"
+          },
+          "value": "TO BE FILLED"
+        },
+        {
+          "label": {
+            "ne": "क्षेत्रफल",
+            "en": "Area"
+          },
+          "value": "TO BE FILLED"
+        },
+        {
+          "label": {
+            "ne": "मतदाता संख्या",
+            "en": "Registered Voters"
+          },
+          "value": "TO BE FILLED"
+        }
+      ],
+      "priorities": [
+        {
+          "icon": "droplets",
+          "title": {
+            "ne": "खानेपानी र सरसफाइ",
+            "en": "Water & Sanitation"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — वडागत खानेपानी र फोहोर व्यवस्थापन योजना।",
+            "en": "TO BE FILLED — Ward-level drinking water and waste management priorities."
+          }
+        },
+        {
+          "icon": "route",
+          "title": {
+            "ne": "सडक र पैदलयात्री सुरक्षा",
+            "en": "Roads & Walkability"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — सुरक्षित फुटपाथ, सडक बत्ती र ट्राफिक सुधार।",
+            "en": "TO BE FILLED — Safer footpaths, street lighting, and local mobility."
+          }
+        },
+        {
+          "icon": "graduation-cap",
+          "title": {
+            "ne": "सामुदायिक विद्यालय र स्वास्थ्य",
+            "en": "Public Schools & Health"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — वडाभित्रका विद्यालय र आधारभूत स्वास्थ्य केन्द्र सुधार।",
+            "en": "TO BE FILLED — Strengthening community schools and primary health clinics."
+          }
+        },
+        {
+          "icon": "trees",
+          "title": {
+            "ne": "सार्वजनिक स्थान र सम्पदा",
+            "en": "Public Spaces & Heritage"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — खुला चौर, पाटी–पौवा र स्थानीय सम्पदा संरक्षण।",
+            "en": "TO BE FILLED — Protecting open spaces, parks, and local heritage."
+          }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "slug": "ward-05",
+      "number_label": "05",
+      "name": {
+        "ne": "वडा नं. 5",
+        "en": "Ward 5"
+      },
+      "area_note": {
+        "ne": "TO BE FILLED — यस वडाको स्थानीय परिचय र मुख्य स्थानहरू अभियानबाट थपिनेछ।",
+        "en": "TO BE FILLED — Local neighbourhood profile and key landmarks to be supplied by the campaign."
+      },
+      "stats": [
+        {
+          "label": {
+            "ne": "जनसंख्या",
+            "en": "Population"
+          },
+          "value": "TO BE FILLED"
+        },
+        {
+          "label": {
+            "ne": "क्षेत्रफल",
+            "en": "Area"
+          },
+          "value": "TO BE FILLED"
+        },
+        {
+          "label": {
+            "ne": "मतदाता संख्या",
+            "en": "Registered Voters"
+          },
+          "value": "TO BE FILLED"
+        }
+      ],
+      "priorities": [
+        {
+          "icon": "droplets",
+          "title": {
+            "ne": "खानेपानी र सरसफाइ",
+            "en": "Water & Sanitation"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — वडागत खानेपानी र फोहोर व्यवस्थापन योजना।",
+            "en": "TO BE FILLED — Ward-level drinking water and waste management priorities."
+          }
+        },
+        {
+          "icon": "route",
+          "title": {
+            "ne": "सडक र पैदलयात्री सुरक्षा",
+            "en": "Roads & Walkability"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — सुरक्षित फुटपाथ, सडक बत्ती र ट्राफिक सुधार।",
+            "en": "TO BE FILLED — Safer footpaths, street lighting, and local mobility."
+          }
+        },
+        {
+          "icon": "graduation-cap",
+          "title": {
+            "ne": "सामुदायिक विद्यालय र स्वास्थ्य",
+            "en": "Public Schools & Health"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — वडाभित्रका विद्यालय र आधारभूत स्वास्थ्य केन्द्र सुधार।",
+            "en": "TO BE FILLED — Strengthening community schools and primary health clinics."
+          }
+        },
+        {
+          "icon": "trees",
+          "title": {
+            "ne": "सार्वजनिक स्थान र सम्पदा",
+            "en": "Public Spaces & Heritage"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — खुला चौर, पाटी–पौवा र स्थानीय सम्पदा संरक्षण।",
+            "en": "TO BE FILLED — Protecting open spaces, parks, and local heritage."
+          }
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "slug": "ward-06",
+      "number_label": "06",
+      "name": {
+        "ne": "वडा नं. 6",
+        "en": "Ward 6"
+      },
+      "area_note": {
+        "ne": "TO BE FILLED — यस वडाको स्थानीय परिचय र मुख्य स्थानहरू अभियानबाट थपिनेछ।",
+        "en": "TO BE FILLED — Local neighbourhood profile and key landmarks to be supplied by the campaign."
+      },
+      "stats": [
+        {
+          "label": {
+            "ne": "जनसंख्या",
+            "en": "Population"
+          },
+          "value": "TO BE FILLED"
+        },
+        {
+          "label": {
+            "ne": "क्षेत्रफल",
+            "en": "Area"
+          },
+          "value": "TO BE FILLED"
+        },
+        {
+          "label": {
+            "ne": "मतदाता संख्या",
+            "en": "Registered Voters"
+          },
+          "value": "TO BE FILLED"
+        }
+      ],
+      "priorities": [
+        {
+          "icon": "droplets",
+          "title": {
+            "ne": "खानेपानी र सरसफाइ",
+            "en": "Water & Sanitation"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — वडागत खानेपानी र फोहोर व्यवस्थापन योजना।",
+            "en": "TO BE FILLED — Ward-level drinking water and waste management priorities."
+          }
+        },
+        {
+          "icon": "route",
+          "title": {
+            "ne": "सडक र पैदलयात्री सुरक्षा",
+            "en": "Roads & Walkability"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — सुरक्षित फुटपाथ, सडक बत्ती र ट्राफिक सुधार।",
+            "en": "TO BE FILLED — Safer footpaths, street lighting, and local mobility."
+          }
+        },
+        {
+          "icon": "graduation-cap",
+          "title": {
+            "ne": "सामुदायिक विद्यालय र स्वास्थ्य",
+            "en": "Public Schools & Health"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — वडाभित्रका विद्यालय र आधारभूत स्वास्थ्य केन्द्र सुधार।",
+            "en": "TO BE FILLED — Strengthening community schools and primary health clinics."
+          }
+        },
+        {
+          "icon": "trees",
+          "title": {
+            "ne": "सार्वजनिक स्थान र सम्पदा",
+            "en": "Public Spaces & Heritage"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — खुला चौर, पाटी–पौवा र स्थानीय सम्पदा संरक्षण।",
+            "en": "TO BE FILLED — Protecting open spaces, parks, and local heritage."
+          }
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "slug": "ward-07",
+      "number_label": "07",
+      "name": {
+        "ne": "वडा नं. 7",
+        "en": "Ward 7"
+      },
+      "area_note": {
+        "ne": "TO BE FILLED — यस वडाको स्थानीय परिचय र मुख्य स्थानहरू अभियानबाट थपिनेछ।",
+        "en": "TO BE FILLED — Local neighbourhood profile and key landmarks to be supplied by the campaign."
+      },
+      "stats": [
+        {
+          "label": {
+            "ne": "जनसंख्या",
+            "en": "Population"
+          },
+          "value": "TO BE FILLED"
+        },
+        {
+          "label": {
+            "ne": "क्षेत्रफल",
+            "en": "Area"
+          },
+          "value": "TO BE FILLED"
+        },
+        {
+          "label": {
+            "ne": "मतदाता संख्या",
+            "en": "Registered Voters"
+          },
+          "value": "TO BE FILLED"
+        }
+      ],
+      "priorities": [
+        {
+          "icon": "droplets",
+          "title": {
+            "ne": "खानेपानी र सरसफाइ",
+            "en": "Water & Sanitation"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — वडागत खानेपानी र फोहोर व्यवस्थापन योजना।",
+            "en": "TO BE FILLED — Ward-level drinking water and waste management priorities."
+          }
+        },
+        {
+          "icon": "route",
+          "title": {
+            "ne": "सडक र पैदलयात्री सुरक्षा",
+            "en": "Roads & Walkability"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — सुरक्षित फुटपाथ, सडक बत्ती र ट्राफिक सुधार।",
+            "en": "TO BE FILLED — Safer footpaths, street lighting, and local mobility."
+          }
+        },
+        {
+          "icon": "graduation-cap",
+          "title": {
+            "ne": "सामुदायिक विद्यालय र स्वास्थ्य",
+            "en": "Public Schools & Health"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — वडाभित्रका विद्यालय र आधारभूत स्वास्थ्य केन्द्र सुधार।",
+            "en": "TO BE FILLED — Strengthening community schools and primary health clinics."
+          }
+        },
+        {
+          "icon": "trees",
+          "title": {
+            "ne": "सार्वजनिक स्थान र सम्पदा",
+            "en": "Public Spaces & Heritage"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — खुला चौर, पाटी–पौवा र स्थानीय सम्पदा संरक्षण।",
+            "en": "TO BE FILLED — Protecting open spaces, parks, and local heritage."
+          }
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "slug": "ward-08",
+      "number_label": "08",
+      "name": {
+        "ne": "वडा नं. 8",
+        "en": "Ward 8"
+      },
+      "area_note": {
+        "ne": "TO BE FILLED — यस वडाको स्थानीय परिचय र मुख्य स्थानहरू अभियानबाट थपिनेछ।",
+        "en": "TO BE FILLED — Local neighbourhood profile and key landmarks to be supplied by the campaign."
+      },
+      "stats": [
+        {
+          "label": {
+            "ne": "जनसंख्या",
+            "en": "Population"
+          },
+          "value": "TO BE FILLED"
+        },
+        {
+          "label": {
+            "ne": "क्षेत्रफल",
+            "en": "Area"
+          },
+          "value": "TO BE FILLED"
+        },
+        {
+          "label": {
+            "ne": "मतदाता संख्या",
+            "en": "Registered Voters"
+          },
+          "value": "TO BE FILLED"
+        }
+      ],
+      "priorities": [
+        {
+          "icon": "droplets",
+          "title": {
+            "ne": "खानेपानी र सरसफाइ",
+            "en": "Water & Sanitation"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — वडागत खानेपानी र फोहोर व्यवस्थापन योजना।",
+            "en": "TO BE FILLED — Ward-level drinking water and waste management priorities."
+          }
+        },
+        {
+          "icon": "route",
+          "title": {
+            "ne": "सडक र पैदलयात्री सुरक्षा",
+            "en": "Roads & Walkability"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — सुरक्षित फुटपाथ, सडक बत्ती र ट्राफिक सुधार।",
+            "en": "TO BE FILLED — Safer footpaths, street lighting, and local mobility."
+          }
+        },
+        {
+          "icon": "graduation-cap",
+          "title": {
+            "ne": "सामुदायिक विद्यालय र स्वास्थ्य",
+            "en": "Public Schools & Health"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — वडाभित्रका विद्यालय र आधारभूत स्वास्थ्य केन्द्र सुधार।",
+            "en": "TO BE FILLED — Strengthening community schools and primary health clinics."
+          }
+        },
+        {
+          "icon": "trees",
+          "title": {
+            "ne": "सार्वजनिक स्थान र सम्पदा",
+            "en": "Public Spaces & Heritage"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — खुला चौर, पाटी–पौवा र स्थानीय सम्पदा संरक्षण।",
+            "en": "TO BE FILLED — Protecting open spaces, parks, and local heritage."
+          }
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "slug": "ward-09",
+      "number_label": "09",
+      "name": {
+        "ne": "वडा नं. 9",
+        "en": "Ward 9"
+      },
+      "area_note": {
+        "ne": "TO BE FILLED — यस वडाको स्थानीय परिचय र मुख्य स्थानहरू अभियानबाट थपिनेछ।",
+        "en": "TO BE FILLED — Local neighbourhood profile and key landmarks to be supplied by the campaign."
+      },
+      "stats": [
+        {
+          "label": {
+            "ne": "जनसंख्या",
+            "en": "Population"
+          },
+          "value": "TO BE FILLED"
+        },
+        {
+          "label": {
+            "ne": "क्षेत्रफल",
+            "en": "Area"
+          },
+          "value": "TO BE FILLED"
+        },
+        {
+          "label": {
+            "ne": "मतदाता संख्या",
+            "en": "Registered Voters"
+          },
+          "value": "TO BE FILLED"
+        }
+      ],
+      "priorities": [
+        {
+          "icon": "droplets",
+          "title": {
+            "ne": "खानेपानी र सरसफाइ",
+            "en": "Water & Sanitation"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — वडागत खानेपानी र फोहोर व्यवस्थापन योजना।",
+            "en": "TO BE FILLED — Ward-level drinking water and waste management priorities."
+          }
+        },
+        {
+          "icon": "route",
+          "title": {
+            "ne": "सडक र पैदलयात्री सुरक्षा",
+            "en": "Roads & Walkability"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — सुरक्षित फुटपाथ, सडक बत्ती र ट्राफिक सुधार।",
+            "en": "TO BE FILLED — Safer footpaths, street lighting, and local mobility."
+          }
+        },
+        {
+          "icon": "graduation-cap",
+          "title": {
+            "ne": "सामुदायिक विद्यालय र स्वास्थ्य",
+            "en": "Public Schools & Health"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — वडाभित्रका विद्यालय र आधारभूत स्वास्थ्य केन्द्र सुधार।",
+            "en": "TO BE FILLED — Strengthening community schools and primary health clinics."
+          }
+        },
+        {
+          "icon": "trees",
+          "title": {
+            "ne": "सार्वजनिक स्थान र सम्पदा",
+            "en": "Public Spaces & Heritage"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — खुला चौर, पाटी–पौवा र स्थानीय सम्पदा संरक्षण।",
+            "en": "TO BE FILLED — Protecting open spaces, parks, and local heritage."
+          }
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "slug": "ward-10",
+      "number_label": "10",
+      "name": {
+        "ne": "वडा नं. 10",
+        "en": "Ward 10"
+      },
+      "area_note": {
+        "ne": "TO BE FILLED — यस वडाको स्थानीय परिचय र मुख्य स्थानहरू अभियानबाट थपिनेछ।",
+        "en": "TO BE FILLED — Local neighbourhood profile and key landmarks to be supplied by the campaign."
+      },
+      "stats": [
+        {
+          "label": {
+            "ne": "जनसंख्या",
+            "en": "Population"
+          },
+          "value": "TO BE FILLED"
+        },
+        {
+          "label": {
+            "ne": "क्षेत्रफल",
+            "en": "Area"
+          },
+          "value": "TO BE FILLED"
+        },
+        {
+          "label": {
+            "ne": "मतदाता संख्या",
+            "en": "Registered Voters"
+          },
+          "value": "TO BE FILLED"
+        }
+      ],
+      "priorities": [
+        {
+          "icon": "droplets",
+          "title": {
+            "ne": "खानेपानी र सरसफाइ",
+            "en": "Water & Sanitation"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — वडागत खानेपानी र फोहोर व्यवस्थापन योजना।",
+            "en": "TO BE FILLED — Ward-level drinking water and waste management priorities."
+          }
+        },
+        {
+          "icon": "route",
+          "title": {
+            "ne": "सडक र पैदलयात्री सुरक्षा",
+            "en": "Roads & Walkability"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — सुरक्षित फुटपाथ, सडक बत्ती र ट्राफिक सुधार।",
+            "en": "TO BE FILLED — Safer footpaths, street lighting, and local mobility."
+          }
+        },
+        {
+          "icon": "graduation-cap",
+          "title": {
+            "ne": "सामुदायिक विद्यालय र स्वास्थ्य",
+            "en": "Public Schools & Health"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — वडाभित्रका विद्यालय र आधारभूत स्वास्थ्य केन्द्र सुधार।",
+            "en": "TO BE FILLED — Strengthening community schools and primary health clinics."
+          }
+        },
+        {
+          "icon": "trees",
+          "title": {
+            "ne": "सार्वजनिक स्थान र सम्पदा",
+            "en": "Public Spaces & Heritage"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — खुला चौर, पाटी–पौवा र स्थानीय सम्पदा संरक्षण।",
+            "en": "TO BE FILLED — Protecting open spaces, parks, and local heritage."
+          }
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "slug": "ward-11",
+      "number_label": "11",
+      "name": {
+        "ne": "वडा नं. 11",
+        "en": "Ward 11"
+      },
+      "area_note": {
+        "ne": "TO BE FILLED — यस वडाको स्थानीय परिचय र मुख्य स्थानहरू अभियानबाट थपिनेछ।",
+        "en": "TO BE FILLED — Local neighbourhood profile and key landmarks to be supplied by the campaign."
+      },
+      "stats": [
+        {
+          "label": {
+            "ne": "जनसंख्या",
+            "en": "Population"
+          },
+          "value": "TO BE FILLED"
+        },
+        {
+          "label": {
+            "ne": "क्षेत्रफल",
+            "en": "Area"
+          },
+          "value": "TO BE FILLED"
+        },
+        {
+          "label": {
+            "ne": "मतदाता संख्या",
+            "en": "Registered Voters"
+          },
+          "value": "TO BE FILLED"
+        }
+      ],
+      "priorities": [
+        {
+          "icon": "droplets",
+          "title": {
+            "ne": "खानेपानी र सरसफाइ",
+            "en": "Water & Sanitation"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — वडागत खानेपानी र फोहोर व्यवस्थापन योजना।",
+            "en": "TO BE FILLED — Ward-level drinking water and waste management priorities."
+          }
+        },
+        {
+          "icon": "route",
+          "title": {
+            "ne": "सडक र पैदलयात्री सुरक्षा",
+            "en": "Roads & Walkability"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — सुरक्षित फुटपाथ, सडक बत्ती र ट्राफिक सुधार।",
+            "en": "TO BE FILLED — Safer footpaths, street lighting, and local mobility."
+          }
+        },
+        {
+          "icon": "graduation-cap",
+          "title": {
+            "ne": "सामुदायिक विद्यालय र स्वास्थ्य",
+            "en": "Public Schools & Health"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — वडाभित्रका विद्यालय र आधारभूत स्वास्थ्य केन्द्र सुधार।",
+            "en": "TO BE FILLED — Strengthening community schools and primary health clinics."
+          }
+        },
+        {
+          "icon": "trees",
+          "title": {
+            "ne": "सार्वजनिक स्थान र सम्पदा",
+            "en": "Public Spaces & Heritage"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — खुला चौर, पाटी–पौवा र स्थानीय सम्पदा संरक्षण।",
+            "en": "TO BE FILLED — Protecting open spaces, parks, and local heritage."
+          }
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "slug": "ward-12",
+      "number_label": "12",
+      "name": {
+        "ne": "वडा नं. 12",
+        "en": "Ward 12"
+      },
+      "area_note": {
+        "ne": "TO BE FILLED — यस वडाको स्थानीय परिचय र मुख्य स्थानहरू अभियानबाट थपिनेछ।",
+        "en": "TO BE FILLED — Local neighbourhood profile and key landmarks to be supplied by the campaign."
+      },
+      "stats": [
+        {
+          "label": {
+            "ne": "जनसंख्या",
+            "en": "Population"
+          },
+          "value": "TO BE FILLED"
+        },
+        {
+          "label": {
+            "ne": "क्षेत्रफल",
+            "en": "Area"
+          },
+          "value": "TO BE FILLED"
+        },
+        {
+          "label": {
+            "ne": "मतदाता संख्या",
+            "en": "Registered Voters"
+          },
+          "value": "TO BE FILLED"
+        }
+      ],
+      "priorities": [
+        {
+          "icon": "droplets",
+          "title": {
+            "ne": "खानेपानी र सरसफाइ",
+            "en": "Water & Sanitation"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — वडागत खानेपानी र फोहोर व्यवस्थापन योजना।",
+            "en": "TO BE FILLED — Ward-level drinking water and waste management priorities."
+          }
+        },
+        {
+          "icon": "route",
+          "title": {
+            "ne": "सडक र पैदलयात्री सुरक्षा",
+            "en": "Roads & Walkability"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — सुरक्षित फुटपाथ, सडक बत्ती र ट्राफिक सुधार।",
+            "en": "TO BE FILLED — Safer footpaths, street lighting, and local mobility."
+          }
+        },
+        {
+          "icon": "graduation-cap",
+          "title": {
+            "ne": "सामुदायिक विद्यालय र स्वास्थ्य",
+            "en": "Public Schools & Health"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — वडाभित्रका विद्यालय र आधारभूत स्वास्थ्य केन्द्र सुधार।",
+            "en": "TO BE FILLED — Strengthening community schools and primary health clinics."
+          }
+        },
+        {
+          "icon": "trees",
+          "title": {
+            "ne": "सार्वजनिक स्थान र सम्पदा",
+            "en": "Public Spaces & Heritage"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — खुला चौर, पाटी–पौवा र स्थानीय सम्पदा संरक्षण।",
+            "en": "TO BE FILLED — Protecting open spaces, parks, and local heritage."
+          }
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "slug": "ward-13",
+      "number_label": "13",
+      "name": {
+        "ne": "वडा नं. 13",
+        "en": "Ward 13"
+      },
+      "area_note": {
+        "ne": "TO BE FILLED — यस वडाको स्थानीय परिचय र मुख्य स्थानहरू अभियानबाट थपिनेछ।",
+        "en": "TO BE FILLED — Local neighbourhood profile and key landmarks to be supplied by the campaign."
+      },
+      "stats": [
+        {
+          "label": {
+            "ne": "जनसंख्या",
+            "en": "Population"
+          },
+          "value": "TO BE FILLED"
+        },
+        {
+          "label": {
+            "ne": "क्षेत्रफल",
+            "en": "Area"
+          },
+          "value": "TO BE FILLED"
+        },
+        {
+          "label": {
+            "ne": "मतदाता संख्या",
+            "en": "Registered Voters"
+          },
+          "value": "TO BE FILLED"
+        }
+      ],
+      "priorities": [
+        {
+          "icon": "droplets",
+          "title": {
+            "ne": "खानेपानी र सरसफाइ",
+            "en": "Water & Sanitation"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — वडागत खानेपानी र फोहोर व्यवस्थापन योजना।",
+            "en": "TO BE FILLED — Ward-level drinking water and waste management priorities."
+          }
+        },
+        {
+          "icon": "route",
+          "title": {
+            "ne": "सडक र पैदलयात्री सुरक्षा",
+            "en": "Roads & Walkability"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — सुरक्षित फुटपाथ, सडक बत्ती र ट्राफिक सुधार।",
+            "en": "TO BE FILLED — Safer footpaths, street lighting, and local mobility."
+          }
+        },
+        {
+          "icon": "graduation-cap",
+          "title": {
+            "ne": "सामुदायिक विद्यालय र स्वास्थ्य",
+            "en": "Public Schools & Health"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — वडाभित्रका विद्यालय र आधारभूत स्वास्थ्य केन्द्र सुधार।",
+            "en": "TO BE FILLED — Strengthening community schools and primary health clinics."
+          }
+        },
+        {
+          "icon": "trees",
+          "title": {
+            "ne": "सार्वजनिक स्थान र सम्पदा",
+            "en": "Public Spaces & Heritage"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — खुला चौर, पाटी–पौवा र स्थानीय सम्पदा संरक्षण।",
+            "en": "TO BE FILLED — Protecting open spaces, parks, and local heritage."
+          }
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "slug": "ward-14",
+      "number_label": "14",
+      "name": {
+        "ne": "वडा नं. 14",
+        "en": "Ward 14"
+      },
+      "area_note": {
+        "ne": "TO BE FILLED — यस वडाको स्थानीय परिचय र मुख्य स्थानहरू अभियानबाट थपिनेछ।",
+        "en": "TO BE FILLED — Local neighbourhood profile and key landmarks to be supplied by the campaign."
+      },
+      "stats": [
+        {
+          "label": {
+            "ne": "जनसंख्या",
+            "en": "Population"
+          },
+          "value": "TO BE FILLED"
+        },
+        {
+          "label": {
+            "ne": "क्षेत्रफल",
+            "en": "Area"
+          },
+          "value": "TO BE FILLED"
+        },
+        {
+          "label": {
+            "ne": "मतदाता संख्या",
+            "en": "Registered Voters"
+          },
+          "value": "TO BE FILLED"
+        }
+      ],
+      "priorities": [
+        {
+          "icon": "droplets",
+          "title": {
+            "ne": "खानेपानी र सरसफाइ",
+            "en": "Water & Sanitation"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — वडागत खानेपानी र फोहोर व्यवस्थापन योजना।",
+            "en": "TO BE FILLED — Ward-level drinking water and waste management priorities."
+          }
+        },
+        {
+          "icon": "route",
+          "title": {
+            "ne": "सडक र पैदलयात्री सुरक्षा",
+            "en": "Roads & Walkability"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — सुरक्षित फुटपाथ, सडक बत्ती र ट्राफिक सुधार।",
+            "en": "TO BE FILLED — Safer footpaths, street lighting, and local mobility."
+          }
+        },
+        {
+          "icon": "graduation-cap",
+          "title": {
+            "ne": "सामुदायिक विद्यालय र स्वास्थ्य",
+            "en": "Public Schools & Health"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — वडाभित्रका विद्यालय र आधारभूत स्वास्थ्य केन्द्र सुधार।",
+            "en": "TO BE FILLED — Strengthening community schools and primary health clinics."
+          }
+        },
+        {
+          "icon": "trees",
+          "title": {
+            "ne": "सार्वजनिक स्थान र सम्पदा",
+            "en": "Public Spaces & Heritage"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — खुला चौर, पाटी–पौवा र स्थानीय सम्पदा संरक्षण।",
+            "en": "TO BE FILLED — Protecting open spaces, parks, and local heritage."
+          }
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "slug": "ward-15",
+      "number_label": "15",
+      "name": {
+        "ne": "वडा नं. 15",
+        "en": "Ward 15"
+      },
+      "area_note": {
+        "ne": "TO BE FILLED — यस वडाको स्थानीय परिचय र मुख्य स्थानहरू अभियानबाट थपिनेछ।",
+        "en": "TO BE FILLED — Local neighbourhood profile and key landmarks to be supplied by the campaign."
+      },
+      "stats": [
+        {
+          "label": {
+            "ne": "जनसंख्या",
+            "en": "Population"
+          },
+          "value": "TO BE FILLED"
+        },
+        {
+          "label": {
+            "ne": "क्षेत्रफल",
+            "en": "Area"
+          },
+          "value": "TO BE FILLED"
+        },
+        {
+          "label": {
+            "ne": "मतदाता संख्या",
+            "en": "Registered Voters"
+          },
+          "value": "TO BE FILLED"
+        }
+      ],
+      "priorities": [
+        {
+          "icon": "droplets",
+          "title": {
+            "ne": "खानेपानी र सरसफाइ",
+            "en": "Water & Sanitation"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — वडागत खानेपानी र फोहोर व्यवस्थापन योजना।",
+            "en": "TO BE FILLED — Ward-level drinking water and waste management priorities."
+          }
+        },
+        {
+          "icon": "route",
+          "title": {
+            "ne": "सडक र पैदलयात्री सुरक्षा",
+            "en": "Roads & Walkability"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — सुरक्षित फुटपाथ, सडक बत्ती र ट्राफिक सुधार।",
+            "en": "TO BE FILLED — Safer footpaths, street lighting, and local mobility."
+          }
+        },
+        {
+          "icon": "graduation-cap",
+          "title": {
+            "ne": "सामुदायिक विद्यालय र स्वास्थ्य",
+            "en": "Public Schools & Health"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — वडाभित्रका विद्यालय र आधारभूत स्वास्थ्य केन्द्र सुधार।",
+            "en": "TO BE FILLED — Strengthening community schools and primary health clinics."
+          }
+        },
+        {
+          "icon": "trees",
+          "title": {
+            "ne": "सार्वजनिक स्थान र सम्पदा",
+            "en": "Public Spaces & Heritage"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — खुला चौर, पाटी–पौवा र स्थानीय सम्पदा संरक्षण।",
+            "en": "TO BE FILLED — Protecting open spaces, parks, and local heritage."
+          }
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "slug": "ward-16",
+      "number_label": "16",
+      "name": {
+        "ne": "वडा नं. 16",
+        "en": "Ward 16"
+      },
+      "area_note": {
+        "ne": "TO BE FILLED — यस वडाको स्थानीय परिचय र मुख्य स्थानहरू अभियानबाट थपिनेछ।",
+        "en": "TO BE FILLED — Local neighbourhood profile and key landmarks to be supplied by the campaign."
+      },
+      "stats": [
+        {
+          "label": {
+            "ne": "जनसंख्या",
+            "en": "Population"
+          },
+          "value": "TO BE FILLED"
+        },
+        {
+          "label": {
+            "ne": "क्षेत्रफल",
+            "en": "Area"
+          },
+          "value": "TO BE FILLED"
+        },
+        {
+          "label": {
+            "ne": "मतदाता संख्या",
+            "en": "Registered Voters"
+          },
+          "value": "TO BE FILLED"
+        }
+      ],
+      "priorities": [
+        {
+          "icon": "droplets",
+          "title": {
+            "ne": "खानेपानी र सरसफाइ",
+            "en": "Water & Sanitation"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — वडागत खानेपानी र फोहोर व्यवस्थापन योजना।",
+            "en": "TO BE FILLED — Ward-level drinking water and waste management priorities."
+          }
+        },
+        {
+          "icon": "route",
+          "title": {
+            "ne": "सडक र पैदलयात्री सुरक्षा",
+            "en": "Roads & Walkability"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — सुरक्षित फुटपाथ, सडक बत्ती र ट्राफिक सुधार।",
+            "en": "TO BE FILLED — Safer footpaths, street lighting, and local mobility."
+          }
+        },
+        {
+          "icon": "graduation-cap",
+          "title": {
+            "ne": "सामुदायिक विद्यालय र स्वास्थ्य",
+            "en": "Public Schools & Health"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — वडाभित्रका विद्यालय र आधारभूत स्वास्थ्य केन्द्र सुधार।",
+            "en": "TO BE FILLED — Strengthening community schools and primary health clinics."
+          }
+        },
+        {
+          "icon": "trees",
+          "title": {
+            "ne": "सार्वजनिक स्थान र सम्पदा",
+            "en": "Public Spaces & Heritage"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — खुला चौर, पाटी–पौवा र स्थानीय सम्पदा संरक्षण।",
+            "en": "TO BE FILLED — Protecting open spaces, parks, and local heritage."
+          }
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "slug": "ward-17",
+      "number_label": "17",
+      "name": {
+        "ne": "वडा नं. 17",
+        "en": "Ward 17"
+      },
+      "area_note": {
+        "ne": "TO BE FILLED — यस वडाको स्थानीय परिचय र मुख्य स्थानहरू अभियानबाट थपिनेछ।",
+        "en": "TO BE FILLED — Local neighbourhood profile and key landmarks to be supplied by the campaign."
+      },
+      "stats": [
+        {
+          "label": {
+            "ne": "जनसंख्या",
+            "en": "Population"
+          },
+          "value": "TO BE FILLED"
+        },
+        {
+          "label": {
+            "ne": "क्षेत्रफल",
+            "en": "Area"
+          },
+          "value": "TO BE FILLED"
+        },
+        {
+          "label": {
+            "ne": "मतदाता संख्या",
+            "en": "Registered Voters"
+          },
+          "value": "TO BE FILLED"
+        }
+      ],
+      "priorities": [
+        {
+          "icon": "droplets",
+          "title": {
+            "ne": "खानेपानी र सरसफाइ",
+            "en": "Water & Sanitation"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — वडागत खानेपानी र फोहोर व्यवस्थापन योजना।",
+            "en": "TO BE FILLED — Ward-level drinking water and waste management priorities."
+          }
+        },
+        {
+          "icon": "route",
+          "title": {
+            "ne": "सडक र पैदलयात्री सुरक्षा",
+            "en": "Roads & Walkability"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — सुरक्षित फुटपाथ, सडक बत्ती र ट्राफिक सुधार।",
+            "en": "TO BE FILLED — Safer footpaths, street lighting, and local mobility."
+          }
+        },
+        {
+          "icon": "graduation-cap",
+          "title": {
+            "ne": "सामुदायिक विद्यालय र स्वास्थ्य",
+            "en": "Public Schools & Health"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — वडाभित्रका विद्यालय र आधारभूत स्वास्थ्य केन्द्र सुधार।",
+            "en": "TO BE FILLED — Strengthening community schools and primary health clinics."
+          }
+        },
+        {
+          "icon": "trees",
+          "title": {
+            "ne": "सार्वजनिक स्थान र सम्पदा",
+            "en": "Public Spaces & Heritage"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — खुला चौर, पाटी–पौवा र स्थानीय सम्पदा संरक्षण।",
+            "en": "TO BE FILLED — Protecting open spaces, parks, and local heritage."
+          }
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "slug": "ward-18",
+      "number_label": "18",
+      "name": {
+        "ne": "वडा नं. 18",
+        "en": "Ward 18"
+      },
+      "area_note": {
+        "ne": "TO BE FILLED — यस वडाको स्थानीय परिचय र मुख्य स्थानहरू अभियानबाट थपिनेछ।",
+        "en": "TO BE FILLED — Local neighbourhood profile and key landmarks to be supplied by the campaign."
+      },
+      "stats": [
+        {
+          "label": {
+            "ne": "जनसंख्या",
+            "en": "Population"
+          },
+          "value": "TO BE FILLED"
+        },
+        {
+          "label": {
+            "ne": "क्षेत्रफल",
+            "en": "Area"
+          },
+          "value": "TO BE FILLED"
+        },
+        {
+          "label": {
+            "ne": "मतदाता संख्या",
+            "en": "Registered Voters"
+          },
+          "value": "TO BE FILLED"
+        }
+      ],
+      "priorities": [
+        {
+          "icon": "droplets",
+          "title": {
+            "ne": "खानेपानी र सरसफाइ",
+            "en": "Water & Sanitation"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — वडागत खानेपानी र फोहोर व्यवस्थापन योजना।",
+            "en": "TO BE FILLED — Ward-level drinking water and waste management priorities."
+          }
+        },
+        {
+          "icon": "route",
+          "title": {
+            "ne": "सडक र पैदलयात्री सुरक्षा",
+            "en": "Roads & Walkability"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — सुरक्षित फुटपाथ, सडक बत्ती र ट्राफिक सुधार।",
+            "en": "TO BE FILLED — Safer footpaths, street lighting, and local mobility."
+          }
+        },
+        {
+          "icon": "graduation-cap",
+          "title": {
+            "ne": "सामुदायिक विद्यालय र स्वास्थ्य",
+            "en": "Public Schools & Health"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — वडाभित्रका विद्यालय र आधारभूत स्वास्थ्य केन्द्र सुधार।",
+            "en": "TO BE FILLED — Strengthening community schools and primary health clinics."
+          }
+        },
+        {
+          "icon": "trees",
+          "title": {
+            "ne": "सार्वजनिक स्थान र सम्पदा",
+            "en": "Public Spaces & Heritage"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — खुला चौर, पाटी–पौवा र स्थानीय सम्पदा संरक्षण।",
+            "en": "TO BE FILLED — Protecting open spaces, parks, and local heritage."
+          }
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "slug": "ward-19",
+      "number_label": "19",
+      "name": {
+        "ne": "वडा नं. 19",
+        "en": "Ward 19"
+      },
+      "area_note": {
+        "ne": "TO BE FILLED — यस वडाको स्थानीय परिचय र मुख्य स्थानहरू अभियानबाट थपिनेछ।",
+        "en": "TO BE FILLED — Local neighbourhood profile and key landmarks to be supplied by the campaign."
+      },
+      "stats": [
+        {
+          "label": {
+            "ne": "जनसंख्या",
+            "en": "Population"
+          },
+          "value": "TO BE FILLED"
+        },
+        {
+          "label": {
+            "ne": "क्षेत्रफल",
+            "en": "Area"
+          },
+          "value": "TO BE FILLED"
+        },
+        {
+          "label": {
+            "ne": "मतदाता संख्या",
+            "en": "Registered Voters"
+          },
+          "value": "TO BE FILLED"
+        }
+      ],
+      "priorities": [
+        {
+          "icon": "droplets",
+          "title": {
+            "ne": "खानेपानी र सरसफाइ",
+            "en": "Water & Sanitation"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — वडागत खानेपानी र फोहोर व्यवस्थापन योजना।",
+            "en": "TO BE FILLED — Ward-level drinking water and waste management priorities."
+          }
+        },
+        {
+          "icon": "route",
+          "title": {
+            "ne": "सडक र पैदलयात्री सुरक्षा",
+            "en": "Roads & Walkability"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — सुरक्षित फुटपाथ, सडक बत्ती र ट्राफिक सुधार।",
+            "en": "TO BE FILLED — Safer footpaths, street lighting, and local mobility."
+          }
+        },
+        {
+          "icon": "graduation-cap",
+          "title": {
+            "ne": "सामुदायिक विद्यालय र स्वास्थ्य",
+            "en": "Public Schools & Health"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — वडाभित्रका विद्यालय र आधारभूत स्वास्थ्य केन्द्र सुधार।",
+            "en": "TO BE FILLED — Strengthening community schools and primary health clinics."
+          }
+        },
+        {
+          "icon": "trees",
+          "title": {
+            "ne": "सार्वजनिक स्थान र सम्पदा",
+            "en": "Public Spaces & Heritage"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — खुला चौर, पाटी–पौवा र स्थानीय सम्पदा संरक्षण।",
+            "en": "TO BE FILLED — Protecting open spaces, parks, and local heritage."
+          }
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "slug": "ward-20",
+      "number_label": "20",
+      "name": {
+        "ne": "वडा नं. 20",
+        "en": "Ward 20"
+      },
+      "area_note": {
+        "ne": "TO BE FILLED — यस वडाको स्थानीय परिचय र मुख्य स्थानहरू अभियानबाट थपिनेछ।",
+        "en": "TO BE FILLED — Local neighbourhood profile and key landmarks to be supplied by the campaign."
+      },
+      "stats": [
+        {
+          "label": {
+            "ne": "जनसंख्या",
+            "en": "Population"
+          },
+          "value": "TO BE FILLED"
+        },
+        {
+          "label": {
+            "ne": "क्षेत्रफल",
+            "en": "Area"
+          },
+          "value": "TO BE FILLED"
+        },
+        {
+          "label": {
+            "ne": "मतदाता संख्या",
+            "en": "Registered Voters"
+          },
+          "value": "TO BE FILLED"
+        }
+      ],
+      "priorities": [
+        {
+          "icon": "droplets",
+          "title": {
+            "ne": "खानेपानी र सरसफाइ",
+            "en": "Water & Sanitation"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — वडागत खानेपानी र फोहोर व्यवस्थापन योजना।",
+            "en": "TO BE FILLED — Ward-level drinking water and waste management priorities."
+          }
+        },
+        {
+          "icon": "route",
+          "title": {
+            "ne": "सडक र पैदलयात्री सुरक्षा",
+            "en": "Roads & Walkability"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — सुरक्षित फुटपाथ, सडक बत्ती र ट्राफिक सुधार।",
+            "en": "TO BE FILLED — Safer footpaths, street lighting, and local mobility."
+          }
+        },
+        {
+          "icon": "graduation-cap",
+          "title": {
+            "ne": "सामुदायिक विद्यालय र स्वास्थ्य",
+            "en": "Public Schools & Health"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — वडाभित्रका विद्यालय र आधारभूत स्वास्थ्य केन्द्र सुधार।",
+            "en": "TO BE FILLED — Strengthening community schools and primary health clinics."
+          }
+        },
+        {
+          "icon": "trees",
+          "title": {
+            "ne": "सार्वजनिक स्थान र सम्पदा",
+            "en": "Public Spaces & Heritage"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — खुला चौर, पाटी–पौवा र स्थानीय सम्पदा संरक्षण।",
+            "en": "TO BE FILLED — Protecting open spaces, parks, and local heritage."
+          }
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "slug": "ward-21",
+      "number_label": "21",
+      "name": {
+        "ne": "वडा नं. 21",
+        "en": "Ward 21"
+      },
+      "area_note": {
+        "ne": "TO BE FILLED — यस वडाको स्थानीय परिचय र मुख्य स्थानहरू अभियानबाट थपिनेछ।",
+        "en": "TO BE FILLED — Local neighbourhood profile and key landmarks to be supplied by the campaign."
+      },
+      "stats": [
+        {
+          "label": {
+            "ne": "जनसंख्या",
+            "en": "Population"
+          },
+          "value": "TO BE FILLED"
+        },
+        {
+          "label": {
+            "ne": "क्षेत्रफल",
+            "en": "Area"
+          },
+          "value": "TO BE FILLED"
+        },
+        {
+          "label": {
+            "ne": "मतदाता संख्या",
+            "en": "Registered Voters"
+          },
+          "value": "TO BE FILLED"
+        }
+      ],
+      "priorities": [
+        {
+          "icon": "droplets",
+          "title": {
+            "ne": "खानेपानी र सरसफाइ",
+            "en": "Water & Sanitation"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — वडागत खानेपानी र फोहोर व्यवस्थापन योजना।",
+            "en": "TO BE FILLED — Ward-level drinking water and waste management priorities."
+          }
+        },
+        {
+          "icon": "route",
+          "title": {
+            "ne": "सडक र पैदलयात्री सुरक्षा",
+            "en": "Roads & Walkability"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — सुरक्षित फुटपाथ, सडक बत्ती र ट्राफिक सुधार।",
+            "en": "TO BE FILLED — Safer footpaths, street lighting, and local mobility."
+          }
+        },
+        {
+          "icon": "graduation-cap",
+          "title": {
+            "ne": "सामुदायिक विद्यालय र स्वास्थ्य",
+            "en": "Public Schools & Health"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — वडाभित्रका विद्यालय र आधारभूत स्वास्थ्य केन्द्र सुधार।",
+            "en": "TO BE FILLED — Strengthening community schools and primary health clinics."
+          }
+        },
+        {
+          "icon": "trees",
+          "title": {
+            "ne": "सार्वजनिक स्थान र सम्पदा",
+            "en": "Public Spaces & Heritage"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — खुला चौर, पाटी–पौवा र स्थानीय सम्पदा संरक्षण।",
+            "en": "TO BE FILLED — Protecting open spaces, parks, and local heritage."
+          }
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "slug": "ward-22",
+      "number_label": "22",
+      "name": {
+        "ne": "वडा नं. 22",
+        "en": "Ward 22"
+      },
+      "area_note": {
+        "ne": "TO BE FILLED — यस वडाको स्थानीय परिचय र मुख्य स्थानहरू अभियानबाट थपिनेछ।",
+        "en": "TO BE FILLED — Local neighbourhood profile and key landmarks to be supplied by the campaign."
+      },
+      "stats": [
+        {
+          "label": {
+            "ne": "जनसंख्या",
+            "en": "Population"
+          },
+          "value": "TO BE FILLED"
+        },
+        {
+          "label": {
+            "ne": "क्षेत्रफल",
+            "en": "Area"
+          },
+          "value": "TO BE FILLED"
+        },
+        {
+          "label": {
+            "ne": "मतदाता संख्या",
+            "en": "Registered Voters"
+          },
+          "value": "TO BE FILLED"
+        }
+      ],
+      "priorities": [
+        {
+          "icon": "droplets",
+          "title": {
+            "ne": "खानेपानी र सरसफाइ",
+            "en": "Water & Sanitation"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — वडागत खानेपानी र फोहोर व्यवस्थापन योजना।",
+            "en": "TO BE FILLED — Ward-level drinking water and waste management priorities."
+          }
+        },
+        {
+          "icon": "route",
+          "title": {
+            "ne": "सडक र पैदलयात्री सुरक्षा",
+            "en": "Roads & Walkability"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — सुरक्षित फुटपाथ, सडक बत्ती र ट्राफिक सुधार।",
+            "en": "TO BE FILLED — Safer footpaths, street lighting, and local mobility."
+          }
+        },
+        {
+          "icon": "graduation-cap",
+          "title": {
+            "ne": "सामुदायिक विद्यालय र स्वास्थ्य",
+            "en": "Public Schools & Health"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — वडाभित्रका विद्यालय र आधारभूत स्वास्थ्य केन्द्र सुधार।",
+            "en": "TO BE FILLED — Strengthening community schools and primary health clinics."
+          }
+        },
+        {
+          "icon": "trees",
+          "title": {
+            "ne": "सार्वजनिक स्थान र सम्पदा",
+            "en": "Public Spaces & Heritage"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — खुला चौर, पाटी–पौवा र स्थानीय सम्पदा संरक्षण।",
+            "en": "TO BE FILLED — Protecting open spaces, parks, and local heritage."
+          }
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "slug": "ward-23",
+      "number_label": "23",
+      "name": {
+        "ne": "वडा नं. 23",
+        "en": "Ward 23"
+      },
+      "area_note": {
+        "ne": "TO BE FILLED — यस वडाको स्थानीय परिचय र मुख्य स्थानहरू अभियानबाट थपिनेछ।",
+        "en": "TO BE FILLED — Local neighbourhood profile and key landmarks to be supplied by the campaign."
+      },
+      "stats": [
+        {
+          "label": {
+            "ne": "जनसंख्या",
+            "en": "Population"
+          },
+          "value": "TO BE FILLED"
+        },
+        {
+          "label": {
+            "ne": "क्षेत्रफल",
+            "en": "Area"
+          },
+          "value": "TO BE FILLED"
+        },
+        {
+          "label": {
+            "ne": "मतदाता संख्या",
+            "en": "Registered Voters"
+          },
+          "value": "TO BE FILLED"
+        }
+      ],
+      "priorities": [
+        {
+          "icon": "droplets",
+          "title": {
+            "ne": "खानेपानी र सरसफाइ",
+            "en": "Water & Sanitation"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — वडागत खानेपानी र फोहोर व्यवस्थापन योजना।",
+            "en": "TO BE FILLED — Ward-level drinking water and waste management priorities."
+          }
+        },
+        {
+          "icon": "route",
+          "title": {
+            "ne": "सडक र पैदलयात्री सुरक्षा",
+            "en": "Roads & Walkability"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — सुरक्षित फुटपाथ, सडक बत्ती र ट्राफिक सुधार।",
+            "en": "TO BE FILLED — Safer footpaths, street lighting, and local mobility."
+          }
+        },
+        {
+          "icon": "graduation-cap",
+          "title": {
+            "ne": "सामुदायिक विद्यालय र स्वास्थ्य",
+            "en": "Public Schools & Health"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — वडाभित्रका विद्यालय र आधारभूत स्वास्थ्य केन्द्र सुधार।",
+            "en": "TO BE FILLED — Strengthening community schools and primary health clinics."
+          }
+        },
+        {
+          "icon": "trees",
+          "title": {
+            "ne": "सार्वजनिक स्थान र सम्पदा",
+            "en": "Public Spaces & Heritage"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — खुला चौर, पाटी–पौवा र स्थानीय सम्पदा संरक्षण।",
+            "en": "TO BE FILLED — Protecting open spaces, parks, and local heritage."
+          }
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "slug": "ward-24",
+      "number_label": "24",
+      "name": {
+        "ne": "वडा नं. 24",
+        "en": "Ward 24"
+      },
+      "area_note": {
+        "ne": "TO BE FILLED — यस वडाको स्थानीय परिचय र मुख्य स्थानहरू अभियानबाट थपिनेछ।",
+        "en": "TO BE FILLED — Local neighbourhood profile and key landmarks to be supplied by the campaign."
+      },
+      "stats": [
+        {
+          "label": {
+            "ne": "जनसंख्या",
+            "en": "Population"
+          },
+          "value": "TO BE FILLED"
+        },
+        {
+          "label": {
+            "ne": "क्षेत्रफल",
+            "en": "Area"
+          },
+          "value": "TO BE FILLED"
+        },
+        {
+          "label": {
+            "ne": "मतदाता संख्या",
+            "en": "Registered Voters"
+          },
+          "value": "TO BE FILLED"
+        }
+      ],
+      "priorities": [
+        {
+          "icon": "droplets",
+          "title": {
+            "ne": "खानेपानी र सरसफाइ",
+            "en": "Water & Sanitation"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — वडागत खानेपानी र फोहोर व्यवस्थापन योजना।",
+            "en": "TO BE FILLED — Ward-level drinking water and waste management priorities."
+          }
+        },
+        {
+          "icon": "route",
+          "title": {
+            "ne": "सडक र पैदलयात्री सुरक्षा",
+            "en": "Roads & Walkability"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — सुरक्षित फुटपाथ, सडक बत्ती र ट्राफिक सुधार।",
+            "en": "TO BE FILLED — Safer footpaths, street lighting, and local mobility."
+          }
+        },
+        {
+          "icon": "graduation-cap",
+          "title": {
+            "ne": "सामुदायिक विद्यालय र स्वास्थ्य",
+            "en": "Public Schools & Health"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — वडाभित्रका विद्यालय र आधारभूत स्वास्थ्य केन्द्र सुधार।",
+            "en": "TO BE FILLED — Strengthening community schools and primary health clinics."
+          }
+        },
+        {
+          "icon": "trees",
+          "title": {
+            "ne": "सार्वजनिक स्थान र सम्पदा",
+            "en": "Public Spaces & Heritage"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — खुला चौर, पाटी–पौवा र स्थानीय सम्पदा संरक्षण।",
+            "en": "TO BE FILLED — Protecting open spaces, parks, and local heritage."
+          }
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "slug": "ward-25",
+      "number_label": "25",
+      "name": {
+        "ne": "वडा नं. 25",
+        "en": "Ward 25"
+      },
+      "area_note": {
+        "ne": "TO BE FILLED — यस वडाको स्थानीय परिचय र मुख्य स्थानहरू अभियानबाट थपिनेछ।",
+        "en": "TO BE FILLED — Local neighbourhood profile and key landmarks to be supplied by the campaign."
+      },
+      "stats": [
+        {
+          "label": {
+            "ne": "जनसंख्या",
+            "en": "Population"
+          },
+          "value": "TO BE FILLED"
+        },
+        {
+          "label": {
+            "ne": "क्षेत्रफल",
+            "en": "Area"
+          },
+          "value": "TO BE FILLED"
+        },
+        {
+          "label": {
+            "ne": "मतदाता संख्या",
+            "en": "Registered Voters"
+          },
+          "value": "TO BE FILLED"
+        }
+      ],
+      "priorities": [
+        {
+          "icon": "droplets",
+          "title": {
+            "ne": "खानेपानी र सरसफाइ",
+            "en": "Water & Sanitation"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — वडागत खानेपानी र फोहोर व्यवस्थापन योजना।",
+            "en": "TO BE FILLED — Ward-level drinking water and waste management priorities."
+          }
+        },
+        {
+          "icon": "route",
+          "title": {
+            "ne": "सडक र पैदलयात्री सुरक्षा",
+            "en": "Roads & Walkability"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — सुरक्षित फुटपाथ, सडक बत्ती र ट्राफिक सुधार।",
+            "en": "TO BE FILLED — Safer footpaths, street lighting, and local mobility."
+          }
+        },
+        {
+          "icon": "graduation-cap",
+          "title": {
+            "ne": "सामुदायिक विद्यालय र स्वास्थ्य",
+            "en": "Public Schools & Health"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — वडाभित्रका विद्यालय र आधारभूत स्वास्थ्य केन्द्र सुधार।",
+            "en": "TO BE FILLED — Strengthening community schools and primary health clinics."
+          }
+        },
+        {
+          "icon": "trees",
+          "title": {
+            "ne": "सार्वजनिक स्थान र सम्पदा",
+            "en": "Public Spaces & Heritage"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — खुला चौर, पाटी–पौवा र स्थानीय सम्पदा संरक्षण।",
+            "en": "TO BE FILLED — Protecting open spaces, parks, and local heritage."
+          }
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "slug": "ward-26",
+      "number_label": "26",
+      "name": {
+        "ne": "वडा नं. 26",
+        "en": "Ward 26"
+      },
+      "area_note": {
+        "ne": "TO BE FILLED — यस वडाको स्थानीय परिचय र मुख्य स्थानहरू अभियानबाट थपिनेछ।",
+        "en": "TO BE FILLED — Local neighbourhood profile and key landmarks to be supplied by the campaign."
+      },
+      "stats": [
+        {
+          "label": {
+            "ne": "जनसंख्या",
+            "en": "Population"
+          },
+          "value": "TO BE FILLED"
+        },
+        {
+          "label": {
+            "ne": "क्षेत्रफल",
+            "en": "Area"
+          },
+          "value": "TO BE FILLED"
+        },
+        {
+          "label": {
+            "ne": "मतदाता संख्या",
+            "en": "Registered Voters"
+          },
+          "value": "TO BE FILLED"
+        }
+      ],
+      "priorities": [
+        {
+          "icon": "droplets",
+          "title": {
+            "ne": "खानेपानी र सरसफाइ",
+            "en": "Water & Sanitation"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — वडागत खानेपानी र फोहोर व्यवस्थापन योजना।",
+            "en": "TO BE FILLED — Ward-level drinking water and waste management priorities."
+          }
+        },
+        {
+          "icon": "route",
+          "title": {
+            "ne": "सडक र पैदलयात्री सुरक्षा",
+            "en": "Roads & Walkability"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — सुरक्षित फुटपाथ, सडक बत्ती र ट्राफिक सुधार।",
+            "en": "TO BE FILLED — Safer footpaths, street lighting, and local mobility."
+          }
+        },
+        {
+          "icon": "graduation-cap",
+          "title": {
+            "ne": "सामुदायिक विद्यालय र स्वास्थ्य",
+            "en": "Public Schools & Health"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — वडाभित्रका विद्यालय र आधारभूत स्वास्थ्य केन्द्र सुधार।",
+            "en": "TO BE FILLED — Strengthening community schools and primary health clinics."
+          }
+        },
+        {
+          "icon": "trees",
+          "title": {
+            "ne": "सार्वजनिक स्थान र सम्पदा",
+            "en": "Public Spaces & Heritage"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — खुला चौर, पाटी–पौवा र स्थानीय सम्पदा संरक्षण।",
+            "en": "TO BE FILLED — Protecting open spaces, parks, and local heritage."
+          }
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "slug": "ward-27",
+      "number_label": "27",
+      "name": {
+        "ne": "वडा नं. 27",
+        "en": "Ward 27"
+      },
+      "area_note": {
+        "ne": "TO BE FILLED — यस वडाको स्थानीय परिचय र मुख्य स्थानहरू अभियानबाट थपिनेछ।",
+        "en": "TO BE FILLED — Local neighbourhood profile and key landmarks to be supplied by the campaign."
+      },
+      "stats": [
+        {
+          "label": {
+            "ne": "जनसंख्या",
+            "en": "Population"
+          },
+          "value": "TO BE FILLED"
+        },
+        {
+          "label": {
+            "ne": "क्षेत्रफल",
+            "en": "Area"
+          },
+          "value": "TO BE FILLED"
+        },
+        {
+          "label": {
+            "ne": "मतदाता संख्या",
+            "en": "Registered Voters"
+          },
+          "value": "TO BE FILLED"
+        }
+      ],
+      "priorities": [
+        {
+          "icon": "droplets",
+          "title": {
+            "ne": "खानेपानी र सरसफाइ",
+            "en": "Water & Sanitation"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — वडागत खानेपानी र फोहोर व्यवस्थापन योजना।",
+            "en": "TO BE FILLED — Ward-level drinking water and waste management priorities."
+          }
+        },
+        {
+          "icon": "route",
+          "title": {
+            "ne": "सडक र पैदलयात्री सुरक्षा",
+            "en": "Roads & Walkability"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — सुरक्षित फुटपाथ, सडक बत्ती र ट्राफिक सुधार।",
+            "en": "TO BE FILLED — Safer footpaths, street lighting, and local mobility."
+          }
+        },
+        {
+          "icon": "graduation-cap",
+          "title": {
+            "ne": "सामुदायिक विद्यालय र स्वास्थ्य",
+            "en": "Public Schools & Health"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — वडाभित्रका विद्यालय र आधारभूत स्वास्थ्य केन्द्र सुधार।",
+            "en": "TO BE FILLED — Strengthening community schools and primary health clinics."
+          }
+        },
+        {
+          "icon": "trees",
+          "title": {
+            "ne": "सार्वजनिक स्थान र सम्पदा",
+            "en": "Public Spaces & Heritage"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — खुला चौर, पाटी–पौवा र स्थानीय सम्पदा संरक्षण।",
+            "en": "TO BE FILLED — Protecting open spaces, parks, and local heritage."
+          }
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "slug": "ward-28",
+      "number_label": "28",
+      "name": {
+        "ne": "वडा नं. 28",
+        "en": "Ward 28"
+      },
+      "area_note": {
+        "ne": "TO BE FILLED — यस वडाको स्थानीय परिचय र मुख्य स्थानहरू अभियानबाट थपिनेछ।",
+        "en": "TO BE FILLED — Local neighbourhood profile and key landmarks to be supplied by the campaign."
+      },
+      "stats": [
+        {
+          "label": {
+            "ne": "जनसंख्या",
+            "en": "Population"
+          },
+          "value": "TO BE FILLED"
+        },
+        {
+          "label": {
+            "ne": "क्षेत्रफल",
+            "en": "Area"
+          },
+          "value": "TO BE FILLED"
+        },
+        {
+          "label": {
+            "ne": "मतदाता संख्या",
+            "en": "Registered Voters"
+          },
+          "value": "TO BE FILLED"
+        }
+      ],
+      "priorities": [
+        {
+          "icon": "droplets",
+          "title": {
+            "ne": "खानेपानी र सरसफाइ",
+            "en": "Water & Sanitation"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — वडागत खानेपानी र फोहोर व्यवस्थापन योजना।",
+            "en": "TO BE FILLED — Ward-level drinking water and waste management priorities."
+          }
+        },
+        {
+          "icon": "route",
+          "title": {
+            "ne": "सडक र पैदलयात्री सुरक्षा",
+            "en": "Roads & Walkability"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — सुरक्षित फुटपाथ, सडक बत्ती र ट्राफिक सुधार।",
+            "en": "TO BE FILLED — Safer footpaths, street lighting, and local mobility."
+          }
+        },
+        {
+          "icon": "graduation-cap",
+          "title": {
+            "ne": "सामुदायिक विद्यालय र स्वास्थ्य",
+            "en": "Public Schools & Health"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — वडाभित्रका विद्यालय र आधारभूत स्वास्थ्य केन्द्र सुधार।",
+            "en": "TO BE FILLED — Strengthening community schools and primary health clinics."
+          }
+        },
+        {
+          "icon": "trees",
+          "title": {
+            "ne": "सार्वजनिक स्थान र सम्पदा",
+            "en": "Public Spaces & Heritage"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — खुला चौर, पाटी–पौवा र स्थानीय सम्पदा संरक्षण।",
+            "en": "TO BE FILLED — Protecting open spaces, parks, and local heritage."
+          }
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "slug": "ward-29",
+      "number_label": "29",
+      "name": {
+        "ne": "वडा नं. 29",
+        "en": "Ward 29"
+      },
+      "area_note": {
+        "ne": "TO BE FILLED — यस वडाको स्थानीय परिचय र मुख्य स्थानहरू अभियानबाट थपिनेछ।",
+        "en": "TO BE FILLED — Local neighbourhood profile and key landmarks to be supplied by the campaign."
+      },
+      "stats": [
+        {
+          "label": {
+            "ne": "जनसंख्या",
+            "en": "Population"
+          },
+          "value": "TO BE FILLED"
+        },
+        {
+          "label": {
+            "ne": "क्षेत्रफल",
+            "en": "Area"
+          },
+          "value": "TO BE FILLED"
+        },
+        {
+          "label": {
+            "ne": "मतदाता संख्या",
+            "en": "Registered Voters"
+          },
+          "value": "TO BE FILLED"
+        }
+      ],
+      "priorities": [
+        {
+          "icon": "droplets",
+          "title": {
+            "ne": "खानेपानी र सरसफाइ",
+            "en": "Water & Sanitation"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — वडागत खानेपानी र फोहोर व्यवस्थापन योजना।",
+            "en": "TO BE FILLED — Ward-level drinking water and waste management priorities."
+          }
+        },
+        {
+          "icon": "route",
+          "title": {
+            "ne": "सडक र पैदलयात्री सुरक्षा",
+            "en": "Roads & Walkability"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — सुरक्षित फुटपाथ, सडक बत्ती र ट्राफिक सुधार।",
+            "en": "TO BE FILLED — Safer footpaths, street lighting, and local mobility."
+          }
+        },
+        {
+          "icon": "graduation-cap",
+          "title": {
+            "ne": "सामुदायिक विद्यालय र स्वास्थ्य",
+            "en": "Public Schools & Health"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — वडाभित्रका विद्यालय र आधारभूत स्वास्थ्य केन्द्र सुधार।",
+            "en": "TO BE FILLED — Strengthening community schools and primary health clinics."
+          }
+        },
+        {
+          "icon": "trees",
+          "title": {
+            "ne": "सार्वजनिक स्थान र सम्पदा",
+            "en": "Public Spaces & Heritage"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — खुला चौर, पाटी–पौवा र स्थानीय सम्पदा संरक्षण।",
+            "en": "TO BE FILLED — Protecting open spaces, parks, and local heritage."
+          }
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "slug": "ward-30",
+      "number_label": "30",
+      "name": {
+        "ne": "वडा नं. 30",
+        "en": "Ward 30"
+      },
+      "area_note": {
+        "ne": "TO BE FILLED — यस वडाको स्थानीय परिचय र मुख्य स्थानहरू अभियानबाट थपिनेछ।",
+        "en": "TO BE FILLED — Local neighbourhood profile and key landmarks to be supplied by the campaign."
+      },
+      "stats": [
+        {
+          "label": {
+            "ne": "जनसंख्या",
+            "en": "Population"
+          },
+          "value": "TO BE FILLED"
+        },
+        {
+          "label": {
+            "ne": "क्षेत्रफल",
+            "en": "Area"
+          },
+          "value": "TO BE FILLED"
+        },
+        {
+          "label": {
+            "ne": "मतदाता संख्या",
+            "en": "Registered Voters"
+          },
+          "value": "TO BE FILLED"
+        }
+      ],
+      "priorities": [
+        {
+          "icon": "droplets",
+          "title": {
+            "ne": "खानेपानी र सरसफाइ",
+            "en": "Water & Sanitation"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — वडागत खानेपानी र फोहोर व्यवस्थापन योजना।",
+            "en": "TO BE FILLED — Ward-level drinking water and waste management priorities."
+          }
+        },
+        {
+          "icon": "route",
+          "title": {
+            "ne": "सडक र पैदलयात्री सुरक्षा",
+            "en": "Roads & Walkability"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — सुरक्षित फुटपाथ, सडक बत्ती र ट्राफिक सुधार।",
+            "en": "TO BE FILLED — Safer footpaths, street lighting, and local mobility."
+          }
+        },
+        {
+          "icon": "graduation-cap",
+          "title": {
+            "ne": "सामुदायिक विद्यालय र स्वास्थ्य",
+            "en": "Public Schools & Health"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — वडाभित्रका विद्यालय र आधारभूत स्वास्थ्य केन्द्र सुधार।",
+            "en": "TO BE FILLED — Strengthening community schools and primary health clinics."
+          }
+        },
+        {
+          "icon": "trees",
+          "title": {
+            "ne": "सार्वजनिक स्थान र सम्पदा",
+            "en": "Public Spaces & Heritage"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — खुला चौर, पाटी–पौवा र स्थानीय सम्पदा संरक्षण।",
+            "en": "TO BE FILLED — Protecting open spaces, parks, and local heritage."
+          }
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "slug": "ward-31",
+      "number_label": "31",
+      "name": {
+        "ne": "वडा नं. 31",
+        "en": "Ward 31"
+      },
+      "area_note": {
+        "ne": "TO BE FILLED — यस वडाको स्थानीय परिचय र मुख्य स्थानहरू अभियानबाट थपिनेछ।",
+        "en": "TO BE FILLED — Local neighbourhood profile and key landmarks to be supplied by the campaign."
+      },
+      "stats": [
+        {
+          "label": {
+            "ne": "जनसंख्या",
+            "en": "Population"
+          },
+          "value": "TO BE FILLED"
+        },
+        {
+          "label": {
+            "ne": "क्षेत्रफल",
+            "en": "Area"
+          },
+          "value": "TO BE FILLED"
+        },
+        {
+          "label": {
+            "ne": "मतदाता संख्या",
+            "en": "Registered Voters"
+          },
+          "value": "TO BE FILLED"
+        }
+      ],
+      "priorities": [
+        {
+          "icon": "droplets",
+          "title": {
+            "ne": "खानेपानी र सरसफाइ",
+            "en": "Water & Sanitation"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — वडागत खानेपानी र फोहोर व्यवस्थापन योजना।",
+            "en": "TO BE FILLED — Ward-level drinking water and waste management priorities."
+          }
+        },
+        {
+          "icon": "route",
+          "title": {
+            "ne": "सडक र पैदलयात्री सुरक्षा",
+            "en": "Roads & Walkability"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — सुरक्षित फुटपाथ, सडक बत्ती र ट्राफिक सुधार।",
+            "en": "TO BE FILLED — Safer footpaths, street lighting, and local mobility."
+          }
+        },
+        {
+          "icon": "graduation-cap",
+          "title": {
+            "ne": "सामुदायिक विद्यालय र स्वास्थ्य",
+            "en": "Public Schools & Health"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — वडाभित्रका विद्यालय र आधारभूत स्वास्थ्य केन्द्र सुधार।",
+            "en": "TO BE FILLED — Strengthening community schools and primary health clinics."
+          }
+        },
+        {
+          "icon": "trees",
+          "title": {
+            "ne": "सार्वजनिक स्थान र सम्पदा",
+            "en": "Public Spaces & Heritage"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — खुला चौर, पाटी–पौवा र स्थानीय सम्पदा संरक्षण।",
+            "en": "TO BE FILLED — Protecting open spaces, parks, and local heritage."
+          }
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "slug": "ward-32",
+      "number_label": "32",
+      "name": {
+        "ne": "वडा नं. 32",
+        "en": "Ward 32"
+      },
+      "area_note": {
+        "ne": "TO BE FILLED — यस वडाको स्थानीय परिचय र मुख्य स्थानहरू अभियानबाट थपिनेछ।",
+        "en": "TO BE FILLED — Local neighbourhood profile and key landmarks to be supplied by the campaign."
+      },
+      "stats": [
+        {
+          "label": {
+            "ne": "जनसंख्या",
+            "en": "Population"
+          },
+          "value": "TO BE FILLED"
+        },
+        {
+          "label": {
+            "ne": "क्षेत्रफल",
+            "en": "Area"
+          },
+          "value": "TO BE FILLED"
+        },
+        {
+          "label": {
+            "ne": "मतदाता संख्या",
+            "en": "Registered Voters"
+          },
+          "value": "TO BE FILLED"
+        }
+      ],
+      "priorities": [
+        {
+          "icon": "droplets",
+          "title": {
+            "ne": "खानेपानी र सरसफाइ",
+            "en": "Water & Sanitation"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — वडागत खानेपानी र फोहोर व्यवस्थापन योजना।",
+            "en": "TO BE FILLED — Ward-level drinking water and waste management priorities."
+          }
+        },
+        {
+          "icon": "route",
+          "title": {
+            "ne": "सडक र पैदलयात्री सुरक्षा",
+            "en": "Roads & Walkability"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — सुरक्षित फुटपाथ, सडक बत्ती र ट्राफिक सुधार।",
+            "en": "TO BE FILLED — Safer footpaths, street lighting, and local mobility."
+          }
+        },
+        {
+          "icon": "graduation-cap",
+          "title": {
+            "ne": "सामुदायिक विद्यालय र स्वास्थ्य",
+            "en": "Public Schools & Health"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — वडाभित्रका विद्यालय र आधारभूत स्वास्थ्य केन्द्र सुधार।",
+            "en": "TO BE FILLED — Strengthening community schools and primary health clinics."
+          }
+        },
+        {
+          "icon": "trees",
+          "title": {
+            "ne": "सार्वजनिक स्थान र सम्पदा",
+            "en": "Public Spaces & Heritage"
+          },
+          "summary": {
+            "ne": "TO BE FILLED — खुला चौर, पाटी–पौवा र स्थानीय सम्पदा संरक्षण।",
+            "en": "TO BE FILLED — Protecting open spaces, parks, and local heritage."
+          }
+        }
+      ]
+    }
+  ]
+}

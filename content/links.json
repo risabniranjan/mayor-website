@@ -1,0 +1,40 @@
+{
+  "socials": [
+    {
+      "id": "facebook",
+      "label": { "ne": "फेसबुक", "en": "Facebook" },
+      "url": "https://www.facebook.com/sumanashresthasecretariat"
+    },
+    {
+      "id": "instagram",
+      "label": { "ne": "इन्स्टाग्राम", "en": "Instagram" },
+      "url": "https://www.instagram.com/sumanashrestha_official/"
+    },
+    {
+      "id": "x",
+      "label": { "ne": "एक्स (X)", "en": "X" },
+      "url": "https://twitter.com/SumanaShrestha"
+    },
+    {
+      "id": "youtube",
+      "label": { "ne": "युट्युब", "en": "YouTube" },
+      "url": "https://www.youtube.com/@sumanashresthaofficial/"
+    },
+    {
+      "id": "tiktok",
+      "label": { "ne": "टिकटक", "en": "TikTok" },
+      "url": "https://www.tiktok.com/@sumanashresthaofficial"
+    },
+    {
+      "id": "substack",
+      "label": { "ne": "सबस्ट्याक", "en": "Substack" },
+      "url": "https://sumanashrestha.substack.com/"
+    }
+  ],
+  "records": {
+    "ministry_worklog": "https://docs.google.com/spreadsheets/d/1DX-mLa9rHDZ1ulXhifxWelHl83zAzMJKQFbP_iguFCY/edit?usp=sharing",
+    "ministry_100_days_canva": "https://www.canva.com/design/DAGNDIgvKa4/Bi6kPniSM7Or-6_RMTD8eA/view",
+    "covid_alliance": "https://alliance4nep.github.io/initiatives.html",
+    "medication_for_nepal": "https://archive.nepalitimes.com/blogs/thebrief/2016/06/28/obama-praises-medication-for-nepal/"
+  }
+}

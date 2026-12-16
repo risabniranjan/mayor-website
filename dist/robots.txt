@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sumanashrestha.com.np/sitemap.xml

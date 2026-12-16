@@ -1,0 +1,185 @@
+{
+  "name": {
+    "ne": "सुमना श्रेष्ठ",
+    "en": "Sumana Shrestha"
+  },
+  "role": {
+    "ne": "काठमाडौं महानगरपालिकाको मेयर पदकी उम्मेदवार",
+    "en": "Candidate for Mayor, Kathmandu Metropolitan City"
+  },
+  "role_source": "https://kathmandupost.com/national/2026/11/18/ex-minister-sumana-shrestha-announces-bid-for-kathmandu-mayor",
+  "headline": {
+    "ne": "काठमाडौंको समृद्धि, सुशासन र रूपान्तरण",
+    "en": "Prosperity, good governance and transformation for Kathmandu",
+    "translation_needs_review": false
+  },
+  "intro": {
+    "ne": "पूर्व शिक्षा, विज्ञान तथा प्रविधि मन्त्री, व्यवस्थापन परामर्शदाता, उद्यमी र नागरिक अभियन्ता — अब काठमाडौंको नेतृत्वका लागि।",
+    "en": "Former Minister of Education, Science and Technology, management consultant, entrepreneur and civic organiser, now running to lead Kathmandu.",
+    "translation_needs_review": true
+  },
+  "hero_portrait": {
+    "src": "/assets/images/hero-portrait-600.webp",
+    "srcset": "/assets/images/hero-portrait-300.webp 300w, /assets/images/hero-portrait-600.webp 395w",
+    "sizes": "(max-width: 767px) 92vw, 395px",
+    "width": 395,
+    "height": 600,
+    "alt": {
+      "ne": "सिंहदरबार अगाडि सुमना श्रेष्ठको तस्वीर",
+      "en": "Sumana Shrestha standing in front of Singha Durbar in Kathmandu"
+    },
+    "credit": "sumanashrestha.com.np (provisional; campaign to confirm original & permission)",
+    "verified": true
+  },
+  "short_story": {
+    "heading": {
+      "ne": "को हुन् सुमना श्रेष्ठ",
+      "en": "Who she is",
+      "translation_needs_review": true
+    },
+    "summary": {
+      "ne": "सुमना श्रेष्ठ तालिमले व्यवस्थापन परामर्शदाता, रुचिले उद्यमी र परिस्थितिले अभियन्ता बनेकी हुन्। विदेशमा वित्त र परामर्श क्षेत्रमा काम गरेकी उनी २०७२ (सन् २०१५) मा भूकम्प राहत कार्यका लागि नेपाल फर्किइन् र यतै बसिन्। काष्ठमण्डप र रानीपोखरी संरक्षणजस्ता नागरिक अभियानको नेतृत्व गर्दै उनी दोस्रो संघीय संसद्‍मा सांसद बनिन् र शिक्षा, विज्ञान तथा प्रविधि मन्त्रालयको नेतृत्व गरिन्।",
+      "en": "Sumana Shrestha trained as a management consultant, is an entrepreneur by interest and became an activist out of necessity. She worked in finance and consulting abroad, returned to Nepal in 2015, and stayed to work on earthquake relief. She went on to organise civic campaigns including Kasthamandap and Rani Pokhari conservation, served in the second Federal Parliament and led the education ministry.",
+      "translation_needs_review": true
+    },
+    "ward_note": {
+      "ne": "काठमाडौं महानगरपालिका वडा नं. २६ की स्थायी बासिन्दा।",
+      "en": "A permanent resident of Kathmandu's Ward 26.",
+      "source": "https://kathmandupost.com/national/2026/11/18/ex-minister-sumana-shrestha-announces-bid-for-kathmandu-mayor",
+      "verified": false
+    },
+    "photo": {
+      "src": "/assets/images/story-ministry-640.webp",
+      "srcset": "/assets/images/story-ministry-360.webp 360w, /assets/images/story-ministry-640.webp 640w",
+      "sizes": "(max-width: 767px) 92vw, 480px",
+      "width": 640,
+      "height": 640,
+      "alt": {
+        "ne": "शिक्षा, विज्ञान तथा प्रविधि मन्त्रालयको कार्यकक्षमा सुमना श्रेष्ठ",
+        "en": "Sumana Shrestha working at her desk during her tenure as Education Minister"
+      },
+      "credit": "sumanashrestha.com.np (provisional; campaign to confirm original & permission)",
+      "verified": true
+    }
+  },
+  "values": [
+    {
+      "ne": "‘यस्तै त हो नि’ भनेर यथास्थितिमा नरोकिई समाधानतर्फ बहसको सुरुवात गर्ने।",
+      "en": "Don't accept \"that's just how it is\". Start a conversation toward a solution.",
+      "source": "https://sumanashrestha.com.np/en/",
+      "verified": true
+    },
+    {
+      "ne": "प्रयास गर्ने, सिक्ने र काम गर्ने समाधान ननिस्किएसम्म निरन्तर प्रयास गरिरहने।",
+      "en": "Try, learn, try again until something works.",
+      "source": "https://sumanashrestha.com.np/en/",
+      "verified": true
+    },
+    {
+      "ne": "सबै नेपालीले नेपालमै गुणस्तरीय जीवनको सपना देख्ने र अवसर पाउने वातावरण हुनुपर्छ।",
+      "en": "Everyone should be able to dream of a good life in Nepal.",
+      "source": "https://sumanashrestha.com.np/en/",
+      "verified": true
+    },
+    {
+      "ne": "व्यक्तिमा होइन, आफैँ टिक्ने र चल्ने प्रणाली निर्माण गर्ने।",
+      "en": "Build systems that sustain themselves.",
+      "source": "https://sumanashrestha.com.np/en/about/expertise/",
+      "verified": true
+    }
+  ],
+  "education": [
+    {
+      "qualification": { "ne": "एमबीए (MBA)", "en": "MBA" },
+      "institution": { "ne": "एमआइटी स्लोन स्कूल अफ म्यानेजमेन्ट, अमेरिका", "en": "MIT Sloan School of Management, USA" },
+      "verified": true
+    },
+    {
+      "qualification": { "ne": "बीए, अर्थशास्त्र र गणित (म्याग्ना कम लाउडे)", "en": "BA, economics and mathematics, magna cum laude with honors" },
+      "institution": { "ne": "ब्रिन मार कलेज (गणित विषय हेभरफोर्ड कलेज — शब्द पुष्टि बाँकी)", "en": "Bryn Mawr College; sources note mathematics major at Haverford College (wording to confirm)" },
+      "verified": false
+    },
+    {
+      "qualification": { "ne": "ए-लेभल (A-levels)", "en": "A-levels" },
+      "institution": { "ne": "बुढानिलकण्ठ स्कूल, काठमाडौं", "en": "Budhanilkantha School, Kathmandu" },
+      "verified": true
+    },
+    {
+      "qualification": { "ne": "एसएलसी (SLC)", "en": "School Leaving Certificate" },
+      "institution": { "ne": "सरस्वती बोर्डिङ उच्च मावि, क्षेत्रपाटी, काठमाडौं", "en": "Saraswati Boarding Higher Secondary School, Chhetrapati, Kathmandu" },
+      "verified": true
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2015",
+      "date_ne": "२०७२ (सन् २०१५)",
+      "milestone": {
+        "ne": "नेपाल फर्किएर बीसीजीमार्फत तीन महिना विश्व खाद्य कार्यक्रमको भूकम्प प्रतिकार्यमा सहभागी",
+        "en": "Returns to Nepal; joins World Food Programme earthquake response for three months through BCG"
+      },
+      "source": "https://sumanashrestha.com.np/en/about/biography/",
+      "verified": true
+    },
+    {
+      "date": "2016",
+      "date_ne": "२०१६",
+      "milestone": {
+        "ne": "मेडिकेसन फर नेपाल पहल ग्लोबल आन्त्रप्रेनरशिप समिटमा सम्मानित",
+        "en": "Medication for Nepal recognised at Global Entrepreneurship Summit"
+      },
+      "source": "https://archive.nepalitimes.com/blogs/thebrief/2016/06/28/obama-praises-medication-for-nepal/",
+      "verified": true
+    },
+    {
+      "date": "2022",
+      "date_ne": "२०७९",
+      "milestone": {
+        "ne": "प्रतिनिधिसभा सदस्यमा निर्वाचित (समानुपातिक, आदिवासी जनजाति)",
+        "en": "Elected to the House of Representatives, proportional representation (indigenous)"
+      },
+      "source": "https://sumanashrestha.com.np/en/about/biography/",
+      "verified": true
+    },
+    {
+      "date": "2024-03-06",
+      "date_ne": "२०८० फागुन २३ (६ मार्च २०२४)",
+      "milestone": {
+        "ne": "शिक्षा, विज्ञान तथा प्रविधि मन्त्रीमा नियुक्त",
+        "en": "Becomes Minister of Education, Science and Technology"
+      },
+      "source": "https://kathmandupost.com/national/2026/11/18/ex-minister-sumana-shrestha-announces-bid-for-kathmandu-mayor",
+      "verified": true
+    },
+    {
+      "date": "2024-06-18",
+      "date_ne": "असार ४, २०८१",
+      "milestone": {
+        "ne": "मन्त्रालयमा पहिलो १०० दिनको प्रगति विवरण सार्वजनिक",
+        "en": "Presents first 100 days progress report at the Ministry"
+      },
+      "source": "https://sumanashrestha.com.np/ministry/2024-06/100-days-presentation/",
+      "verified": true
+    },
+    {
+      "date": "2025-02-02",
+      "date_ne": "२०८१ माघ २० (२ फेब्रुअरी २०२५)",
+      "milestone": {
+        "ne": "वीरगन्ज–काठमाडौं सुन्ने यात्रा सुरु",
+        "en": "Starts Birgunj to Kathmandu listening journey"
+      },
+      "source": "https://sumanashrestha.com.np/en/initiatives/2025-02/birgunj-ktm-yatra/",
+      "verified": true
+    },
+    {
+      "date": "2026-11-18",
+      "date_ne": "२०८३ मंसिर २ (१८ नोभेम्बर २०२६)",
+      "milestone": {
+        "ne": "काठमाडौं महानगरपालिकाको मेयर पदमा उम्मेदवारी घोषणा",
+        "en": "Announces candidacy for Mayor of Kathmandu Metropolitan City"
+      },
+      "source": "https://kathmandupost.com/national/2026/11/18/ex-minister-sumana-shrestha-announces-bid-for-kathmandu-mayor",
+      "verified": true
+    }
+  ]
+}

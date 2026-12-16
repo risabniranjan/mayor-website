@@ -1,0 +1,156 @@
+{
+  "records": [
+    {
+      "slug": "kasthamandap-ranipokhari-heritage",
+      "category": "civic",
+      "status": "Initiated",
+      "date": "2018-03-08",
+      "date_label": { "ne": "२०७२–२०७५ (२०१५–२०१८)", "en": "2015–2018" },
+      "featured_home": true,
+      "title": {
+        "ne": "काष्ठमण्डप पुनर्निर्माण र रानीपोखरी संरक्षण अभियान",
+        "en": "Kasthamandap Reconstruction & Save Rani Pokhari",
+        "translation_needs_review": true
+      },
+      "summary": {
+        "ne": "भूकम्पपछिको काष्ठमण्डप पुनर्निर्माण समितिको कार्यालय व्यवस्थापनको अध्यक्षता तथा ऐतिहासिक रानीपोखरी संरक्षण उपसमितिमा संलग्न भई स्थानीय सम्पदा संरक्षणमा नागरिक अगुवाइ।",
+        "en": "Chaired office management for Kasthamandap Reconstruction and served on the Save Rani Pokhari management sub-committee, helping mobilise Kathmandu residents to protect historic civic heritage.",
+        "translation_needs_review": true
+      },
+      "image": "/assets/images/sumana-singhadurbar.webp",
+      "source": "https://sumanashrestha.com.np/en/about/expertise/",
+      "verified": true
+    },
+    {
+      "slug": "ministry-worklog-120-days",
+      "category": "ministry",
+      "status": "Done",
+      "date": "2024-06-18",
+      "date_label": { "ne": "फागुन २०८० – असार २०८१", "en": "Mar–Jul 2024" },
+      "featured_home": true,
+      "title": {
+        "ne": "शिक्षा मन्त्रालय: १०० र १२० दिनको सार्वजनिक कार्य विवरण",
+        "en": "Ministry of Education: 100-Day & 120-Day Public Work Log",
+        "translation_needs_review": false
+      },
+      "summary": {
+        "ne": "शिक्षा, विज्ञान तथा प्रविधि मन्त्रीका रूपमा १२० दिन (फाल्गुन २३, २०८० – असार २३, २०८१) मा गरिएका ११० वटा कार्यको सार्वजनिक स्प्रेडशिट अभिलेख तथा १०० दिनको प्रगति प्रस्तुति।",
+        "en": "Published the 100-day progress presentation and a public 120-day work log spreadsheet documenting 110 policy, governance, and administrative actions across higher education, schools, and technical skills.",
+        "translation_needs_review": true
+      },
+      "image": "/assets/images/20810304_report.webp",
+      "source": "https://docs.google.com/spreadsheets/d/1DX-mLa9rHDZ1ulXhifxWelHl83zAzMJKQFbP_iguFCY/edit?usp=sharing",
+      "verified": true
+    },
+    {
+      "slug": "bill-hackathon-public-lawmaking",
+      "category": "initiatives",
+      "status": "Initiated",
+      "date": "2023-02",
+      "date_label": { "ne": "फेब्रुअरी २०२३", "en": "Feb 2023" },
+      "featured_home": true,
+      "title": {
+        "ne": "विधेयक मन्थन (Bill Hackathon): कानून निर्माणमा जनसहभागिता",
+        "en": "Bill Hackathon: Public Participation in Lawmaking",
+        "translation_needs_review": true
+      },
+      "summary": {
+        "ne": "संसद्‍मा दर्ता भएका विधेयकहरूमा सर्वसाधारण र सरोकारवालाको सुझाव संकलन गरी संशोधन प्रक्रियामा जोड्ने सहभागीतामूलक मञ्चको सुरुवात।",
+        "en": "Initiated a public consultation platform inviting citizens and domain stakeholders to review bills tabled in Parliament and contribute to legislative amendments.",
+        "translation_needs_review": true
+      },
+      "image": "/assets/images/hackathon.webp",
+      "source": "https://sumanashrestha.com.np/en/initiatives/2023-02/bill-hackathon/",
+      "verified": true
+    },
+    {
+      "slug": "parliamentary-calendar",
+      "category": "parliament",
+      "status": "Raised",
+      "date": "2023-01",
+      "date_label": { "ne": "जनवरी २०२३", "en": "Jan 2023" },
+      "featured_home": false,
+      "title": {
+        "ne": "संसदीय क्यालेन्डर निर्माणको पैरवी",
+        "en": "Parliamentary calendar advocacy",
+        "translation_needs_review": true
+      },
+      "summary": {
+        "ne": "प्रतिनिधिसभाको कार्यतालिका अनुमानयोग्य बनाउन नियमावली मस्यौदा समिति, सदन र सञ्चारमार्फत संसदीय क्यालेन्डरको माग र खाका प्रस्तुत।",
+        "en": "Advocated for an annual House of Representatives calendar through speeches, articles, media explainers, and draft calendar templates.",
+        "translation_needs_review": true
+      },
+      "image": "/assets/images/calendar.webp",
+      "source": "https://sumanashrestha.com.np/en/initiatives/2023-01/parliamentary-calendar/",
+      "verified": true
+    },
+    {
+      "slug": "birgunj-ktm-yatra",
+      "category": "initiatives",
+      "status": "Done",
+      "date": "2025-02-02",
+      "date_label": { "ne": "फेब्रुअरी २०२५", "en": "Feb 2025" },
+      "featured_home": false,
+      "title": {
+        "ne": "वीरगन्ज–काठमाडौं सुन्ने यात्रा",
+        "en": "Birgunj to Kathmandu listening journey",
+        "translation_needs_review": false
+      },
+      "summary": {
+        "ne": "पाँच दिनसम्म स्थानीय बासिन्दा, शिक्षक, विद्यार्थी र सर्वसाधारणसँग भेटघाट गरी शिक्षा, सेवा प्रवाह र जनजीविकाका सवाल सुनेको यात्रा।",
+        "en": "Five-day journey from Birgunj to Kathmandu meeting and listening to residents, teachers, and communities along the route.",
+        "translation_needs_review": true
+      },
+      "image": "/assets/images/birgunj-ktm.webp",
+      "source": "https://sumanashrestha.com.np/en/initiatives/2025-02/birgunj-ktm-yatra/",
+      "verified": true
+    },
+    {
+      "slug": "teacher-transfer-directive",
+      "category": "ministry",
+      "status": "Done",
+      "date": "2024-05",
+      "date_label": { "ne": "मे २०२४", "en": "May 2024" },
+      "featured_home": false,
+      "title": {
+        "ne": "शिक्षक सरुवा निर्देशिका",
+        "en": "Teacher transfer directive",
+        "translation_needs_review": false
+      },
+      "summary": {
+        "ne": "सामुदायिक विद्यालयका शिक्षक सरुवालाई सरल, अनुमानयोग्य र पारदर्शी बनाउन IEMIS र स्थानीय तहको वेबसाइटमार्फत रिक्त पद सार्वजनिक गर्ने निर्देशिका। (अन्तिम कार्यान्वयन अवस्था पुष्टि बाँकी)",
+        "en": "Directive intended to make community-school teacher transfers simple, predictable, and transparent through public vacancy listings. (Final outcome awaiting confirmation)",
+        "translation_needs_review": true
+      },
+      "image": "/assets/images/shikshak-saruwa-nirdeshika.webp",
+      "source": "https://sumanashrestha.com.np/en/initiatives/2024-05/shikshak-saruwa-nirdeshika/",
+      "verified": false
+    }
+  ],
+  "parliamentary_priorities": [
+    {
+      "ne": "सूचना प्रविधि रोजगारी: अनौपचारिक तालिम र बुटक्याम्पमार्फत प्रविधि सीप विकास",
+      "en": "Tech jobs: build technology skills through informal training and bootcamps",
+      "source": "https://sumanashrestha.com.np/en/priorities/",
+      "verified": true
+    },
+    {
+      "ne": "संसदीय क्यालेन्डर: संसद्को कार्यतालिका अनुमानयोग्य बनाउने",
+      "en": "Parliamentary calendar: make parliament's schedule predictable",
+      "source": "https://sumanashrestha.com.np/en/priorities/",
+      "verified": true
+    },
+    {
+      "ne": "प्रवासी नेपालीको सहभागिता: विदेशमा रहेका नेपालीको सीप र सञ्जाल उपयोग",
+      "en": "Engaging the diaspora: draw on overseas Nepalis' skills and networks",
+      "source": "https://sumanashrestha.com.np/en/priorities/",
+      "verified": true
+    },
+    {
+      "ne": "राजनीतिक उत्तराधिकार: नयाँ विचार र नेतृत्वका लागि स्थान निर्माण",
+      "en": "Political succession: make room for new ideas and leaders",
+      "source": "https://sumanashrestha.com.np/en/priorities/",
+      "verified": true
+    }
+  ]
+}
