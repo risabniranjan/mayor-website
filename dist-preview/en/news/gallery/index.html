@@ -5,7 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Photo Gallery | Sumana Shrestha</title>
   <meta name="description" content="Meet Sumana Shrestha, see her public record and take part in her campaign for Mayor of Kathmandu.">
-  <link rel="icon" href="/assets/icons/favicon.svg" type="image/svg+xml">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="/assets/brand/logo/mark-light.webp" type="image/webp">
   <link rel="canonical" href="https://sumanashrestha.com.np/en/news/gallery/">
   <link rel="alternate" hreflang="ne" href="https://sumanashrestha.com.np/news/gallery/">
   <link rel="alternate" hreflang="en" href="https://sumanashrestha.com.np/en/news/gallery/">
@@ -16,67 +17,36 @@
   <meta property="og:url" content="https://sumanashrestha.com.np/en/news/gallery/">
   <meta property="og:image" content="https://sumanashrestha.com.np/assets/images/og-share.jpg">
   <meta property="og:locale" content="en_US">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@600;700&family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,600&family=Mukta:wght@400;600;700&display=swap">
+  <link rel="preload" href="/assets/fonts/AnekDevanagari.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="stylesheet" href="/assets/css/tokens.css">
   <link rel="stylesheet" href="/assets/css/base.css">
+  <link rel="stylesheet" href="/assets/css/layout.css">
   <link rel="stylesheet" href="/assets/css/components.css">
+  <link rel="stylesheet" href="/assets/css/pages.css">
 </head>
-<body>
-  <div class="scroll-progress" aria-hidden="true"><div class="scroll-progress-bar" data-scroll-progress></div></div>
+<body class="">
   <a class="skip-link" href="#main">Skip to main content</a>
   <div class="preview-banner" role="status">Preview build — includes unverified items (hidden in production build)</div>
   <header class="site-header" data-site-header>
     <div class="container header-inner">
       <a class="site-brand" href="/en/">
-        <span class="brand-mark" aria-hidden="true"></span>
-        <span>Sumana Shrestha</span>
+        <img class="brand-lockup" src="/assets/brand/logo/horizontal-light.webp" alt="Sumana Shrestha" width="200" height="77">
+        <img class="brand-mark-mobile" src="/assets/brand/logo/mark-light.webp" alt="Sumana Shrestha" width="33" height="38">
       </a>
 
-      <nav class="desktop-nav" aria-label="Primary navigation">
+      <nav class="desktop-nav" data-desktop-nav aria-label="Primary navigation">
         <ul class="nav-list">
           <li><a class="nav-link" href="/en/about/">About</a></li><li><a class="nav-link" href="/en/vision/">Vision</a></li><li><a class="nav-link" href="/en/work/">Her Work</a></li><li><a class="nav-link" href="/en/news/" aria-current="page">News &amp; Media</a></li><li><a class="nav-link" href="/en/events/">Events</a></li>
         </ul>
+        <span class="nav-diamond" data-nav-diamond aria-hidden="true"></span>
       </nav>
 
       <div class="header-actions">
-        <a class="lang-switch" href="/" hreflang="ne" aria-label="नेपालीमा हेर्नुहोस्">नेपाली</a>
-        <a class="btn btn-primary header-join-desktop" href="/en/get-involved/">Get Involved <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
-        <button class="menu-toggle" type="button" data-menu-open aria-expanded="false" aria-controls="mobile-menu" aria-label="Open navigation menu">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
-            <line x1="3" y1="6" x2="21" y2="6"></line>
-            <line x1="3" y1="12" x2="21" y2="12"></line>
-            <line x1="3" y1="18" x2="21" y2="18"></line>
-          </svg>
-        </button>
+        <a class="lang-switch" data-lang-switch href="/news/gallery/" hreflang="ne" aria-label="नेपालीमा हेर्नुहोस्">नेपाली</a>
+        <a class="btn-accent header-join-desktop" href="/en/get-involved/">Get Involved</a>
       </div>
     </div>
   </header>
-
-  <div class="mobile-drawer" id="mobile-menu" data-mobile-drawer role="dialog" aria-modal="true" aria-label="Mobile navigation" hidden>
-    <div class="mobile-drawer-top">
-      <span class="site-brand">
-        <span class="brand-mark" aria-hidden="true"></span>
-        <span>Sumana Shrestha</span>
-      </span>
-      <button class="menu-toggle" type="button" data-menu-close aria-label="Close navigation menu">
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
-          <line x1="5" y1="5" x2="19" y2="19"></line>
-          <line x1="19" y1="5" x2="5" y2="19"></line>
-        </svg>
-      </button>
-    </div>
-    <nav aria-label="Mobile primary navigation">
-      <ul class="mobile-nav-list">
-        <li><a class="mobile-nav-link" href="/en/about/">About</a></li><li><a class="mobile-nav-link" href="/en/vision/">Vision</a></li><li><a class="mobile-nav-link" href="/en/work/">Her Work</a></li><li><a class="mobile-nav-link" href="/en/news/" aria-current="page">News &amp; Media</a></li><li><a class="mobile-nav-link" href="/en/events/">Events</a></li><li><a class="mobile-nav-link" href="/en/contact/">Contact</a></li>
-      </ul>
-    </nav>
-    <div class="mobile-drawer-footer">
-      <a class="btn btn-primary" href="/en/get-involved/">Get Involved <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
-      <a class="lang-switch" href="/" hreflang="ne">नेपालीमा हेर्नुहोस्</a>
-    </div>
-  </div>
 
   <main id="main">
     
@@ -90,55 +60,91 @@
         <div class="gallery-grid">
       <figure class="gallery-card">
         <img src="/assets/images/sumana-singhadurbar.webp" alt="Sumana Shrestha at Singha Durbar" loading="lazy">
-        <figcaption class="gallery-caption">Sumana Shrestha at Singha Durbar (provisional caption; original file &amp; permission to confirm) <span class="badge-unverified">Unverified</span></figcaption>
+        <figcaption class="gallery-caption">Sumana Shrestha at Singha Durbar (provisional caption; original file &amp; permission to confirm) <span class="status-label"><span class="diamond" aria-hidden="true"></span>Unverified</span></figcaption>
       </figure>
       <figure class="gallery-card">
         <img src="/assets/images/sumana-ed-ministry.webp" alt="Sumana Shrestha, education ministry period" loading="lazy">
-        <figcaption class="gallery-caption">Sumana Shrestha, education ministry period (provisional) <span class="badge-unverified">Unverified</span></figcaption>
+        <figcaption class="gallery-caption">Sumana Shrestha, education ministry period (provisional) <span class="status-label"><span class="diamond" aria-hidden="true"></span>Unverified</span></figcaption>
       </figure>
       <figure class="gallery-card">
         <img src="/assets/images/sumana-dash2.webp" alt="Sumana Shrestha speaking in Parliament" loading="lazy">
-        <figcaption class="gallery-caption">Sumana Shrestha, parliamentary work (provisional) <span class="badge-unverified">Unverified</span></figcaption>
+        <figcaption class="gallery-caption">Sumana Shrestha, parliamentary work (provisional) <span class="status-label"><span class="diamond" aria-hidden="true"></span>Unverified</span></figcaption>
       </figure></div>
       </div>
     </section>
   
   </main>
 
-  <button class="back-to-top" type="button" data-back-to-top aria-label="Back to top">
-    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-      <line x1="12" y1="19" x2="12" y2="5"></line>
-      <polyline points="5 12 12 5 19 12"></polyline>
-    </svg>
-  </button>
+  <div class="mobile-bottom-bar" data-mobile-bottom-bar >
+    <button class="mobile-menu-btn" type="button" data-menu-open aria-expanded="false" aria-controls="mobile-menu">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+        <line x1="3" y1="6" x2="21" y2="6"></line>
+        <line x1="3" y1="12" x2="21" y2="12"></line>
+        <line x1="3" y1="18" x2="21" y2="18"></line>
+      </svg>
+      <span>Menu</span>
+    </button>
+    <a class="btn-accent" href="/en/get-involved/">Get Involved</a>
+  </div>
 
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
-        <div>
-          <p><strong>Sumana Shrestha</strong></p>
-          <p class="footer-note">Sumana Shrestha, candidate for Mayor of Kathmandu Metropolitan City.</p>
-          <p class="footer-note">Campaign office address, phone and official email will be added once confirmed.</p>
-        </div>
-        <div>
-          <h2 class="footer-heading">Pages</h2>
-          <ul class="footer-links">
-            <li><a href="/en/about/">About</a></li><li><a href="/en/vision/">Vision</a></li><li><a href="/en/work/">Her Work</a></li><li><a href="/en/news/">News &amp; Media</a></li><li><a href="/en/events/">Events</a></li><li><a href="/en/get-involved/">Get Involved</a></li><li><a href="/en/contact/">Contact</a></li><li><a href="/en/privacy/">Privacy Policy (draft)</a></li>
-          </ul>
-        </div>
-        <div>
-          <h2 class="footer-heading">Connect</h2>
-          <ul class="footer-links">
-            <li><a href="https://www.facebook.com/sumanashresthasecretariat">Facebook</a></li><li><a href="https://www.instagram.com/sumanashrestha_official/">Instagram</a></li><li><a href="https://twitter.com/SumanaShrestha">X</a></li><li><a href="https://www.youtube.com/@sumanashresthaofficial/">YouTube</a></li><li><a href="https://www.tiktok.com/@sumanashresthaofficial">TikTok</a></li><li><a href="https://sumanashrestha.substack.com/">Substack</a></li>
-          </ul>
-        </div>
-      </div>
-      <div class="footer-bottom">
-        <span>© 2026 [Campaign legal name pending]</span>
-        <a href="/en/privacy/">Privacy Policy (draft)</a>
+  <div class="mobile-menu-sheet" id="mobile-menu" data-mobile-drawer role="dialog" aria-modal="true" aria-label="Mobile navigation" hidden>
+    <div class="mobile-menu-top">
+      <a href="/en/">
+        <img src="/assets/brand/logo/horizontal-dark.webp" alt="Sumana Shrestha" width="160" height="62" style="height:38px;width:auto;">
+      </a>
+      <button class="mobile-close-btn" type="button" data-menu-close aria-label="Close navigation menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+          <line x1="5" y1="5" x2="19" y2="19"></line>
+          <line x1="19" y1="5" x2="5" y2="19"></line>
+        </svg>
+      </button>
+    </div>
+    <nav aria-label="Mobile primary navigation">
+      <ul class="mobile-nav-list">
+        <li><a class="mobile-nav-link" style="transition-delay:0ms" href="/en/about/"><span>About</span></a></li><li><a class="mobile-nav-link" style="transition-delay:40ms" href="/en/vision/"><span>Vision</span></a></li><li><a class="mobile-nav-link" style="transition-delay:80ms" href="/en/work/"><span>Her Work</span></a></li><li><a class="mobile-nav-link" style="transition-delay:120ms" href="/en/news/" aria-current="page"><span class="diamond" aria-hidden="true"></span><span>News &amp; Media</span></a></li><li><a class="mobile-nav-link" style="transition-delay:160ms" href="/en/events/"><span>Events</span></a></li><li><a class="mobile-nav-link" style="transition-delay:200ms" href="/en/get-involved/"><span>Get Involved</span></a></li><li><a class="mobile-nav-link" style="transition-delay:240ms" href="/en/contact/"><span>Contact</span></a></li>
+      </ul>
+    </nav>
+    <div class="mobile-menu-footer">
+      <a class="lang-switch" style="color:var(--cream);border-color:var(--rule-dark);" data-lang-switch href="/news/gallery/" hreflang="ne">नेपालीमा हेर्नुहोस्</a>
+      <div style="display:flex;gap:12px;font-size:0.875rem;">
+        <a href="https://www.facebook.com/sumanashresthasecretariat">Facebook</a><a href="https://www.instagram.com/sumanashrestha_official/">Instagram</a><a href="https://twitter.com/SumanaShrestha">X</a><a href="https://www.youtube.com/@sumanashresthaofficial/">YouTube</a>
       </div>
     </div>
-  </footer>
+  </div>
+
+  <div class="site-footer-wrap">
+    <div class="woven-strip" aria-hidden="true"></div>
+    <footer class="site-footer band-ink">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <a href="/en/">
+              <img class="footer-lockup" src="/assets/brand/logo/horizontal-dark.webp" alt="Sumana Shrestha" width="200" height="77">
+            </a>
+            <p class="footer-tagline">Independent Candidate • Kathmandu Metropolitan City Mayor</p>
+            <p class="footer-hashtag">#Sumana4KTM</p>
+            <p class="footer-tagline" style="margin-top:12px;opacity:0.75;">Campaign office address, phone and official email will be added once confirmed.</p>
+          </div>
+          <div>
+            <h2 class="footer-heading">Pages</h2>
+            <ul class="footer-links">
+              <li><a href="/en/about/">About</a></li><li><a href="/en/vision/">Vision</a></li><li><a href="/en/work/">Her Work</a></li><li><a href="/en/news/">News &amp; Media</a></li><li><a href="/en/events/">Events</a></li><li><a href="/en/get-involved/">Get Involved</a></li><li><a href="/en/contact/">Contact</a></li><li><a href="/en/privacy/">Privacy Policy (draft)</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="footer-heading">Connect</h2>
+            <ul class="footer-links">
+              <li><a href="https://www.facebook.com/sumanashresthasecretariat">Facebook ↗</a></li><li><a href="https://www.instagram.com/sumanashrestha_official/">Instagram ↗</a></li><li><a href="https://twitter.com/SumanaShrestha">X ↗</a></li><li><a href="https://www.youtube.com/@sumanashresthaofficial/">YouTube ↗</a></li><li><a href="https://www.tiktok.com/@sumanashresthaofficial">TikTok ↗</a></li><li><a href="https://sumanashrestha.substack.com/">Substack ↗</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2026 [Campaign legal name pending]</span>
+          <a href="/en/privacy/">Privacy Policy (draft)</a>
+        </div>
+      </div>
+    </footer>
+  </div>
 
   <script src="/assets/js/main.js" defer></script>
   <script src="/assets/js/forms.js" defer></script>

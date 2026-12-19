@@ -4,7 +4,13 @@ function renderAbout({ lang, ui, profile, preview }) {
   const filterVerified = (arr) => (preview ? arr : arr.filter((i) => i.verified === true));
 
   const valuesHtml = filterVerified(profile.values)
-    .map((v) => `<li class="record-card"><h3>${esc(v[lang])}</h3></li>`)
+    .map(
+      (v, idx) => `
+      <li class="value-item">
+        <span class="status-label" style="margin-bottom:8px;"><span class="diamond" aria-hidden="true"></span>0${idx + 1}</span>
+        <h3>${esc(v[lang])}</h3>
+      </li>`
+    )
     .join("");
 
   const eduHtml = filterVerified(profile.education)
@@ -39,7 +45,7 @@ function renderAbout({ lang, ui, profile, preview }) {
     <section class="band">
       <div class="container">
         <h2 style="margin-bottom: 1.5rem;">${lang === "ne" ? "मूल्य र दृष्टिकोण" : "Values"}</h2>
-        <ul class="record-cards" style="grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));">
+        <ul class="values-grid">
           ${valuesHtml}
         </ul>
       </div>
@@ -62,25 +68,35 @@ function renderAbout({ lang, ui, profile, preview }) {
 
 function renderVision({ lang, ui, vision, wards }) {
   const wardBase = lang === "ne" ? "/wards/" : "/en/wards/";
-  const wardChips = wards.wards
-    .map((w) => `<a class="ward-chip" href="${esc(wardBase + w.slug + "/")}">${esc(w.number_label)}</a>`)
+  const wardTiles = wards.wards
+    .map((w) => `<a class="ward-tile" style="text-decoration:none;" href="${esc(wardBase + w.slug + "/")}">${esc(w.number_label)}</a>`)
     .join("");
 
   return `
-    <section class="page-hero motif-lattice">
+    <section class="home-section" style="padding-bottom:var(--space-8);">
       <div class="container">
         <h1>${esc(vision.holding.heading[lang])}</h1>
-        <p>${esc(vision.holding.message[lang])}</p>
-        <div class="hero-actions" style="margin-top: 1.5rem;">
-          <a class="btn btn-primary" href="${esc(ui.cta_join.href + "#volunteer-form")}">${esc(vision.holding.cta[lang])} ${ARROW_ICON}</a>
+        <p style="margin-top:var(--space-4);font-size:var(--text-lead);color:var(--ink-muted);">${esc(vision.holding.message[lang])}</p>
+        <div style="margin-top:var(--space-6);">
+          <a class="btn-primary" href="${esc(ui.cta_join.href + "#volunteer-form")}">${esc(vision.holding.cta[lang])} ${ARROW_ICON}</a>
         </div>
+        <div class="woven-strip" style="margin-top:var(--space-8);"></div>
       </div>
     </section>
-    <section class="band band-skylight">
-      <div class="container">
-        <h2 style="margin-bottom: 1rem;">${esc(vision.holding.wards_label[lang])}</h2>
-        <p class="section-lead" style="margin-bottom: 1.5rem;">${esc(vision.holding.wards_hint[lang])}</p>
-        <div class="ward-fallback-list">${wardChips}</div>
+    <section class="home-section" style="padding-top:0;">
+      <div class="container wards-layout">
+        <div>
+          <h2>${esc(vision.holding.wards_label[lang])}</h2>
+          <p style="margin-top:var(--space-2);margin-bottom:var(--space-6);color:var(--ink-muted);">${esc(vision.holding.wards_hint[lang])}</p>
+          <div class="ward-tiles-grid">${wardTiles}</div>
+        </div>
+        <div>
+          <div class="map-stage" data-ward-map-container data-ward-base="${esc(wardBase)}">
+            <div class="map-tooltip" data-map-tooltip hidden></div>
+            <svg class="ward-svg" data-ward-svg viewBox="0 0 600 440" role="img" aria-label="${lang === "ne" ? "काठमाडौं महानगरपालिकाका ३२ वडा" : "Kathmandu Metropolitan City 32 wards"}"></svg>
+            <p style="font-size:0.75rem;color:var(--ink-muted);margin-top:8px;">© OpenStreetMap contributors</p>
+          </div>
+        </div>
       </div>
     </section>
   `;
@@ -96,15 +112,18 @@ function renderWork({ lang, ui, work, preview }) {
       const cat = ui.work_section.categories[item.category] || item.category;
       const st = ui.work_section.statuses[item.status] || item.status;
       return `
-        <article class="record-card" data-work-item data-category="${esc(item.category)}">
-          <div class="record-meta">
-            <span class="tag tag-category">${esc(cat)}</span>
-            <span class="tag">${esc(st)}</span>
+        <article class="work-arch-card" data-work-item data-category="${esc(item.category)}">
+          <a class="work-arch-media" href="${esc(workPath + item.slug + "/")}">
+            <img src="${esc(item.image)}" alt="${esc(item.title[lang])}" loading="lazy">
+          </a>
+          <div class="work-badges">
+            <span class="work-badge">${esc(cat)}</span>
+            <span class="work-badge"><span class="diamond" aria-hidden="true"></span>${esc(st)}</span>
             ${unverifiedBadge(ui, item.verified)}
           </div>
           <h3><a href="${esc(workPath + item.slug + "/")}">${esc(item.title[lang])}</a></h3>
-          <p>${esc(item.summary[lang])}</p>
-          <div class="record-card-footer">
+          <p style="color:var(--ink-muted);">${esc(item.summary[lang])}</p>
+          <div style="display:flex;justify-content:space-between;font-size:var(--text-meta);font-weight:700;">
             <span>${esc(item.date_label[lang])}</span>
             <a href="${esc(item.source)}">${esc(ui.work_section.source_label)} ↗</a>
           </div>
@@ -116,23 +135,31 @@ function renderWork({ lang, ui, work, preview }) {
     .map((p) => `<li class="news-row"><h3>${esc(p[lang])}</h3></li>`)
     .join("");
 
+  const counts = {
+    all: items.length,
+    civic: items.filter((i) => i.category === "civic").length,
+    ministry: items.filter((i) => i.category === "ministry").length,
+    parliament: items.filter((i) => i.category === "parliament").length,
+    initiatives: items.filter((i) => i.category === "initiatives").length
+  };
+
   return `
-    <section class="page-hero motif-lattice">
+    <section class="page-hero">
       <div class="container">
         <h1>${esc(ui.work_section.heading)}</h1>
-        <p>${esc(ui.work_section.lead)}</p>
+        <p style="margin-top:var(--space-3);color:var(--ink-muted);">${esc(ui.work_section.lead)}</p>
       </div>
     </section>
     <section class="band">
       <div class="container">
         <div class="filter-bar" role="group" aria-label="${lang === "ne" ? "श्रेणी छान्नुहोस्" : "Filter by category"}">
-          <button class="filter-btn" type="button" data-filter-btn="all" aria-pressed="true">${lang === "ne" ? "सबै" : "All"}</button>
-          <button class="filter-btn" type="button" data-filter-btn="civic" aria-pressed="false">${esc(ui.work_section.categories.civic)}</button>
-          <button class="filter-btn" type="button" data-filter-btn="ministry" aria-pressed="false">${esc(ui.work_section.categories.ministry)}</button>
-          <button class="filter-btn" type="button" data-filter-btn="parliament" aria-pressed="false">${esc(ui.work_section.categories.parliament)}</button>
-          <button class="filter-btn" type="button" data-filter-btn="initiatives" aria-pressed="false">${esc(ui.work_section.categories.initiatives)}</button>
+          <button class="filter-btn" type="button" data-filter-btn="all" aria-pressed="true">${lang === "ne" ? "सबै" : "All"} (${counts.all})</button>
+          <button class="filter-btn" type="button" data-filter-btn="civic" aria-pressed="false">${esc(ui.work_section.categories.civic)} (${counts.civic})</button>
+          <button class="filter-btn" type="button" data-filter-btn="ministry" aria-pressed="false">${esc(ui.work_section.categories.ministry)} (${counts.ministry})</button>
+          <button class="filter-btn" type="button" data-filter-btn="parliament" aria-pressed="false">${esc(ui.work_section.categories.parliament)} (${counts.parliament})</button>
+          <button class="filter-btn" type="button" data-filter-btn="initiatives" aria-pressed="false">${esc(ui.work_section.categories.initiatives)} (${counts.initiatives})</button>
         </div>
-        <div class="record-cards">${cards}</div>
+        <div class="work-arch-grid">${cards}</div>
       </div>
     </section>
     <section class="band band-tinted" id="parliamentary-priorities">
@@ -255,15 +282,17 @@ function renderGetInvolved({ lang, ui }) {
     <section class="band" id="volunteer-form">
       <div class="container">
         <form class="form-card form-grid" data-campaign-form novalidate>
-          <div class="form-field">
-            <label for="v-name">${lang === "ne" ? "पूरा नाम *" : "Full Name *"}</label>
-            <input id="v-name" name="name" type="text" required>
+          <div class="form-row-2">
+            <div class="field">
+              <label for="v-name">${lang === "ne" ? "पूरा नाम *" : "Full Name *"}</label>
+              <input id="v-name" name="name" type="text" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label for="v-contact">${lang === "ne" ? "फोन वा इमेल *" : "Phone or Email *"}</label>
+              <input id="v-contact" name="contact" type="text" autocomplete="email" required>
+            </div>
           </div>
-          <div class="form-field">
-            <label for="v-contact">${lang === "ne" ? "फोन वा इमेल *" : "Phone or Email *"}</label>
-            <input id="v-contact" name="contact" type="text" required>
-          </div>
-          <div class="form-field">
+          <div class="field">
             <label for="v-ward">${lang === "ne" ? "वडा नं." : "Ward"}</label>
             <select id="v-ward" name="ward" data-ward-prefill>
               <option value="">${lang === "ne" ? "वडा छान्नुहोस्" : "Select ward"}</option>
@@ -271,16 +300,16 @@ function renderGetInvolved({ lang, ui }) {
               <option value="outside">${lang === "ne" ? "काठमाडौं महानगर बाहिर" : "Outside KMC"}</option>
             </select>
           </div>
-          <div class="form-field">
+          <div class="field">
             <label for="v-msg">${lang === "ne" ? "सन्देश वा सीप (ऐच्छिक)" : "Skills or message (optional)"}</label>
             <textarea id="v-msg" name="message" rows="4"></textarea>
           </div>
-          <div class="form-field" style="flex-direction: row; align-items: center; gap: 0.6rem;">
-            <input id="v-consent" name="consent" type="checkbox" required style="width: 1.25rem; min-height: 1.25rem;">
-            <label for="v-consent" style="font-weight: 400;">${lang === "ne" ? "सहभागिताका लागि सम्पर्क गर्न मञ्जुरी छ।" : "I consent to being contacted about volunteering."}</label>
+          <div style="display:flex;align-items:center;gap:12px;">
+            <input id="v-consent" name="consent" type="checkbox" required style="width:20px;height:20px;accent-color:var(--orange);">
+            <label for="v-consent" style="font-weight:600;">${lang === "ne" ? "सहभागिताका लागि सम्पर्क गर्न मञ्जुरी छ।" : "I consent to being contacted about volunteering."}</label>
           </div>
-          <div class="form-status" data-form-status hidden></div>
-          <button class="btn btn-primary" type="submit">${esc(ui.join_band.button)} ${ARROW_ICON}</button>
+          <div class="notice-box" data-form-status hidden></div>
+          <button class="btn-primary" type="submit">${esc(ui.join_band.button)} ${ARROW_ICON}</button>
         </form>
       </div>
     </section>
@@ -301,20 +330,22 @@ function renderContact({ lang, ui, links }) {
     <section class="band">
       <div class="container">
         <form class="form-card form-grid" data-campaign-form novalidate>
-          <div class="form-field">
-            <label for="c-name">${lang === "ne" ? "नाम *" : "Name *"}</label>
-            <input id="c-name" name="name" type="text" required>
+          <div class="form-row-2">
+            <div class="field">
+              <label for="c-name">${lang === "ne" ? "नाम *" : "Name *"}</label>
+              <input id="c-name" name="name" type="text" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label for="c-email">${lang === "ne" ? "इमेल *" : "Email *"}</label>
+              <input id="c-email" name="email" type="email" autocomplete="email" required>
+            </div>
           </div>
-          <div class="form-field">
-            <label for="c-email">${lang === "ne" ? "इमेल *" : "Email *"}</label>
-            <input id="c-email" name="email" type="email" required>
-          </div>
-          <div class="form-field">
+          <div class="field">
             <label for="c-msg">${lang === "ne" ? "सन्देश *" : "Message *"}</label>
             <textarea id="c-msg" name="message" rows="4" required></textarea>
           </div>
-          <div class="form-status" data-form-status hidden></div>
-          <button class="btn btn-primary" type="submit">${lang === "ne" ? "पठाउनुहोस्" : "Submit"} ${ARROW_ICON}</button>
+          <div class="notice-box" data-form-status hidden></div>
+          <button class="btn-primary" type="submit">${lang === "ne" ? "पठाउनुहोस्" : "Submit"} ${ARROW_ICON}</button>
         </form>
         <div class="hero-actions" style="margin-top: 2rem;">${socials}</div>
       </div>

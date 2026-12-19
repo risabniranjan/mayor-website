@@ -1,295 +1,261 @@
 const { esc, unverifiedBadge, ARROW_ICON } = require("./layout");
 
-function statusClass(status) {
-  const s = String(status || "").toLowerCase();
-  if (s === "done") return "tag-status-done";
-  if (s === "initiated") return "tag-status-initiated";
-  if (s === "raised") return "tag-status-raised";
-  return "tag-status-proposed";
+/** Converts Latin digits to Devanagari numerals for Nepali pages. */
+function toDevanagariNum(n) {
+  const map = ["०", "१", "२", "३", "४", "५", "६", "७", "८", "९"];
+  return String(n).replace(/\d/g, (d) => map[Number(d)]);
 }
 
+/**
+ * Renders the Stage 3 Home page per ROADMAP_v2.md §5.1.
+ */
 function renderHome({ lang, ui, profile, work, news, events, vision, wards, links, preview }) {
-  const filterVerified = (arr) =>
-    preview ? arr : arr.filter((item) => item.verified === true);
+  const isNe = lang === "ne";
+  const filterVerified = (arr) => (preview ? arr : arr.filter((item) => item.verified === true));
 
-  const workPath = lang === "ne" ? "/work/" : "/en/work/";
-  const newsPath = lang === "ne" ? "/news/" : "/en/news/";
-  const aboutPath = lang === "ne" ? "/about/" : "/en/about/";
-  const wardBase = lang === "ne" ? "/wards/" : "/en/wards/";
+  const workPath = isNe ? "/work/" : "/en/work/";
+  const newsPath = isNe ? "/news/" : "/en/news/";
+  const aboutPath = isNe ? "/about/" : "/en/about/";
+  const wardBase = isNe ? "/wards/" : "/en/wards/";
   const joinPath = ui.cta_join.href;
 
-  // Featured Work cards
-  const featuredWork = filterVerified(work.records).filter(
-    (r) => r.featured_home || (preview && !r.verified)
-  );
+  // Hero portrait: 1st photo from photo gallery (sumana-singhadurbar.webp) in signature arch frame
+  const heroMediaHtml = `
+      <div class="home-hero-media">
+        <div class="arch-frame">
+          <img src="/assets/images/sumana-singhadurbar.webp" alt="${esc(profile.hero_portrait.alt[lang])}" width="395" height="600" fetchpriority="high" decoding="async">
+        </div>
+      </div>`;
 
-  const workCardsHtml = featuredWork
+  // 4 Story chapters (ward 26 residence line excluded)
+  const chapters = [
+    {
+      date: isNe ? "२०७२ (सन् २०१५)" : "2015",
+      title: isNe ? "भूकम्प प्रतिकार्य र नेपाल फिर्ती" : "Returning to Nepal",
+      text: isNe
+        ? "तालिमले व्यवस्थापन परामर्शदाता र रुचिले उद्यमी सुमना श्रेष्ठ विदेशमा वित्त र परामर्श क्षेत्रमा काम गरेपछि २०७२ मा भूकम्प राहत कार्यका लागि नेपाल फर्किइन् र यतै बसिन्।"
+        : "Trained as a management consultant and having worked in finance and consulting abroad, she returned to Nepal in 2015 for earthquake relief and stayed."
+    },
+    {
+      date: isNe ? "नागरिक अभियान" : "Civic organising",
+      title: isNe ? "काष्ठमण्डप र रानीपोखरी संरक्षण" : "Kasthamandap & Rani Pokhari",
+      text: isNe
+        ? "उनले काष्ठमण्डप पुनर्निर्माण समितिको कार्यालय व्यवस्थापन र रानीपोखरी संरक्षणजस्ता स्थानीय सम्पदा र नागरिक अभियानहरूको अगुवाइ गरिन्।"
+        : "She chaired office management for Kasthamandap Reconstruction and served on the Save Rani Pokhari management sub-committee alongside civic relief campaigns."
+    },
+    {
+      date: isNe ? "२०७९ – २०८१" : "2022 – 2024",
+      title: isNe ? "संघीय संसद् र शिक्षा मन्त्रालय" : "Parliament & the Ministry",
+      text: isNe
+        ? "दोस्रो संघीय संसद्‍मा सांसदका रूपमा उनले संसदीय क्यालेन्डर र विधेयक मन्थनको पैरवी गरिन्, र शिक्षा, विज्ञान तथा प्रविधि मन्त्रीका रूपमा मन्त्रालयको नेतृत्व गरिन्।"
+        : "In the second Federal Parliament she advocated for a parliamentary calendar and Bill Hackathon, and served as Minister of Education, Science and Technology."
+    },
+    {
+      date: isNe ? "१८ नोभेम्बर २०२६" : "18 November 2026",
+      title: isNe ? "काठमाडौं महानगरको नेतृत्वका लागि" : "Running for Mayor of Kathmandu",
+      text: isNe
+        ? "आफ्नो जीवन र कर्मबाट आर्जन गरेको ज्ञान, सीप, अनुभव र विज्ञता अब काठमाडौंको समृद्धि, सुशासन र रूपान्तरणका लागि समर्पित गर्दै मेयर पदमा उम्मेदवारी घोषणा गरिन्।"
+        : "She announced her candidacy for Mayor of Kathmandu Metropolitan City, dedicating her experience to Kathmandu's prosperity, good governance and transformation."
+    }
+  ];
+
+  const chaptersHtml = chapters
+    .map(
+      (c) => `
+      <article class="story-chapter">
+        <p class="story-chapter-date">${esc(c.date)}</p>
+        <h3>${esc(c.title)}</h3>
+        <p>${esc(c.text)}</p>
+      </article>`
+    )
+    .join("");
+
+  // 3 Featured Record rows (editorial list, hover/focus photo reveal)
+  const featuredWork = filterVerified(work.records).filter((r) => r.featured_home).slice(0, 3);
+  const recordRowsHtml = featuredWork
     .map((item) => {
-      const catLabel = ui.work_section.categories[item.category] || item.category;
       const stLabel = ui.work_section.statuses[item.status] || item.status;
       return `
-        <article class="record-card reveal">
-          <div class="record-meta">
-            <span class="tag tag-category">${esc(catLabel)}</span>
-            <span class="tag ${statusClass(item.status)}">${esc(stLabel)}</span>
-            ${unverifiedBadge(ui, item.verified)}
+        <article class="record-row">
+          <div>
+            <p class="news-meta">${esc(item.date_label[lang])}</p>
+            <span class="status-label"><span class="diamond" aria-hidden="true"></span>${esc(stLabel)}</span>
           </div>
-          <h3><a href="${esc(workPath + item.slug + "/")}">${esc(item.title[lang])}</a></h3>
-          <p>${esc(item.summary[lang])}</p>
-          <div class="record-card-footer">
-            <span>${esc(item.date_label[lang])}</span>
-            <a href="${esc(item.source)}">${esc(ui.work_section.source_label)} ↗</a>
+          <div>
+            <h3><a href="${esc(workPath + item.slug + "/")}">${esc(item.title[lang])}</a></h3>
+            <p style="margin-top:6px;color:var(--ink-muted);">${esc(item.summary[lang])}</p>
+            <a class="link-arrow" href="${esc(workPath + item.slug + "/")}" style="margin-top:6px;">
+              <span>${isNe ? "पढ्नुहोस्" : "Read"}</span>${ARROW_ICON}
+            </a>
           </div>
+          <img class="record-thumb" src="${esc(item.image)}" alt="" width="180" height="135" loading="lazy">
         </article>`;
     })
     .join("");
 
-  // Ward dropdown & mobile fallback chips
-  const wardOptionsHtml = wards.wards
-    .map((w) => `<option value="${esc(w.slug)}">${esc(w.name[lang])}</option>`)
+  // 32-ward tiles + select
+  const wardTilesHtml = wards.wards
+    .map((w) => {
+      const label = isNe ? toDevanagariNum(w.id) : String(w.id);
+      return `<button class="ward-tile" type="button" data-ward-tile="${w.id}" data-ward-slug="${esc(w.slug)}" aria-pressed="${w.id === 1 ? "true" : "false"}">${esc(label)}</button>`;
+    })
     .join("");
 
-  const wardChipsHtml = wards.wards
-    .map(
-      (w) =>
-        `<a class="ward-chip" href="${esc(wardBase + w.slug + "/")}" aria-label="${esc(w.name[lang])}">${esc(w.number_label)}</a>`
-    )
+  const wardOptionsHtml = wards.wards
+    .map((w) => `<option value="${w.id}">${esc(w.name[lang])}</option>`)
     .join("");
 
   // News: 1 lead + 3 rows
   const visibleNews = filterVerified(news.items);
   const leadNews = visibleNews.find((n) => n.lead) || visibleNews[0];
-  const otherNews = visibleNews.filter((n) => n !== leadNews).slice(0, preview ? 4 : 3);
+  const otherNews = visibleNews.filter((n) => n !== leadNews).slice(0, 3);
 
   const leadNewsHtml = leadNews
     ? `
-      <article class="news-lead reveal">
+      <article style="padding-bottom:var(--space-6);border-bottom:1px solid var(--rule);">
         <p class="news-meta">${esc(leadNews.date_label[lang])} · ${esc(leadNews.outlet[lang])} ${unverifiedBadge(ui, leadNews.verified)}</p>
-        <h3><a href="${esc(leadNews.source)}">${esc(leadNews.title[lang])}</a></h3>
-        <p>${esc(leadNews.summary[lang])}</p>
-        <a class="more-link" href="${esc(leadNews.source)}">${esc(ui.news_section.source_label)} ↗</a>
+        <h3 style="font-size:var(--text-h2);margin-bottom:var(--space-3);"><a href="${esc(leadNews.source)}">${esc(leadNews.title[lang])}</a></h3>
+        <p style="color:var(--ink-muted);">${esc(leadNews.summary[lang])}</p>
       </article>`
     : "";
 
   const newsRowsHtml = otherNews
     .map(
       (item) => `
-      <article class="news-row reveal">
+      <article class="news-row">
         <p class="news-meta">${esc(item.date_label[lang])} · ${esc(item.outlet[lang])} ${unverifiedBadge(ui, item.verified)}</p>
         <h3><a href="${esc(item.source)}">${esc(item.title[lang])}</a></h3>
       </article>`
     )
     .join("");
 
-  // Events empty state or list
-  const visibleEvents = filterVerified(events.events);
   const socialsHtml = links.socials
-    .map((s) => `<li><a href="${esc(s.url)}">${esc(s.label[lang])}</a></li>`)
+    .map((s) => `<li><a href="${esc(s.url)}">${esc(s.label[lang])} ↗</a></li>`)
     .join("");
-
-  const eventsBlockHtml =
-    visibleEvents.length === 0
-      ? `
-        <aside class="events-box reveal" aria-labelledby="events-heading">
-          <h2 id="events-heading">${esc(events.empty_state.heading[lang])}</h2>
-          <p class="events-empty">${esc(events.empty_state.message[lang])}</p>
-          <ul class="social-link-list">
-            ${socialsHtml}
-          </ul>
-        </aside>`
-      : "";
-
-  // Story ward note
-  const wardNote = profile.short_story.ward_note;
-  const wardNoteHtml =
-    preview || wardNote.verified
-      ? `<p class="story-ward-note">${esc(wardNote[lang])} ${unverifiedBadge(ui, wardNote.verified)}</p>`
-      : "";
-
-  // Editorial marquee from verified values
-  const marqueePhrases = profile.values.map((v) => v[lang]);
-  const marqueeHtml = [...marqueePhrases, ...marqueePhrases]
-    .map(
-      (phrase) =>
-        `<span class="marquee-item"><span class="marquee-dot" aria-hidden="true"></span><span>${esc(phrase)}</span></span>`
-    )
-    .join("");
-
-  const heroTitleHtml =
-    lang === "en"
-      ? `Prosperity, <em>good governance</em> and transformation for Kathmandu`
-      : `काठमाडौंको समृद्धि, <em>सुशासन</em> र रूपान्तरण`;
 
   return `
-    <section class="hero motif-lattice" aria-labelledby="hero-heading">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <p class="hero-role">${esc(profile.role[lang])}</p>
-          <h1 class="hero-title" id="hero-heading">${heroTitleHtml}</h1>
-          <p class="hero-intro">${esc(profile.intro[lang])}</p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="${esc(ui.hero_primary.href)}">${esc(ui.hero_primary.label)} ${ARROW_ICON}</a>
-            <a class="btn btn-secondary" href="${esc(ui.hero_secondary.href)}">${esc(ui.hero_secondary.label)}</a>
+    <section class="home-hero" aria-labelledby="hero-heading">
+      <div class="container home-hero-grid">
+        <div>
+          <p class="home-hero-role">${esc(profile.role[lang])}</p>
+          <h1 class="home-hero-title" id="hero-heading">${esc(profile.headline[lang])}</h1>
+          <p class="home-hero-intro">${esc(profile.intro[lang])}</p>
+          <div class="home-hero-actions">
+            <a class="btn-primary" href="${esc(ui.hero_primary.href)}">${esc(ui.hero_primary.label)}</a>
+            <a class="link-arrow" href="${esc(ui.hero_secondary.href)}"><span>${esc(ui.hero_secondary.label)}</span>${ARROW_ICON}</a>
           </div>
         </div>
-        <div class="hero-media">
-          <div class="hero-portrait-frame">
-            <img
-              src="${esc(profile.hero_portrait.src)}"
-              srcset="${esc(profile.hero_portrait.srcset)}"
-              sizes="${esc(profile.hero_portrait.sizes)}"
-              width="${profile.hero_portrait.width}"
-              height="${profile.hero_portrait.height}"
-              alt="${esc(profile.hero_portrait.alt[lang])}"
-              decoding="async"
-              fetchpriority="high"
-            >
-          </div>
+        ${heroMediaHtml}
+      </div>
+    </section>
+
+    <div class="woven-strip" aria-hidden="true"></div>
+
+    <section class="home-section" aria-labelledby="story-heading">
+      <div class="container story-layout">
+        <div class="story-sticky">
+          <h2 id="story-heading">${esc(profile.short_story.heading[lang])}</h2>
+          <p style="margin-top:var(--space-3);color:var(--ink-muted);">${esc(profile.short_story.summary[lang])}</p>
+          <a class="link-arrow" href="${esc(aboutPath)}" style="margin-top:var(--space-4);"><span>${esc(ui.story_link.label)}</span>${ARROW_ICON}</a>
+        </div>
+        <div>
+          ${chaptersHtml}
         </div>
       </div>
     </section>
 
-    <div class="marquee-band" aria-hidden="true">
-      <div class="marquee-track">
-        ${marqueeHtml}
-      </div>
-    </div>
-
-    <section class="band band-tinted" aria-labelledby="story-heading">
-      <div class="container story-grid">
-        <div class="story-photo reveal">
-          <img
-            src="${esc(profile.short_story.photo.src)}"
-            srcset="${esc(profile.short_story.photo.srcset)}"
-            sizes="${esc(profile.short_story.photo.sizes)}"
-            width="${profile.short_story.photo.width}"
-            height="${profile.short_story.photo.height}"
-            alt="${esc(profile.short_story.photo.alt[lang])}"
-            loading="lazy"
-            decoding="async"
-          >
-        </div>
-        <div class="story-body reveal">
-          <div class="section-kicker">
-            <span class="section-numeral" aria-hidden="true">01</span>
-            <h2 id="story-heading">${esc(profile.short_story.heading[lang])}</h2>
-          </div>
-          <p>${esc(profile.short_story.summary[lang])}</p>
-          ${wardNoteHtml}
-          <a class="btn btn-secondary story-cta" href="${esc(aboutPath)}">${esc(ui.story_link.label)} ${ARROW_ICON}</a>
-        </div>
-      </div>
-    </section>
-
-    <section class="band band-dark" aria-labelledby="metrics-heading">
+    <section class="home-section" aria-labelledby="work-heading" style="padding-top:0;">
       <div class="container">
-        <div class="section-header">
+        <div class="section-head">
           <div>
-            <div class="section-kicker">
-              <span class="section-numeral" aria-hidden="true">02</span>
-              <h2 id="metrics-heading">${lang === "ne" ? "तथ्याङ्क र आधार (थपिने क्रममा)" : "Key Figures (Editable Space)"}</h2>
-            </div>
-            <p class="section-lead">${lang === "ne" ? "अभियानबाट प्रमाणित तथ्याङ्क उपलब्ध भएपछि यहाँ अद्यावधिक गरिनेछ।" : "Reserved space for campaign-verified figures — no unverified statistics are invented."}</p>
+            <h2 id="work-heading">${esc(ui.work_section.heading)}</h2>
+            <p style="margin-top:var(--space-2);color:var(--ink-muted);">${esc(ui.work_section.lead)}</p>
           </div>
+          <a class="link-arrow" href="${esc(workPath)}"><span>${esc(ui.work_section.all_link)}</span>${ARROW_ICON}</a>
         </div>
-        <div class="metrics-grid">
-          <div class="metric-card reveal">
-            <div class="metric-value">TO BE FILLED</div>
-            <div class="metric-label">${lang === "ne" ? "वडागत जनसंवाद" : "Ward Conversations"}</div>
-            <div class="metric-note">${lang === "ne" ? "अभियानबाट पुष्टि भएपछि थपिने" : "Editable metric slot"}</div>
-          </div>
-          <div class="metric-card reveal">
-            <div class="metric-value">TO BE FILLED</div>
-            <div class="metric-label">${lang === "ne" ? "नागरिक सुझाव" : "Resident Submissions"}</div>
-            <div class="metric-note">${lang === "ne" ? "अभियानबाट पुष्टि भएपछि थपिने" : "Editable metric slot"}</div>
-          </div>
-          <div class="metric-card reveal">
-            <div class="metric-value">TO BE FILLED</div>
-            <div class="metric-label">${lang === "ne" ? "स्वयंसेवक सञ्जाल" : "Ward Volunteers"}</div>
-            <div class="metric-note">${lang === "ne" ? "अभियानबाट पुष्टि भएपछि थपिने" : "Editable metric slot"}</div>
-          </div>
+        <div class="record-list">
+          ${recordRowsHtml}
         </div>
       </div>
     </section>
 
-    <section class="band" aria-labelledby="work-heading">
-      <div class="container">
-        <div class="section-header">
-          <div>
-            <div class="section-kicker">
-              <span class="section-numeral" aria-hidden="true">03</span>
-              <h2 id="work-heading">${esc(ui.work_section.heading)}</h2>
+    <section class="home-section" aria-labelledby="vision-heading" style="padding-top:0;">
+      <div class="container wards-layout">
+        <div>
+          <h2 id="vision-heading">${esc(vision.holding.heading[lang])}</h2>
+          <p style="margin-top:var(--space-3);font-size:var(--text-lead);">${esc(vision.holding.message[lang])}</p>
+          <div class="ward-panel" data-ward-panel data-ward-base="${esc(wardBase)}" data-join-base="${esc(joinPath)}">
+            <div class="ward-panel-num" data-ward-panel-num>${isNe ? "१" : "1"}</div>
+            <h3 data-ward-panel-title>${isNe ? "वडा नं. १" : "Ward 1"}</h3>
+            <div style="display:flex;flex-wrap:wrap;gap:16px;margin-top:var(--space-4);">
+              <a class="btn-primary" data-ward-panel-form href="${esc(joinPath + "?ward=1#volunteer-form")}">${isNe ? "वडा १ बारे सुझाव दिनुहोस्" : "Tell us about ward 1"}</a>
+              <a class="link-arrow" data-ward-panel-page href="${esc(wardBase + "ward-01/")}"><span>${isNe ? "वडा पृष्ठ" : "Ward page"}</span>${ARROW_ICON}</a>
             </div>
-            <p class="section-lead">${esc(ui.work_section.lead)}</p>
           </div>
-          <a class="more-link" href="${esc(workPath)}">${esc(ui.work_section.all_link)} ${ARROW_ICON}</a>
         </div>
-        <div class="record-cards">
-          ${workCardsHtml}
-        </div>
-      </div>
-    </section>
 
-    <section class="band band-skylight" aria-labelledby="vision-heading">
-      <div class="container map-section-grid">
-        <div class="reveal">
-          <div class="section-kicker">
-            <span class="section-numeral" aria-hidden="true">04</span>
-            <h2 id="vision-heading">${esc(vision.holding.heading[lang])}</h2>
-          </div>
-          <p class="section-lead">${esc(vision.holding.message[lang])}</p>
-          <p style="margin-top: 1rem;">${esc(vision.holding.wards_hint[lang])}</p>
-          <div class="map-controls" style="margin-top: 1.5rem;">
-            <label class="sr-only" for="ward-jump-select">${esc(vision.holding.wards_label[lang])}</label>
-            <select class="map-select" id="ward-jump-select" data-ward-select data-ward-base="${esc(wardBase)}">
-              <option value="">${lang === "ne" ? "वडा छान्नुहोस् (१–३२)..." : "Jump to a ward (1–32)..."}</option>
+        <div>
+          <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;align-items:center;margin-bottom:var(--space-4);">
+            <div class="ward-mode-toggle" role="group" aria-label="${isNe ? "दृश्य छान्नुहोस्" : "View mode"}">
+              <button class="ward-mode-btn" type="button" data-ward-view="index" aria-pressed="true">${isNe ? "सूची" : "Index"}</button>
+              <button class="ward-mode-btn" type="button" data-ward-view="map" aria-pressed="false">${isNe ? "नक्सा" : "Map"}</button>
+            </div>
+            <select class="field" style="min-height:48px;padding:8px 12px;" aria-label="${esc(vision.holding.wards_label[lang])}" data-ward-select>
               ${wardOptionsHtml}
             </select>
-            <a class="btn btn-dark" href="${esc(joinPath + "#volunteer-form")}">${esc(vision.holding.cta[lang])} ${ARROW_ICON}</a>
           </div>
-          <div class="ward-fallback-list" aria-label="${lang === "ne" ? "वडा सूची" : "Ward directory"}">
-            ${wardChipsHtml}
-          </div>
-        </div>
 
-        <div class="map-stage reveal" data-ward-map-container data-ward-base="${esc(wardBase)}">
-          <div class="map-toolbar">
-            <button class="map-tool-btn" type="button" data-map-zoom="in" aria-label="${lang === "ne" ? "नक्सा ठूलो बनाउनुहोस्" : "Zoom in"}">+</button>
-            <button class="map-tool-btn" type="button" data-map-zoom="out" aria-label="${lang === "ne" ? "नक्सा सानो बनाउनुहोस्" : "Zoom out"}">−</button>
-            <button class="map-tool-btn" type="button" data-map-zoom="reset" aria-label="${lang === "ne" ? "नक्सा रिसेट गर्नुहोस्" : "Reset map"}">↺</button>
+          <div class="ward-tiles-grid" data-ward-index-view>
+            ${wardTilesHtml}
           </div>
-          <div class="map-tooltip" data-map-tooltip hidden></div>
-          <svg class="ward-svg" data-ward-svg viewBox="0 0 600 440" role="img" aria-label="${lang === "ne" ? "काठमाडौं महानगरपालिकाका ३२ वडाको अन्तरक्रियात्मक नक्सा" : "Interactive map of Kathmandu Metropolitan City 32 wards"}"></svg>
+
+          <div data-ward-map-view hidden>
+            <div class="map-stage" data-ward-map-container data-ward-base="${esc(wardBase)}">
+              <div class="map-tooltip" data-map-tooltip hidden></div>
+              <svg class="ward-svg" data-ward-svg viewBox="0 0 600 440" role="img" aria-label="${isNe ? "काठमाडौं महानगरपालिकाका ३२ वडा" : "Kathmandu Metropolitan City 32 wards"}"></svg>
+              <p style="font-size:0.75rem;color:var(--ink-muted);margin-top:8px;">© OpenStreetMap contributors</p>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="band" aria-labelledby="news-heading">
+    <section class="home-section" aria-labelledby="news-heading" style="padding-top:0;">
       <div class="container">
-        <div class="section-header">
-          <div class="section-kicker">
-            <span class="section-numeral" aria-hidden="true">05</span>
-            <h2 id="news-heading">${esc(ui.news_section.heading)}</h2>
-          </div>
-          <a class="more-link" href="${esc(newsPath)}">${esc(ui.news_section.all_link)} ${ARROW_ICON}</a>
+        <div class="section-head">
+          <h2 id="news-heading">${esc(ui.news_section.heading)}</h2>
+          <a class="link-arrow" href="${esc(newsPath)}"><span>${esc(ui.news_section.all_link)}</span>${ARROW_ICON}</a>
         </div>
         <div class="news-events-grid">
           <div>
             ${leadNewsHtml}
             ${newsRowsHtml}
           </div>
-          ${eventsBlockHtml}
+          <aside class="info-card">
+            <div class="info-card-body">
+              <h3 style="margin-bottom:var(--space-3);">${esc(events.empty_state.heading[lang])}</h3>
+              <p style="color:var(--ink-muted);margin-bottom:var(--space-4);">${esc(events.empty_state.message[lang])}</p>
+              <ul style="display:flex;flex-wrap:wrap;gap:12px 20px;font-size:var(--text-meta);font-weight:700;">
+                ${socialsHtml}
+              </ul>
+            </div>
+          </aside>
         </div>
       </div>
     </section>
 
-    <section class="band band-cornhusk" aria-labelledby="join-heading">
-      <div class="container join-flex reveal">
+    <section class="band-ink home-section" aria-labelledby="join-heading">
+      <div class="container join-band-grid">
         <div>
           <h2 id="join-heading">${esc(ui.join_band.heading)}</h2>
-          <p>${esc(ui.join_band.body)}</p>
+          <p style="margin-top:var(--space-3);color:var(--cream);">${esc(ui.join_band.body)}</p>
         </div>
-        <a class="btn btn-primary" href="${esc(joinPath)}">${esc(ui.join_band.button)} ${ARROW_ICON}</a>
+        <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;">
+          <select aria-label="${esc(vision.holding.wards_label[lang])}" data-join-ward-select style="min-height:52px;padding:0 16px;background:var(--card);color:var(--ink);border:1px solid var(--cream);border-radius:2px;">
+            ${wardOptionsHtml}
+          </select>
+          <a class="btn-accent" data-join-ward-cta data-base="${esc(joinPath)}" href="${esc(joinPath + "?ward=1#volunteer-form")}">${esc(ui.join_band.button)}</a>
+        </div>
       </div>
     </section>
   `;

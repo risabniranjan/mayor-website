@@ -2,85 +2,178 @@
   const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   const lang = document.documentElement.lang === "ne" ? "ne" : "en";
 
-  // 1. Sticky shrinking header, scroll progress bar, and back-to-top
+  // 1. Header scroll state (transparent->cream on home, hide on scroll down, show on scroll up)
   const header = document.querySelector("[data-site-header]");
-  const progressBar = document.querySelector("[data-scroll-progress]");
-  const backToTop = document.querySelector("[data-back-to-top]");
-
-  const onScroll = () => {
-    const y = window.scrollY || window.pageYOffset;
-    if (header) header.classList.toggle("is-scrolled", y > 24);
-    if (backToTop) backToTop.classList.toggle("is-visible", y > 480);
-    if (progressBar) {
-      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
-      const pct = docHeight > 0 ? Math.min(100, Math.max(0, (y / docHeight) * 100)) : 0;
-      progressBar.style.width = `${pct}%`;
-    }
-  };
-  window.addEventListener("scroll", onScroll, { passive: true });
-  onScroll();
-
-  if (backToTop) {
-    backToTop.addEventListener("click", () => {
-      window.scrollTo({ top: 0, behavior: prefersReducedMotion ? "auto" : "smooth" });
-    });
+  if (header) {
+    let lastY = window.scrollY || 0;
+    let ticking = false;
+    const updateHeader = () => {
+      const y = window.scrollY || 0;
+      header.classList.toggle("is-scrolled", y > 24);
+      const hasFocus = header.contains(document.activeElement);
+      if (!prefersReducedMotion && !hasFocus && y > 120 && y > lastY) {
+        header.classList.add("is-hidden");
+      } else {
+        header.classList.remove("is-hidden");
+      }
+      lastY = y;
+      ticking = false;
+    };
+    window.addEventListener("scroll", () => {
+      if (!ticking) {
+        window.requestAnimationFrame(updateHeader);
+        ticking = true;
+      }
+    }, { passive: true });
+    updateHeader();
   }
 
-  // 2. Mobile navigation drawer
-  const menuBtn = document.querySelector("[data-menu-open]");
-  const drawer = document.querySelector("[data-mobile-drawer]");
-  const closeBtn = document.querySelector("[data-menu-close]");
+  // 2. Desktop nav sliding diamond marker
+  const nav = document.querySelector("[data-desktop-nav]");
+  const diamond = document.querySelector("[data-nav-diamond]");
+  if (nav && diamond) {
+    const links = Array.from(nav.querySelectorAll(".nav-link"));
+    const activeLink = links.find((l) => l.getAttribute("aria-current") === "page");
+    const moveDiamond = (el) => {
+      if (!el) {
+        diamond.classList.remove("is-visible");
+        return;
+      }
+      const navRect = nav.getBoundingClientRect();
+      const elRect = el.getBoundingClientRect();
+      const x = elRect.left - navRect.left + elRect.width / 2 - 3.5;
+      diamond.style.transform = `translateX(${x.toFixed(1)}px) rotate(45deg)`;
+      diamond.classList.add("is-visible");
+    };
+    if (activeLink) moveDiamond(activeLink);
+    links.forEach((l) => {
+      l.addEventListener("mouseenter", () => moveDiamond(l));
+      l.addEventListener("focus", () => moveDiamond(l));
+    });
+    nav.addEventListener("mouseleave", () => moveDiamond(activeLink));
+  }
 
-  if (menuBtn && drawer && closeBtn) {
+  // 3. Language switch preserves current query & hash
+  document.querySelectorAll("[data-lang-switch]").forEach((sw) => {
+    const baseHref = sw.getAttribute("href");
+    if (baseHref && (window.location.search || window.location.hash)) {
+      sw.setAttribute("href", baseHref + window.location.search + window.location.hash);
+    }
+  });
+
+  // 4. Mobile full-screen menu sheet with focus trap & bottom-bar hide on form focus
+  const menuBtn = document.querySelector("[data-menu-open]");
+  const sheet = document.querySelector("[data-mobile-drawer]");
+  const closeBtn = document.querySelector("[data-menu-close]");
+  const bottomBar = document.querySelector("[data-mobile-bottom-bar]");
+
+  if (menuBtn && sheet && closeBtn) {
+    const focusables = () => Array.from(sheet.querySelectorAll("a[href], button:not([disabled])"));
     const openMenu = () => {
-      drawer.hidden = false;
+      sheet.hidden = false;
+      requestAnimationFrame(() => sheet.classList.add("is-open"));
       menuBtn.setAttribute("aria-expanded", "true");
       document.body.style.overflow = "hidden";
-      closeBtn.focus();
+      const first = focusables()[0];
+      if (first) first.focus();
     };
     const closeMenu = () => {
-      drawer.hidden = true;
+      sheet.classList.remove("is-open");
       menuBtn.setAttribute("aria-expanded", "false");
       document.body.style.overflow = "";
+      setTimeout(() => { sheet.hidden = true; }, prefersReducedMotion ? 0 : 450);
       menuBtn.focus();
     };
     menuBtn.addEventListener("click", openMenu);
     closeBtn.addEventListener("click", closeMenu);
+    sheet.querySelectorAll("a").forEach((a) => a.addEventListener("click", closeMenu));
     document.addEventListener("keydown", (e) => {
-      if (e.key === "Escape" && !drawer.hidden) closeMenu();
+      if (sheet.hidden) return;
+      if (e.key === "Escape") { closeMenu(); return; }
+      if (e.key === "Tab") {
+        const items = focusables();
+        if (!items.length) return;
+        const first = items[0], last = items[items.length - 1];
+        if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+        else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+      }
     });
   }
 
-  // 3. Scroll-triggered reveals
-  const reveals = document.querySelectorAll(".reveal");
-  if (!prefersReducedMotion && "IntersectionObserver" in window && reveals.length) {
-    const io = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add("is-visible");
-            io.unobserve(entry.target);
-          }
-        });
-      },
-      { threshold: 0.12, rootMargin: "0px 0px -30px 0px" }
-    );
-    reveals.forEach((el) => io.observe(el));
-  } else {
-    reveals.forEach((el) => el.classList.add("is-visible"));
+  if (bottomBar) {
+    document.addEventListener("focusin", (e) => {
+      if (e.target.matches("input, textarea, select")) bottomBar.hidden = true;
+    });
+    document.addEventListener("focusout", () => {
+      if (!document.activeElement?.matches("input, textarea, select")) {
+        if (!document.querySelector("[data-campaign-form]")) bottomBar.hidden = false;
+      }
+    });
   }
 
-  // 4. Ward jump dropdown
+  // 5. Home Ward Panel (tiles, select, Index|Map toggle) & Get Involved band ward select
+  const wardPanel = document.querySelector("[data-ward-panel]");
+  const wardTiles = document.querySelectorAll("[data-ward-tile]");
   const wardSelect = document.querySelector("[data-ward-select]");
+  const viewBtns = document.querySelectorAll("[data-ward-view]");
+  const indexView = document.querySelector("[data-ward-index-view]");
+  const mapView = document.querySelector("[data-ward-map-view]");
+
+  const toNepaliNum = (n) => String(n).replace(/\d/g, (d) => ["०", "१", "२", "३", "४", "५", "६", "७", "८", "९"][Number(d)]);
+
+  const selectWard = (id) => {
+    const num = Number(id);
+    if (!wardPanel || !num) return;
+    const slug = `ward-${String(num).padStart(2, "0")}`;
+    const wardBase = wardPanel.getAttribute("data-ward-base") || "/wards/";
+    const joinBase = wardPanel.getAttribute("data-join-base") || "/get-involved/";
+
+    wardTiles.forEach((t) => t.setAttribute("aria-pressed", Number(t.getAttribute("data-ward-tile")) === num ? "true" : "false"));
+    if (wardSelect) wardSelect.value = String(num);
+
+    const numEl = wardPanel.querySelector("[data-ward-panel-num]");
+    const titleEl = wardPanel.querySelector("[data-ward-panel-title]");
+    const formEl = wardPanel.querySelector("[data-ward-panel-form]");
+    const pageEl = wardPanel.querySelector("[data-ward-panel-page]");
+
+    if (numEl) numEl.textContent = lang === "ne" ? toNepaliNum(num) : String(num);
+    if (titleEl) titleEl.textContent = lang === "ne" ? `वडा नं. ${toNepaliNum(num)}` : `Ward ${num}`;
+    if (formEl) {
+      formEl.setAttribute("href", `${joinBase}?ward=${num}#volunteer-form`);
+      formEl.textContent = lang === "ne" ? `वडा ${toNepaliNum(num)} बारे सुझाव दिनुहोस्` : `Tell us about ward ${num}`;
+    }
+    if (pageEl) pageEl.setAttribute("href", `${wardBase}${slug}/`);
+  };
+
+  wardTiles.forEach((tile) => {
+    tile.addEventListener("click", () => selectWard(tile.getAttribute("data-ward-tile")));
+  });
+
   if (wardSelect) {
-    wardSelect.addEventListener("change", () => {
-      const slug = wardSelect.value;
-      const base = wardSelect.getAttribute("data-ward-base") || "/wards/";
-      if (slug) window.location.href = `${base}${slug}/`;
+    wardSelect.addEventListener("change", () => selectWard(wardSelect.value));
+  }
+
+  viewBtns.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const mode = btn.getAttribute("data-ward-view");
+      viewBtns.forEach((b) => b.setAttribute("aria-pressed", b === btn ? "true" : "false"));
+      if (indexView && mapView) {
+        indexView.hidden = mode !== "index";
+        mapView.hidden = mode !== "map";
+      }
+    });
+  });
+
+  const joinWardSelect = document.querySelector("[data-join-ward-select]");
+  const joinWardCta = document.querySelector("[data-join-ward-cta]");
+  if (joinWardSelect && joinWardCta) {
+    const base = joinWardCta.getAttribute("data-base") || "/get-involved/";
+    joinWardSelect.addEventListener("change", () => {
+      joinWardCta.setAttribute("href", `${base}?ward=${joinWardSelect.value}#volunteer-form`);
     });
   }
 
-  // 5. Interactive Kathmandu 32-Ward SVG Map from /assets/data/wards.geojson
+  // 6. Interactive Kathmandu 32-Ward SVG Map
   const mapContainer = document.querySelector("[data-ward-map-container]");
   const mapSvg = document.querySelector("[data-ward-svg]");
   const tooltip = document.querySelector("[data-map-tooltip]");
@@ -123,12 +216,8 @@
           ring.map((pt, i) => `${i === 0 ? "M" : "L"}${project(pt).map((n) => n.toFixed(1)).join(",")}`).join("") + "Z";
 
         const geomToPath = (geom) => {
-          if (geom.type === "Polygon") {
-            return geom.coordinates.map(ringToPath).join(" ");
-          }
-          if (geom.type === "MultiPolygon") {
-            return geom.coordinates.map((poly) => poly.map(ringToPath).join(" ")).join(" ");
-          }
+          if (geom.type === "Polygon") return geom.coordinates.map(ringToPath).join(" ");
+          if (geom.type === "MultiPolygon") return geom.coordinates.map((poly) => poly.map(ringToPath).join(" ")).join(" ");
           return "";
         };
 
@@ -146,18 +235,12 @@
           path.setAttribute("class", `ward-path${wNum === activeWardId ? " is-active" : ""}`);
           path.setAttribute("tabindex", "0");
           path.setAttribute("role", "link");
-          path.setAttribute("aria-label", `${labelText}`);
+          path.setAttribute("aria-label", labelText);
 
-          const goWard = () => {
-            window.location.href = `${wardBase}${slug}/`;
-          };
-
+          const goWard = () => { window.location.href = `${wardBase}${slug}/`; };
           path.addEventListener("click", goWard);
           path.addEventListener("keydown", (e) => {
-            if (e.key === "Enter" || e.key === " ") {
-              e.preventDefault();
-              goWard();
-            }
+            if (e.key === "Enter" || e.key === " ") { e.preventDefault(); goWard(); }
           });
 
           if (tooltip) {
@@ -178,7 +261,6 @@
 
           g.appendChild(path);
 
-          // Centroid label from bounding box of first ring
           const firstRing = f.geometry.type === "Polygon" ? f.geometry.coordinates[0] : f.geometry.coordinates[0][0];
           let cx = 0, cy = 0;
           firstRing.forEach((pt) => {
@@ -194,7 +276,6 @@
           g.appendChild(text);
         });
 
-        // Zoom controls
         mapContainer.querySelectorAll("[data-map-zoom]").forEach((btn) => {
           btn.addEventListener("click", () => {
             const mode = btn.getAttribute("data-map-zoom");

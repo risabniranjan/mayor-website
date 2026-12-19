@@ -1,80 +1,62 @@
 const { esc, ARROW_ICON } = require("./layout");
 
+function toDevanagariNum(n) {
+  const map = ["०", "१", "२", "३", "४", "५", "६", "७", "८", "९"];
+  return String(n).replace(/\d/g, (d) => map[Number(d)]);
+}
+
+/**
+ * Renders a lean Ward page per ROADMAP_v2.md §5.5:
+ * No metrics, no invented priorities, no TO BE FILLED.
+ */
 function renderWard({ lang, ui, ward }) {
-  const wardBase = lang === "ne" ? "/wards/" : "/en/wards/";
-  const homeUrl = lang === "ne" ? "/" : "/en/";
-  const joinUrl = ui.cta_join.href + `?ward=${ward.id}#volunteer-form`;
+  const isNe = lang === "ne";
+  const wardBase = isNe ? "/wards/" : "/en/wards/";
+  const homeUrl = isNe ? "/" : "/en/";
+  const joinUrl = `${ui.cta_join.href}?ward=${ward.id}#volunteer-form`;
+  const numLabel = isNe ? toDevanagariNum(ward.id) : String(ward.id);
 
   const prevId = ward.id > 1 ? ward.id - 1 : 32;
   const nextId = ward.id < 32 ? ward.id + 1 : 1;
   const prevSlug = `ward-${String(prevId).padStart(2, "0")}`;
   const nextSlug = `ward-${String(nextId).padStart(2, "0")}`;
 
-  const statsHtml = ward.stats
-    .map(
-      (s) => `
-      <div class="metric-card">
-        <div class="metric-value">${esc(s.value)}</div>
-        <div class="metric-label">${esc(s.label[lang])}</div>
-      </div>`
-    )
-    .join("");
-
-  const prioritiesHtml = ward.priorities
-    .map(
-      (p) => `
-      <article class="record-card">
-        <h3>${esc(p.title[lang])}</h3>
-        <p>${esc(p.summary[lang])}</p>
-      </article>`
-    )
-    .join("");
-
   return `
-    <section class="page-hero motif-lattice">
+    <section class="home-section" style="padding-bottom:var(--space-8);">
       <div class="container">
-        <p class="hero-role">${lang === "ne" ? "काठमाडौं महानगरपालिका" : "Kathmandu Metropolitan City"}</p>
-        <h1>${esc(ward.name[lang])}</h1>
-        <p>${esc(ward.area_note[lang])}</p>
-        <div class="hero-actions" style="margin-top: 1.5rem;">
-          <a class="btn btn-primary" href="${esc(joinUrl)}">${lang === "ne" ? "यस वडामा सहभागी हुनुहोस्" : "Share priority for this ward"} ${ARROW_ICON}</a>
-          <a class="btn btn-secondary" href="${esc(homeUrl)}#vision-heading">${lang === "ne" ? "काठमाडौं नक्सामा फर्कनुहोस्" : "Back to Kathmandu map"}</a>
+        <div style="display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:16px;">
+          <h1>${esc(ward.name[lang])}</h1>
+          <span style="font-family:var(--font-heading);font-size:clamp(3rem,6vw,5rem);font-weight:800;line-height:1;color:var(--orange-text);">${esc(numLabel)}</span>
         </div>
+        <div class="woven-strip" style="margin-top:var(--space-6);"></div>
       </div>
     </section>
 
-    <section class="band band-dark">
-      <div class="container">
-        <div class="metrics-grid">
-          ${statsHtml}
-        </div>
-      </div>
-    </section>
-
-    <section class="band">
-      <div class="container">
-        <div class="section-header">
-          <h2>${lang === "ne" ? "वडागत प्राथमिकताहरू (तयारी क्रममा)" : "Ward Priorities (To Be Confirmed)"}</h2>
-        </div>
-        <div class="record-cards" style="grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));">
-          ${prioritiesHtml}
-        </div>
-      </div>
-    </section>
-
-    <section class="band band-skylight">
-      <div class="container map-section-grid">
+    <section class="home-section" style="padding-top:0;">
+      <div class="container wards-layout">
         <div>
-          <h2>${lang === "ne" ? "नक्सामा स्थान" : "Ward on the Kathmandu Map"}</h2>
-          <p class="section-lead">${lang === "ne" ? "अन्य वडा हेर्न नक्सामा क्लिक गर्नुहोस् वा तलको बटन प्रयोग गर्नुहोस्।" : "Click another ward on the map or use the navigation below."}</p>
-          <div class="hero-actions" style="margin-top: 1.5rem;">
-            <a class="btn btn-secondary" href="${esc(wardBase + prevSlug + "/")}">← ${lang === "ne" ? `वडा ${prevId}` : `Ward ${prevId}`}</a>
-            <a class="btn btn-secondary" href="${esc(wardBase + nextSlug + "/")}">${lang === "ne" ? `वडा ${nextId}` : `Ward ${nextId}`} →</a>
+          <div class="map-stage" data-ward-map-container data-ward-base="${esc(wardBase)}" data-active-ward="${ward.id}">
+            <div class="map-tooltip" data-map-tooltip hidden></div>
+            <svg class="ward-svg" data-ward-svg viewBox="0 0 600 440" role="img" aria-label="${esc(ward.name[lang])}"></svg>
+            <p style="font-size:0.75rem;color:var(--ink-muted);margin-top:8px;">© OpenStreetMap contributors</p>
           </div>
         </div>
-        <div class="map-stage" data-ward-map-container data-ward-base="${esc(wardBase)}" data-active-ward="${ward.id}">
-          <div class="map-tooltip" data-map-tooltip hidden></div>
-          <svg class="ward-svg" data-ward-svg viewBox="0 0 600 440" role="img" aria-label="${esc(ward.name[lang])}"></svg>
+
+        <div>
+          <p style="font-size:var(--text-lead);color:var(--ink-muted);margin-bottom:var(--space-6);">
+            ${isNe ? "यस वडाका लागि स्थानीय सुझाव वा समस्या पठाउनुहोस्।" : "Share what needs to change in this ward."}
+          </p>
+          <div style="display:flex;flex-wrap:wrap;gap:16px;align-items:center;">
+            <a class="btn-primary" href="${esc(joinUrl)}">${isNe ? `वडा ${numLabel} बारे सुझाव दिनुहोस्` : `Tell us about ward ${ward.id}`}</a>
+            <a class="link-arrow" href="${esc(homeUrl)}#vision-heading"><span>${isNe ? "काठमाडौं नक्सामा फर्कनुहोस्" : "Back to Kathmandu map"}</span>${ARROW_ICON}</a>
+          </div>
+
+          <hr class="rule" style="margin-block:var(--space-8);">
+
+          <div style="display:flex;justify-content:space-between;gap:16px;">
+            <a class="link-arrow" href="${esc(wardBase + prevSlug + "/")}">← ${isNe ? `वडा ${toDevanagariNum(prevId)}` : `Ward ${prevId}`}</a>
+            <a class="link-arrow" href="${esc(wardBase + nextSlug + "/")}">${isNe ? `वडा ${toDevanagariNum(nextId)}` : `Ward ${nextId}`} →</a>
+          </div>
         </div>
       </div>
     </section>

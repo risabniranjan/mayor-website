@@ -5,7 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Sumana Shrestha for Mayor of Kathmandu | सुमना श्रेष्ठ</title>
   <meta name="description" content="Meet Sumana Shrestha, see her public record and take part in her campaign for Mayor of Kathmandu.">
-  <link rel="icon" href="/assets/icons/favicon.svg" type="image/svg+xml">
+  
+  <link rel="icon" href="/assets/brand/logo/mark-light.webp" type="image/webp">
   <link rel="canonical" href="https://sumanashrestha.com.np/en/">
   <link rel="alternate" hreflang="ne" href="https://sumanashrestha.com.np/">
   <link rel="alternate" hreflang="en" href="https://sumanashrestha.com.np/en/">
@@ -16,52 +17,269 @@
   <meta property="og:url" content="https://sumanashrestha.com.np/en/">
   <meta property="og:image" content="https://sumanashrestha.com.np/assets/images/og-share.jpg">
   <meta property="og:locale" content="en_US">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@600;700&family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,600&family=Mukta:wght@400;600;700&display=swap">
+  <link rel="preload" href="/assets/fonts/AnekDevanagari.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="stylesheet" href="/assets/css/tokens.css">
   <link rel="stylesheet" href="/assets/css/base.css">
+  <link rel="stylesheet" href="/assets/css/layout.css">
   <link rel="stylesheet" href="/assets/css/components.css">
+  <link rel="stylesheet" href="/assets/css/pages.css">
 </head>
-<body>
-  <div class="scroll-progress" aria-hidden="true"><div class="scroll-progress-bar" data-scroll-progress></div></div>
+<body class="is-home">
   <a class="skip-link" href="#main">Skip to main content</a>
   
   <header class="site-header" data-site-header>
     <div class="container header-inner">
       <a class="site-brand" href="/en/">
-        <span class="brand-mark" aria-hidden="true"></span>
-        <span>Sumana Shrestha</span>
+        <img class="brand-lockup" src="/assets/brand/logo/horizontal-light.webp" alt="Sumana Shrestha" width="200" height="77">
+        <img class="brand-mark-mobile" src="/assets/brand/logo/mark-light.webp" alt="Sumana Shrestha" width="33" height="38">
       </a>
 
-      <nav class="desktop-nav" aria-label="Primary navigation">
+      <nav class="desktop-nav" data-desktop-nav aria-label="Primary navigation">
         <ul class="nav-list">
           <li><a class="nav-link" href="/en/about/">About</a></li><li><a class="nav-link" href="/en/vision/">Vision</a></li><li><a class="nav-link" href="/en/work/">Her Work</a></li><li><a class="nav-link" href="/en/news/">News &amp; Media</a></li><li><a class="nav-link" href="/en/events/">Events</a></li>
         </ul>
+        <span class="nav-diamond" data-nav-diamond aria-hidden="true"></span>
       </nav>
 
       <div class="header-actions">
-        <a class="lang-switch" href="/" hreflang="ne" aria-label="नेपालीमा हेर्नुहोस्">नेपाली</a>
-        <a class="btn btn-primary header-join-desktop" href="/en/get-involved/">Get Involved <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
-        <button class="menu-toggle" type="button" data-menu-open aria-expanded="false" aria-controls="mobile-menu" aria-label="Open navigation menu">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
-            <line x1="3" y1="6" x2="21" y2="6"></line>
-            <line x1="3" y1="12" x2="21" y2="12"></line>
-            <line x1="3" y1="18" x2="21" y2="18"></line>
-          </svg>
-        </button>
+        <a class="lang-switch" data-lang-switch href="/" hreflang="ne" aria-label="नेपालीमा हेर्नुहोस्">नेपाली</a>
+        <a class="btn-accent header-join-desktop" href="/en/get-involved/">Get Involved</a>
       </div>
     </div>
   </header>
 
-  <div class="mobile-drawer" id="mobile-menu" data-mobile-drawer role="dialog" aria-modal="true" aria-label="Mobile navigation" hidden>
-    <div class="mobile-drawer-top">
-      <span class="site-brand">
-        <span class="brand-mark" aria-hidden="true"></span>
-        <span>Sumana Shrestha</span>
-      </span>
-      <button class="menu-toggle" type="button" data-menu-close aria-label="Close navigation menu">
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+  <main id="main">
+    
+    <section class="home-hero" aria-labelledby="hero-heading">
+      <div class="container home-hero-grid">
+        <div>
+          <p class="home-hero-role">Candidate for Mayor, Kathmandu Metropolitan City</p>
+          <h1 class="home-hero-title" id="hero-heading">Prosperity, good governance and transformation for Kathmandu</h1>
+          <p class="home-hero-intro">Former Minister of Education, Science and Technology, management consultant, entrepreneur and civic organiser, now running to lead Kathmandu.</p>
+          <div class="home-hero-actions">
+            <a class="btn-primary" href="/en/vision/">Explore the Vision</a>
+            <a class="link-arrow" href="/en/work/"><span>Explore Her Work</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
+          </div>
+        </div>
+        
+      <div class="home-hero-media">
+        <div class="arch-frame">
+          <img src="/assets/images/sumana-singhadurbar.webp" alt="Sumana Shrestha standing in front of Singha Durbar in Kathmandu" width="395" height="600" fetchpriority="high" decoding="async">
+        </div>
+      </div>
+      </div>
+    </section>
+
+    <div class="woven-strip" aria-hidden="true"></div>
+
+    <section class="home-section" aria-labelledby="story-heading">
+      <div class="container story-layout">
+        <div class="story-sticky">
+          <h2 id="story-heading">Who she is</h2>
+          <p style="margin-top:var(--space-3);color:var(--ink-muted);">Sumana Shrestha trained as a management consultant, is an entrepreneur by interest and became an activist out of necessity. She worked in finance and consulting abroad, returned to Nepal in 2015, and stayed to work on earthquake relief. She went on to organise civic campaigns including Kasthamandap and Rani Pokhari conservation, served in the second Federal Parliament and led the education ministry.</p>
+          <a class="link-arrow" href="/en/about/" style="margin-top:var(--space-4);"><span>Read her full story</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
+        </div>
+        <div>
+          
+      <article class="story-chapter">
+        <p class="story-chapter-date">2015</p>
+        <h3>Returning to Nepal</h3>
+        <p>Trained as a management consultant and having worked in finance and consulting abroad, she returned to Nepal in 2015 for earthquake relief and stayed.</p>
+      </article>
+      <article class="story-chapter">
+        <p class="story-chapter-date">Civic organising</p>
+        <h3>Kasthamandap &amp; Rani Pokhari</h3>
+        <p>She chaired office management for Kasthamandap Reconstruction and served on the Save Rani Pokhari management sub-committee alongside civic relief campaigns.</p>
+      </article>
+      <article class="story-chapter">
+        <p class="story-chapter-date">2022 – 2024</p>
+        <h3>Parliament &amp; the Ministry</h3>
+        <p>In the second Federal Parliament she advocated for a parliamentary calendar and Bill Hackathon, and served as Minister of Education, Science and Technology.</p>
+      </article>
+      <article class="story-chapter">
+        <p class="story-chapter-date">18 November 2026</p>
+        <h3>Running for Mayor of Kathmandu</h3>
+        <p>She announced her candidacy for Mayor of Kathmandu Metropolitan City, dedicating her experience to Kathmandu&#39;s prosperity, good governance and transformation.</p>
+      </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="home-section" aria-labelledby="work-heading" style="padding-top:0;">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 id="work-heading">Her Public Record</h2>
+            <p style="margin-top:var(--space-2);color:var(--ink-muted);">Documented work across civic campaigns, Federal Parliament, and the Education Ministry — parliamentary proposals are labelled separately from city pledges.</p>
+          </div>
+          <a class="link-arrow" href="/en/work/"><span>View all work</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
+        </div>
+        <div class="record-list">
+          
+        <article class="record-row">
+          <div>
+            <p class="news-meta">Heritage campaign</p>
+            <span class="status-label"><span class="diamond" aria-hidden="true"></span>Initiated</span>
+          </div>
+          <div>
+            <h3><a href="/en/work/kasthamandap-ranipokhari-heritage/">Kasthamandap Reconstruction &amp; Save Rani Pokhari</a></h3>
+            <p style="margin-top:6px;color:var(--ink-muted);">Chaired office management for Kasthamandap Reconstruction and served on the Save Rani Pokhari management sub-committee, helping mobilise Kathmandu residents to protect historic civic heritage.</p>
+            <a class="link-arrow" href="/en/work/kasthamandap-ranipokhari-heritage/" style="margin-top:6px;">
+              <span>Read</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+          </div>
+          <img class="record-thumb" src="/assets/images/sumana-singhadurbar.webp" alt="" width="180" height="135" loading="lazy">
+        </article>
+        <article class="record-row">
+          <div>
+            <p class="news-meta">Mar–Jul 2024</p>
+            <span class="status-label"><span class="diamond" aria-hidden="true"></span>Done</span>
+          </div>
+          <div>
+            <h3><a href="/en/work/ministry-worklog-120-days/">Ministry of Education: 100-Day &amp; 120-Day Public Work Log</a></h3>
+            <p style="margin-top:6px;color:var(--ink-muted);">Published the 100-day progress presentation and a public ministry work log spreadsheet documenting policy, governance, and administrative actions.</p>
+            <a class="link-arrow" href="/en/work/ministry-worklog-120-days/" style="margin-top:6px;">
+              <span>Read</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+          </div>
+          <img class="record-thumb" src="/assets/images/20810304_report.webp" alt="" width="180" height="135" loading="lazy">
+        </article>
+        <article class="record-row">
+          <div>
+            <p class="news-meta">Feb 2023</p>
+            <span class="status-label"><span class="diamond" aria-hidden="true"></span>Initiated</span>
+          </div>
+          <div>
+            <h3><a href="/en/work/bill-hackathon-public-lawmaking/">Bill Hackathon: Public Participation in Lawmaking</a></h3>
+            <p style="margin-top:6px;color:var(--ink-muted);">Initiated a public consultation platform inviting citizens and domain stakeholders to review bills tabled in Parliament and contribute to legislative amendments.</p>
+            <a class="link-arrow" href="/en/work/bill-hackathon-public-lawmaking/" style="margin-top:6px;">
+              <span>Read</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+          </div>
+          <img class="record-thumb" src="/assets/images/hackathon.webp" alt="" width="180" height="135" loading="lazy">
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="home-section" aria-labelledby="vision-heading" style="padding-top:0;">
+      <div class="container wards-layout">
+        <div>
+          <h2 id="vision-heading">Vision for Kathmandu</h2>
+          <p style="margin-top:var(--space-3);font-size:var(--text-lead);">Our plan for Kathmandu is being prepared. Tell us what needs to change in your ward.</p>
+          <div class="ward-panel" data-ward-panel data-ward-base="/en/wards/" data-join-base="/en/get-involved/">
+            <div class="ward-panel-num" data-ward-panel-num>1</div>
+            <h3 data-ward-panel-title>Ward 1</h3>
+            <div style="display:flex;flex-wrap:wrap;gap:16px;margin-top:var(--space-4);">
+              <a class="btn-primary" data-ward-panel-form href="/en/get-involved/?ward=1#volunteer-form">Tell us about ward 1</a>
+              <a class="link-arrow" data-ward-panel-page href="/en/wards/ward-01/"><span>Ward page</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;align-items:center;margin-bottom:var(--space-4);">
+            <div class="ward-mode-toggle" role="group" aria-label="View mode">
+              <button class="ward-mode-btn" type="button" data-ward-view="index" aria-pressed="true">Index</button>
+              <button class="ward-mode-btn" type="button" data-ward-view="map" aria-pressed="false">Map</button>
+            </div>
+            <select class="field" style="min-height:48px;padding:8px 12px;" aria-label="Kathmandu Metropolitan City · 32 Wards — choose your ward" data-ward-select>
+              <option value="1">Ward 1</option><option value="2">Ward 2</option><option value="3">Ward 3</option><option value="4">Ward 4</option><option value="5">Ward 5</option><option value="6">Ward 6</option><option value="7">Ward 7</option><option value="8">Ward 8</option><option value="9">Ward 9</option><option value="10">Ward 10</option><option value="11">Ward 11</option><option value="12">Ward 12</option><option value="13">Ward 13</option><option value="14">Ward 14</option><option value="15">Ward 15</option><option value="16">Ward 16</option><option value="17">Ward 17</option><option value="18">Ward 18</option><option value="19">Ward 19</option><option value="20">Ward 20</option><option value="21">Ward 21</option><option value="22">Ward 22</option><option value="23">Ward 23</option><option value="24">Ward 24</option><option value="25">Ward 25</option><option value="26">Ward 26</option><option value="27">Ward 27</option><option value="28">Ward 28</option><option value="29">Ward 29</option><option value="30">Ward 30</option><option value="31">Ward 31</option><option value="32">Ward 32</option>
+            </select>
+          </div>
+
+          <div class="ward-tiles-grid" data-ward-index-view>
+            <button class="ward-tile" type="button" data-ward-tile="1" data-ward-slug="ward-01" aria-pressed="true">1</button><button class="ward-tile" type="button" data-ward-tile="2" data-ward-slug="ward-02" aria-pressed="false">2</button><button class="ward-tile" type="button" data-ward-tile="3" data-ward-slug="ward-03" aria-pressed="false">3</button><button class="ward-tile" type="button" data-ward-tile="4" data-ward-slug="ward-04" aria-pressed="false">4</button><button class="ward-tile" type="button" data-ward-tile="5" data-ward-slug="ward-05" aria-pressed="false">5</button><button class="ward-tile" type="button" data-ward-tile="6" data-ward-slug="ward-06" aria-pressed="false">6</button><button class="ward-tile" type="button" data-ward-tile="7" data-ward-slug="ward-07" aria-pressed="false">7</button><button class="ward-tile" type="button" data-ward-tile="8" data-ward-slug="ward-08" aria-pressed="false">8</button><button class="ward-tile" type="button" data-ward-tile="9" data-ward-slug="ward-09" aria-pressed="false">9</button><button class="ward-tile" type="button" data-ward-tile="10" data-ward-slug="ward-10" aria-pressed="false">10</button><button class="ward-tile" type="button" data-ward-tile="11" data-ward-slug="ward-11" aria-pressed="false">11</button><button class="ward-tile" type="button" data-ward-tile="12" data-ward-slug="ward-12" aria-pressed="false">12</button><button class="ward-tile" type="button" data-ward-tile="13" data-ward-slug="ward-13" aria-pressed="false">13</button><button class="ward-tile" type="button" data-ward-tile="14" data-ward-slug="ward-14" aria-pressed="false">14</button><button class="ward-tile" type="button" data-ward-tile="15" data-ward-slug="ward-15" aria-pressed="false">15</button><button class="ward-tile" type="button" data-ward-tile="16" data-ward-slug="ward-16" aria-pressed="false">16</button><button class="ward-tile" type="button" data-ward-tile="17" data-ward-slug="ward-17" aria-pressed="false">17</button><button class="ward-tile" type="button" data-ward-tile="18" data-ward-slug="ward-18" aria-pressed="false">18</button><button class="ward-tile" type="button" data-ward-tile="19" data-ward-slug="ward-19" aria-pressed="false">19</button><button class="ward-tile" type="button" data-ward-tile="20" data-ward-slug="ward-20" aria-pressed="false">20</button><button class="ward-tile" type="button" data-ward-tile="21" data-ward-slug="ward-21" aria-pressed="false">21</button><button class="ward-tile" type="button" data-ward-tile="22" data-ward-slug="ward-22" aria-pressed="false">22</button><button class="ward-tile" type="button" data-ward-tile="23" data-ward-slug="ward-23" aria-pressed="false">23</button><button class="ward-tile" type="button" data-ward-tile="24" data-ward-slug="ward-24" aria-pressed="false">24</button><button class="ward-tile" type="button" data-ward-tile="25" data-ward-slug="ward-25" aria-pressed="false">25</button><button class="ward-tile" type="button" data-ward-tile="26" data-ward-slug="ward-26" aria-pressed="false">26</button><button class="ward-tile" type="button" data-ward-tile="27" data-ward-slug="ward-27" aria-pressed="false">27</button><button class="ward-tile" type="button" data-ward-tile="28" data-ward-slug="ward-28" aria-pressed="false">28</button><button class="ward-tile" type="button" data-ward-tile="29" data-ward-slug="ward-29" aria-pressed="false">29</button><button class="ward-tile" type="button" data-ward-tile="30" data-ward-slug="ward-30" aria-pressed="false">30</button><button class="ward-tile" type="button" data-ward-tile="31" data-ward-slug="ward-31" aria-pressed="false">31</button><button class="ward-tile" type="button" data-ward-tile="32" data-ward-slug="ward-32" aria-pressed="false">32</button>
+          </div>
+
+          <div data-ward-map-view hidden>
+            <div class="map-stage" data-ward-map-container data-ward-base="/en/wards/">
+              <div class="map-tooltip" data-map-tooltip hidden></div>
+              <svg class="ward-svg" data-ward-svg viewBox="0 0 600 440" role="img" aria-label="Kathmandu Metropolitan City 32 wards"></svg>
+              <p style="font-size:0.75rem;color:var(--ink-muted);margin-top:8px;">© OpenStreetMap contributors</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="home-section" aria-labelledby="news-heading" style="padding-top:0;">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="news-heading">News &amp; Writing</h2>
+          <a class="link-arrow" href="/en/news/"><span>All news &amp; media</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
+        </div>
+        <div class="news-events-grid">
+          <div>
+            
+      <article style="padding-bottom:var(--space-6);border-bottom:1px solid var(--rule);">
+        <p class="news-meta">18 November 2026 · Announcement · Public statement </p>
+        <h3 style="font-size:var(--text-h2);margin-bottom:var(--space-3);"><a href="https://kathmandupost.com/national/2026/11/18/ex-minister-sumana-shrestha-announces-bid-for-kathmandu-mayor">Sumana Shrestha announces candidacy for Mayor of Kathmandu</a></h3>
+        <p style="color:var(--ink-muted);">In a public Facebook post, she stated that the knowledge, skills and experience gained through her life and work are now dedicated to Kathmandu&#39;s prosperity, good governance and transformation, declaring her candidacy for the coming local elections.</p>
+      </article>
+            
+      <article class="news-row">
+        <p class="news-meta">10 November 2026 · OnlineKhabar </p>
+        <h3><a href="https://www.onlinekhabar.com/2026/11/2055137/why-are-citizens-getting-lost-in-the-debate-about-changing-the-country">Why are citizens getting lost in the debate about changing the country?</a></h3>
+      </article>
+      <article class="news-row">
+        <p class="news-meta">8 August 2025 · Naya Patrika </p>
+        <h3><a href="https://www.nayapatrikadaily.com/news-details/174803/2025-08-08">Access to justice — backbone of democracy</a></h3>
+      </article>
+      <article class="news-row">
+        <p class="news-meta">17 December 2024 · Nepali Times </p>
+        <h3><a href="https://nepalitimes.com/opinion/why-nepal-is-stuck-4tn5fon0">Why Nepal is stuck</a></h3>
+      </article>
+          </div>
+          <aside class="info-card">
+            <div class="info-card-body">
+              <h3 style="margin-bottom:var(--space-3);">Events</h3>
+              <p style="color:var(--ink-muted);margin-bottom:var(--space-4);">No events announced yet. Follow our official channels for upcoming community conversations and ward visits.</p>
+              <ul style="display:flex;flex-wrap:wrap;gap:12px 20px;font-size:var(--text-meta);font-weight:700;">
+                <li><a href="https://www.facebook.com/sumanashresthasecretariat">Facebook ↗</a></li><li><a href="https://www.instagram.com/sumanashrestha_official/">Instagram ↗</a></li><li><a href="https://twitter.com/SumanaShrestha">X ↗</a></li><li><a href="https://www.youtube.com/@sumanashresthaofficial/">YouTube ↗</a></li><li><a href="https://www.tiktok.com/@sumanashresthaofficial">TikTok ↗</a></li><li><a href="https://sumanashrestha.substack.com/">Substack ↗</a></li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="band-ink home-section" aria-labelledby="join-heading">
+      <div class="container join-band-grid">
+        <div>
+          <h2 id="join-heading">Take part in Kathmandu&#39;s campaign</h2>
+          <p style="margin-top:var(--space-3);color:var(--cream);">Kathmandu changes when its residents take part. Give some time, share a skill, or tell us about a problem in your ward.</p>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;">
+          <select aria-label="Kathmandu Metropolitan City · 32 Wards — choose your ward" data-join-ward-select style="min-height:52px;padding:0 16px;background:var(--card);color:var(--ink);border:1px solid var(--cream);border-radius:2px;">
+            <option value="1">Ward 1</option><option value="2">Ward 2</option><option value="3">Ward 3</option><option value="4">Ward 4</option><option value="5">Ward 5</option><option value="6">Ward 6</option><option value="7">Ward 7</option><option value="8">Ward 8</option><option value="9">Ward 9</option><option value="10">Ward 10</option><option value="11">Ward 11</option><option value="12">Ward 12</option><option value="13">Ward 13</option><option value="14">Ward 14</option><option value="15">Ward 15</option><option value="16">Ward 16</option><option value="17">Ward 17</option><option value="18">Ward 18</option><option value="19">Ward 19</option><option value="20">Ward 20</option><option value="21">Ward 21</option><option value="22">Ward 22</option><option value="23">Ward 23</option><option value="24">Ward 24</option><option value="25">Ward 25</option><option value="26">Ward 26</option><option value="27">Ward 27</option><option value="28">Ward 28</option><option value="29">Ward 29</option><option value="30">Ward 30</option><option value="31">Ward 31</option><option value="32">Ward 32</option>
+          </select>
+          <a class="btn-accent" data-join-ward-cta data-base="/en/get-involved/" href="/en/get-involved/?ward=1#volunteer-form">Get Involved</a>
+        </div>
+      </div>
+    </section>
+  
+  </main>
+
+  <div class="mobile-bottom-bar" data-mobile-bottom-bar >
+    <button class="mobile-menu-btn" type="button" data-menu-open aria-expanded="false" aria-controls="mobile-menu">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+        <line x1="3" y1="6" x2="21" y2="6"></line>
+        <line x1="3" y1="12" x2="21" y2="12"></line>
+        <line x1="3" y1="18" x2="21" y2="18"></line>
+      </svg>
+      <span>Menu</span>
+    </button>
+    <a class="btn-accent" href="/en/get-involved/">Get Involved</a>
+  </div>
+
+  <div class="mobile-menu-sheet" id="mobile-menu" data-mobile-drawer role="dialog" aria-modal="true" aria-label="Mobile navigation" hidden>
+    <div class="mobile-menu-top">
+      <a href="/en/">
+        <img src="/assets/brand/logo/horizontal-dark.webp" alt="Sumana Shrestha" width="160" height="62" style="height:38px;width:auto;">
+      </a>
+      <button class="mobile-close-btn" type="button" data-menu-close aria-label="Close navigation menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
           <line x1="5" y1="5" x2="19" y2="19"></line>
           <line x1="19" y1="5" x2="5" y2="19"></line>
         </svg>
@@ -69,289 +287,50 @@
     </div>
     <nav aria-label="Mobile primary navigation">
       <ul class="mobile-nav-list">
-        <li><a class="mobile-nav-link" href="/en/about/">About</a></li><li><a class="mobile-nav-link" href="/en/vision/">Vision</a></li><li><a class="mobile-nav-link" href="/en/work/">Her Work</a></li><li><a class="mobile-nav-link" href="/en/news/">News &amp; Media</a></li><li><a class="mobile-nav-link" href="/en/events/">Events</a></li><li><a class="mobile-nav-link" href="/en/contact/">Contact</a></li>
+        <li><a class="mobile-nav-link" style="transition-delay:0ms" href="/en/about/"><span>About</span></a></li><li><a class="mobile-nav-link" style="transition-delay:40ms" href="/en/vision/"><span>Vision</span></a></li><li><a class="mobile-nav-link" style="transition-delay:80ms" href="/en/work/"><span>Her Work</span></a></li><li><a class="mobile-nav-link" style="transition-delay:120ms" href="/en/news/"><span>News &amp; Media</span></a></li><li><a class="mobile-nav-link" style="transition-delay:160ms" href="/en/events/"><span>Events</span></a></li><li><a class="mobile-nav-link" style="transition-delay:200ms" href="/en/get-involved/"><span>Get Involved</span></a></li><li><a class="mobile-nav-link" style="transition-delay:240ms" href="/en/contact/"><span>Contact</span></a></li>
       </ul>
     </nav>
-    <div class="mobile-drawer-footer">
-      <a class="btn btn-primary" href="/en/get-involved/">Get Involved <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
-      <a class="lang-switch" href="/" hreflang="ne">नेपालीमा हेर्नुहोस्</a>
+    <div class="mobile-menu-footer">
+      <a class="lang-switch" style="color:var(--cream);border-color:var(--rule-dark);" data-lang-switch href="/" hreflang="ne">नेपालीमा हेर्नुहोस्</a>
+      <div style="display:flex;gap:12px;font-size:0.875rem;">
+        <a href="https://www.facebook.com/sumanashresthasecretariat">Facebook</a><a href="https://www.instagram.com/sumanashrestha_official/">Instagram</a><a href="https://twitter.com/SumanaShrestha">X</a><a href="https://www.youtube.com/@sumanashresthaofficial/">YouTube</a>
+      </div>
     </div>
   </div>
 
-  <main id="main">
-    
-    <section class="hero motif-lattice" aria-labelledby="hero-heading">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <p class="hero-role">Candidate for Mayor, Kathmandu Metropolitan City</p>
-          <h1 class="hero-title" id="hero-heading">Prosperity, <em>good governance</em> and transformation for Kathmandu</h1>
-          <p class="hero-intro">Former Minister of Education, Science and Technology, management consultant, entrepreneur and civic organiser, now running to lead Kathmandu.</p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="/en/vision/">Explore the Vision <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
-            <a class="btn btn-secondary" href="/en/work/">Explore Her Work</a>
-          </div>
-        </div>
-        <div class="hero-media">
-          <div class="hero-portrait-frame">
-            <img
-              src="/assets/images/hero-portrait-600.webp"
-              srcset="/assets/images/hero-portrait-300.webp 300w, /assets/images/hero-portrait-600.webp 395w"
-              sizes="(max-width: 767px) 92vw, 395px"
-              width="395"
-              height="600"
-              alt="Sumana Shrestha standing in front of Singha Durbar in Kathmandu"
-              decoding="async"
-              fetchpriority="high"
-            >
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <div class="marquee-band" aria-hidden="true">
-      <div class="marquee-track">
-        <span class="marquee-item"><span class="marquee-dot" aria-hidden="true"></span><span>Don&#39;t accept &quot;that&#39;s just how it is&quot;. Start a conversation toward a solution.</span></span><span class="marquee-item"><span class="marquee-dot" aria-hidden="true"></span><span>Try, learn, try again until something works.</span></span><span class="marquee-item"><span class="marquee-dot" aria-hidden="true"></span><span>Everyone should be able to dream of a good life in Nepal.</span></span><span class="marquee-item"><span class="marquee-dot" aria-hidden="true"></span><span>Build systems that sustain themselves.</span></span><span class="marquee-item"><span class="marquee-dot" aria-hidden="true"></span><span>Don&#39;t accept &quot;that&#39;s just how it is&quot;. Start a conversation toward a solution.</span></span><span class="marquee-item"><span class="marquee-dot" aria-hidden="true"></span><span>Try, learn, try again until something works.</span></span><span class="marquee-item"><span class="marquee-dot" aria-hidden="true"></span><span>Everyone should be able to dream of a good life in Nepal.</span></span><span class="marquee-item"><span class="marquee-dot" aria-hidden="true"></span><span>Build systems that sustain themselves.</span></span>
-      </div>
-    </div>
-
-    <section class="band band-tinted" aria-labelledby="story-heading">
-      <div class="container story-grid">
-        <div class="story-photo reveal">
-          <img
-            src="/assets/images/story-ministry-640.webp"
-            srcset="/assets/images/story-ministry-360.webp 360w, /assets/images/story-ministry-640.webp 640w"
-            sizes="(max-width: 767px) 92vw, 480px"
-            width="640"
-            height="640"
-            alt="Sumana Shrestha working at her desk during her tenure as Education Minister"
-            loading="lazy"
-            decoding="async"
-          >
-        </div>
-        <div class="story-body reveal">
-          <div class="section-kicker">
-            <span class="section-numeral" aria-hidden="true">01</span>
-            <h2 id="story-heading">Who she is</h2>
-          </div>
-          <p>Sumana Shrestha trained as a management consultant, is an entrepreneur by interest and became an activist out of necessity. She worked in finance and consulting abroad, returned to Nepal in 2015, and stayed to work on earthquake relief. She went on to organise civic campaigns including Kasthamandap and Rani Pokhari conservation, served in the second Federal Parliament and led the education ministry.</p>
-          
-          <a class="btn btn-secondary story-cta" href="/en/about/">Read her full story <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
-        </div>
-      </div>
-    </section>
-
-    <section class="band band-dark" aria-labelledby="metrics-heading">
+  <div class="site-footer-wrap">
+    <div class="woven-strip" aria-hidden="true"></div>
+    <footer class="site-footer band-ink">
       <div class="container">
-        <div class="section-header">
+        <div class="footer-grid">
           <div>
-            <div class="section-kicker">
-              <span class="section-numeral" aria-hidden="true">02</span>
-              <h2 id="metrics-heading">Key Figures (Editable Space)</h2>
-            </div>
-            <p class="section-lead">Reserved space for campaign-verified figures — no unverified statistics are invented.</p>
+            <a href="/en/">
+              <img class="footer-lockup" src="/assets/brand/logo/horizontal-dark.webp" alt="Sumana Shrestha" width="200" height="77">
+            </a>
+            <p class="footer-tagline">Independent Candidate • Kathmandu Metropolitan City Mayor</p>
+            <p class="footer-hashtag">#Sumana4KTM</p>
+            
           </div>
-        </div>
-        <div class="metrics-grid">
-          <div class="metric-card reveal">
-            <div class="metric-value">TO BE FILLED</div>
-            <div class="metric-label">Ward Conversations</div>
-            <div class="metric-note">Editable metric slot</div>
-          </div>
-          <div class="metric-card reveal">
-            <div class="metric-value">TO BE FILLED</div>
-            <div class="metric-label">Resident Submissions</div>
-            <div class="metric-note">Editable metric slot</div>
-          </div>
-          <div class="metric-card reveal">
-            <div class="metric-value">TO BE FILLED</div>
-            <div class="metric-label">Ward Volunteers</div>
-            <div class="metric-note">Editable metric slot</div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="band" aria-labelledby="work-heading">
-      <div class="container">
-        <div class="section-header">
           <div>
-            <div class="section-kicker">
-              <span class="section-numeral" aria-hidden="true">03</span>
-              <h2 id="work-heading">Her Public Record</h2>
-            </div>
-            <p class="section-lead">Documented work across civic campaigns, Federal Parliament, and the Education Ministry — parliamentary proposals are labelled separately from city pledges.</p>
+            <h2 class="footer-heading">Pages</h2>
+            <ul class="footer-links">
+              <li><a href="/en/about/">About</a></li><li><a href="/en/vision/">Vision</a></li><li><a href="/en/work/">Her Work</a></li><li><a href="/en/news/">News &amp; Media</a></li><li><a href="/en/events/">Events</a></li><li><a href="/en/get-involved/">Get Involved</a></li><li><a href="/en/contact/">Contact</a></li><li><a href="/en/privacy/">Privacy Policy (draft)</a></li>
+            </ul>
           </div>
-          <a class="more-link" href="/en/work/">View all work <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
-        </div>
-        <div class="record-cards">
-          
-        <article class="record-card reveal">
-          <div class="record-meta">
-            <span class="tag tag-category">Civic</span>
-            <span class="tag tag-status-initiated">Initiated</span>
-            
-          </div>
-          <h3><a href="/en/work/kasthamandap-ranipokhari-heritage/">Kasthamandap Reconstruction &amp; Save Rani Pokhari</a></h3>
-          <p>Chaired office management for Kasthamandap Reconstruction and served on the Save Rani Pokhari management sub-committee, helping mobilise Kathmandu residents to protect historic civic heritage.</p>
-          <div class="record-card-footer">
-            <span>2015–2018</span>
-            <a href="https://sumanashrestha.com.np/en/about/expertise/">Source ↗</a>
-          </div>
-        </article>
-        <article class="record-card reveal">
-          <div class="record-meta">
-            <span class="tag tag-category">Ministry</span>
-            <span class="tag tag-status-done">Done</span>
-            
-          </div>
-          <h3><a href="/en/work/ministry-worklog-120-days/">Ministry of Education: 100-Day &amp; 120-Day Public Work Log</a></h3>
-          <p>Published the 100-day progress presentation and a public 120-day work log spreadsheet documenting 110 policy, governance, and administrative actions across higher education, schools, and technical skills.</p>
-          <div class="record-card-footer">
-            <span>Mar–Jul 2024</span>
-            <a href="https://docs.google.com/spreadsheets/d/1DX-mLa9rHDZ1ulXhifxWelHl83zAzMJKQFbP_iguFCY/edit?usp=sharing">Source ↗</a>
-          </div>
-        </article>
-        <article class="record-card reveal">
-          <div class="record-meta">
-            <span class="tag tag-category">Initiatives</span>
-            <span class="tag tag-status-initiated">Initiated</span>
-            
-          </div>
-          <h3><a href="/en/work/bill-hackathon-public-lawmaking/">Bill Hackathon: Public Participation in Lawmaking</a></h3>
-          <p>Initiated a public consultation platform inviting citizens and domain stakeholders to review bills tabled in Parliament and contribute to legislative amendments.</p>
-          <div class="record-card-footer">
-            <span>Feb 2023</span>
-            <a href="https://sumanashrestha.com.np/en/initiatives/2023-02/bill-hackathon/">Source ↗</a>
-          </div>
-        </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="band band-skylight" aria-labelledby="vision-heading">
-      <div class="container map-section-grid">
-        <div class="reveal">
-          <div class="section-kicker">
-            <span class="section-numeral" aria-hidden="true">04</span>
-            <h2 id="vision-heading">Vision for Kathmandu</h2>
-          </div>
-          <p class="section-lead">Our plan for Kathmandu is being prepared. Tell us what needs to change in your ward.</p>
-          <p style="margin-top: 1rem;">Select a ward from 1 to 32 to share a local issue or priority.</p>
-          <div class="map-controls" style="margin-top: 1.5rem;">
-            <label class="sr-only" for="ward-jump-select">Kathmandu Metropolitan City · 32 Wards — choose your ward</label>
-            <select class="map-select" id="ward-jump-select" data-ward-select data-ward-base="/en/wards/">
-              <option value="">Jump to a ward (1–32)...</option>
-              <option value="ward-01">Ward 1</option><option value="ward-02">Ward 2</option><option value="ward-03">Ward 3</option><option value="ward-04">Ward 4</option><option value="ward-05">Ward 5</option><option value="ward-06">Ward 6</option><option value="ward-07">Ward 7</option><option value="ward-08">Ward 8</option><option value="ward-09">Ward 9</option><option value="ward-10">Ward 10</option><option value="ward-11">Ward 11</option><option value="ward-12">Ward 12</option><option value="ward-13">Ward 13</option><option value="ward-14">Ward 14</option><option value="ward-15">Ward 15</option><option value="ward-16">Ward 16</option><option value="ward-17">Ward 17</option><option value="ward-18">Ward 18</option><option value="ward-19">Ward 19</option><option value="ward-20">Ward 20</option><option value="ward-21">Ward 21</option><option value="ward-22">Ward 22</option><option value="ward-23">Ward 23</option><option value="ward-24">Ward 24</option><option value="ward-25">Ward 25</option><option value="ward-26">Ward 26</option><option value="ward-27">Ward 27</option><option value="ward-28">Ward 28</option><option value="ward-29">Ward 29</option><option value="ward-30">Ward 30</option><option value="ward-31">Ward 31</option><option value="ward-32">Ward 32</option>
-            </select>
-            <a class="btn btn-dark" href="/en/get-involved/#volunteer-form">Share your ward priority <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
-          </div>
-          <div class="ward-fallback-list" aria-label="Ward directory">
-            <a class="ward-chip" href="/en/wards/ward-01/" aria-label="Ward 1">01</a><a class="ward-chip" href="/en/wards/ward-02/" aria-label="Ward 2">02</a><a class="ward-chip" href="/en/wards/ward-03/" aria-label="Ward 3">03</a><a class="ward-chip" href="/en/wards/ward-04/" aria-label="Ward 4">04</a><a class="ward-chip" href="/en/wards/ward-05/" aria-label="Ward 5">05</a><a class="ward-chip" href="/en/wards/ward-06/" aria-label="Ward 6">06</a><a class="ward-chip" href="/en/wards/ward-07/" aria-label="Ward 7">07</a><a class="ward-chip" href="/en/wards/ward-08/" aria-label="Ward 8">08</a><a class="ward-chip" href="/en/wards/ward-09/" aria-label="Ward 9">09</a><a class="ward-chip" href="/en/wards/ward-10/" aria-label="Ward 10">10</a><a class="ward-chip" href="/en/wards/ward-11/" aria-label="Ward 11">11</a><a class="ward-chip" href="/en/wards/ward-12/" aria-label="Ward 12">12</a><a class="ward-chip" href="/en/wards/ward-13/" aria-label="Ward 13">13</a><a class="ward-chip" href="/en/wards/ward-14/" aria-label="Ward 14">14</a><a class="ward-chip" href="/en/wards/ward-15/" aria-label="Ward 15">15</a><a class="ward-chip" href="/en/wards/ward-16/" aria-label="Ward 16">16</a><a class="ward-chip" href="/en/wards/ward-17/" aria-label="Ward 17">17</a><a class="ward-chip" href="/en/wards/ward-18/" aria-label="Ward 18">18</a><a class="ward-chip" href="/en/wards/ward-19/" aria-label="Ward 19">19</a><a class="ward-chip" href="/en/wards/ward-20/" aria-label="Ward 20">20</a><a class="ward-chip" href="/en/wards/ward-21/" aria-label="Ward 21">21</a><a class="ward-chip" href="/en/wards/ward-22/" aria-label="Ward 22">22</a><a class="ward-chip" href="/en/wards/ward-23/" aria-label="Ward 23">23</a><a class="ward-chip" href="/en/wards/ward-24/" aria-label="Ward 24">24</a><a class="ward-chip" href="/en/wards/ward-25/" aria-label="Ward 25">25</a><a class="ward-chip" href="/en/wards/ward-26/" aria-label="Ward 26">26</a><a class="ward-chip" href="/en/wards/ward-27/" aria-label="Ward 27">27</a><a class="ward-chip" href="/en/wards/ward-28/" aria-label="Ward 28">28</a><a class="ward-chip" href="/en/wards/ward-29/" aria-label="Ward 29">29</a><a class="ward-chip" href="/en/wards/ward-30/" aria-label="Ward 30">30</a><a class="ward-chip" href="/en/wards/ward-31/" aria-label="Ward 31">31</a><a class="ward-chip" href="/en/wards/ward-32/" aria-label="Ward 32">32</a>
-          </div>
-        </div>
-
-        <div class="map-stage reveal" data-ward-map-container data-ward-base="/en/wards/">
-          <div class="map-toolbar">
-            <button class="map-tool-btn" type="button" data-map-zoom="in" aria-label="Zoom in">+</button>
-            <button class="map-tool-btn" type="button" data-map-zoom="out" aria-label="Zoom out">−</button>
-            <button class="map-tool-btn" type="button" data-map-zoom="reset" aria-label="Reset map">↺</button>
-          </div>
-          <div class="map-tooltip" data-map-tooltip hidden></div>
-          <svg class="ward-svg" data-ward-svg viewBox="0 0 600 440" role="img" aria-label="Interactive map of Kathmandu Metropolitan City 32 wards"></svg>
-        </div>
-      </div>
-    </section>
-
-    <section class="band" aria-labelledby="news-heading">
-      <div class="container">
-        <div class="section-header">
-          <div class="section-kicker">
-            <span class="section-numeral" aria-hidden="true">05</span>
-            <h2 id="news-heading">News &amp; Writing</h2>
-          </div>
-          <a class="more-link" href="/en/news/">All news &amp; media <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
-        </div>
-        <div class="news-events-grid">
           <div>
-            
-      <article class="news-lead reveal">
-        <p class="news-meta">18 November 2026 · Announcement · Public statement </p>
-        <h3><a href="https://kathmandupost.com/national/2026/11/18/ex-minister-sumana-shrestha-announces-bid-for-kathmandu-mayor">Sumana Shrestha announces candidacy for Mayor of Kathmandu</a></h3>
-        <p>In a public Facebook post, she stated that the knowledge, skills and experience gained through her life and work are now dedicated to Kathmandu&#39;s prosperity, good governance and transformation, declaring her candidacy for the coming local elections.</p>
-        <a class="more-link" href="https://kathmandupost.com/national/2026/11/18/ex-minister-sumana-shrestha-announces-bid-for-kathmandu-mayor">Read source ↗</a>
-      </article>
-            
-      <article class="news-row reveal">
-        <p class="news-meta">10 November 2026 · OnlineKhabar </p>
-        <h3><a href="https://www.onlinekhabar.com/2026/11/2055137/why-are-citizens-getting-lost-in-the-debate-about-changing-the-country">Why are citizens getting lost in the debate about changing the country?</a></h3>
-      </article>
-      <article class="news-row reveal">
-        <p class="news-meta">8 August 2025 · Naya Patrika </p>
-        <h3><a href="https://www.nayapatrikadaily.com/news-details/174803/2025-08-08">Access to justice — backbone of democracy</a></h3>
-      </article>
-      <article class="news-row reveal">
-        <p class="news-meta">17 December 2024 · Nepali Times </p>
-        <h3><a href="https://nepalitimes.com/opinion/why-nepal-is-stuck-4tn5fon0">Why Nepal is stuck</a></h3>
-      </article>
+            <h2 class="footer-heading">Connect</h2>
+            <ul class="footer-links">
+              <li><a href="https://www.facebook.com/sumanashresthasecretariat">Facebook ↗</a></li><li><a href="https://www.instagram.com/sumanashrestha_official/">Instagram ↗</a></li><li><a href="https://twitter.com/SumanaShrestha">X ↗</a></li><li><a href="https://www.youtube.com/@sumanashresthaofficial/">YouTube ↗</a></li><li><a href="https://www.tiktok.com/@sumanashresthaofficial">TikTok ↗</a></li><li><a href="https://sumanashrestha.substack.com/">Substack ↗</a></li>
+            </ul>
           </div>
-          
-        <aside class="events-box reveal" aria-labelledby="events-heading">
-          <h2 id="events-heading">Events</h2>
-          <p class="events-empty">No events announced yet. Follow our official channels for upcoming community conversations and ward visits.</p>
-          <ul class="social-link-list">
-            <li><a href="https://www.facebook.com/sumanashresthasecretariat">Facebook</a></li><li><a href="https://www.instagram.com/sumanashrestha_official/">Instagram</a></li><li><a href="https://twitter.com/SumanaShrestha">X</a></li><li><a href="https://www.youtube.com/@sumanashresthaofficial/">YouTube</a></li><li><a href="https://www.tiktok.com/@sumanashresthaofficial">TikTok</a></li><li><a href="https://sumanashrestha.substack.com/">Substack</a></li>
-          </ul>
-        </aside>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2026</span>
+          <a href="/en/privacy/">Privacy Policy (draft)</a>
         </div>
       </div>
-    </section>
-
-    <section class="band band-cornhusk" aria-labelledby="join-heading">
-      <div class="container join-flex reveal">
-        <div>
-          <h2 id="join-heading">Take part in Kathmandu&#39;s campaign</h2>
-          <p>Kathmandu changes when its residents take part. Give some time, share a skill, or tell us about a problem in your ward.</p>
-        </div>
-        <a class="btn btn-primary" href="/en/get-involved/">Get Involved <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
-      </div>
-    </section>
-  
-  </main>
-
-  <button class="back-to-top" type="button" data-back-to-top aria-label="Back to top">
-    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-      <line x1="12" y1="19" x2="12" y2="5"></line>
-      <polyline points="5 12 12 5 19 12"></polyline>
-    </svg>
-  </button>
-
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
-        <div>
-          <p><strong>Sumana Shrestha</strong></p>
-          <p class="footer-note">Sumana Shrestha, candidate for Mayor of Kathmandu Metropolitan City.</p>
-          <p class="footer-note">Campaign office address, phone and official email will be added once confirmed.</p>
-        </div>
-        <div>
-          <h2 class="footer-heading">Pages</h2>
-          <ul class="footer-links">
-            <li><a href="/en/about/">About</a></li><li><a href="/en/vision/">Vision</a></li><li><a href="/en/work/">Her Work</a></li><li><a href="/en/news/">News &amp; Media</a></li><li><a href="/en/events/">Events</a></li><li><a href="/en/get-involved/">Get Involved</a></li><li><a href="/en/contact/">Contact</a></li><li><a href="/en/privacy/">Privacy Policy (draft)</a></li>
-          </ul>
-        </div>
-        <div>
-          <h2 class="footer-heading">Connect</h2>
-          <ul class="footer-links">
-            <li><a href="https://www.facebook.com/sumanashresthasecretariat">Facebook</a></li><li><a href="https://www.instagram.com/sumanashrestha_official/">Instagram</a></li><li><a href="https://twitter.com/SumanaShrestha">X</a></li><li><a href="https://www.youtube.com/@sumanashresthaofficial/">YouTube</a></li><li><a href="https://www.tiktok.com/@sumanashresthaofficial">TikTok</a></li><li><a href="https://sumanashrestha.substack.com/">Substack</a></li>
-          </ul>
-        </div>
-      </div>
-      <div class="footer-bottom">
-        <span>© 2026 [Campaign legal name pending]</span>
-        <a href="/en/privacy/">Privacy Policy (draft)</a>
-      </div>
-    </div>
-  </footer>
+    </footer>
+  </div>
 
   <script src="/assets/js/main.js" defer></script>
   <script src="/assets/js/forms.js" defer></script>

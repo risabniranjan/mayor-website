@@ -1,0 +1,521 @@
+/* ==========================================================================
+   STAGE 3 HOME PAGE — Editorial Hero, Story Sequence, Record List, Ward Index/Map
+   ========================================================================== */
+
+/* Home Hero */
+.home-hero {
+  padding-block: var(--space-8) var(--space-12);
+}
+
+.home-hero-grid {
+  display: grid;
+  gap: var(--space-8);
+  align-items: center;
+}
+
+.home-hero-media {
+  order: -1;
+  width: 80vw;
+  max-width: 360px;
+  margin-inline: auto;
+}
+
+@media (min-width: 768px) {
+  .home-hero-grid {
+    grid-template-columns: 7fr 5fr;
+    gap: var(--space-12);
+  }
+  .home-hero-media {
+    order: 0;
+    width: 100%;
+    max-width: 440px;
+    max-height: 78vh;
+  }
+}
+
+.home-hero-role {
+  font-size: var(--text-meta);
+  font-weight: 700;
+  color: var(--ink-muted);
+  margin-bottom: var(--space-3);
+}
+
+.home-hero-title {
+  font-size: var(--text-display);
+  font-weight: 800;
+  line-height: 1.05;
+  margin-bottom: var(--space-4);
+}
+
+html[lang="ne"] .home-hero-title {
+  line-height: 1.25;
+}
+
+.home-hero-intro {
+  font-size: var(--text-lead);
+  color: var(--ink-muted);
+  margin-bottom: var(--space-6);
+}
+
+.home-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+  align-items: center;
+}
+
+/* Missing photo placeholder (preview only) */
+.photo-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-3);
+  padding: var(--space-6);
+  background-color: var(--ink);
+  color: var(--cream);
+  border: 2px dashed var(--orange);
+  text-align: center;
+  font-size: var(--text-meta);
+  font-weight: 700;
+}
+
+/* Consistent section spacing across all pages */
+.home-section,
+.band,
+.page-hero {
+  padding-block: var(--section-pad);
+}
+
+.page-hero {
+  border-bottom: 1px solid var(--rule);
+}
+
+/* Enhanced Filter Bar on Her Work */
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: var(--space-8);
+}
+
+.filter-btn {
+  min-height: 48px;
+  padding: 0 var(--space-4);
+  font-family: var(--font-body);
+  font-size: 0.9375rem;
+  font-weight: 700;
+  background-color: var(--card);
+  color: var(--ink);
+  border: 1px solid var(--ink);
+  border-radius: 2px;
+  cursor: pointer;
+  transition: background-color 160ms var(--ease-out), color 160ms var(--ease-out);
+}
+
+.filter-btn:hover {
+  background-color: var(--ink);
+  color: #FFFFFF;
+}
+
+.filter-btn[aria-pressed="true"] {
+  background-color: var(--orange);
+  border-color: var(--orange);
+  color: #FFFFFF;
+}
+
+.section-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-4);
+  margin-bottom: var(--space-8);
+}
+
+/* Who She Is — Sticky photo left, 4 chapters right */
+.story-layout {
+  display: grid;
+  gap: var(--space-8);
+}
+
+@media (min-width: 1080px) {
+  .story-layout {
+    grid-template-columns: 5fr 6fr;
+    gap: var(--space-12);
+    align-items: start;
+  }
+  .story-sticky {
+    position: sticky;
+    top: calc(var(--header-h) + 24px);
+  }
+}
+
+.story-chapter {
+  padding-block: var(--space-6);
+  border-top: 1px solid var(--rule);
+}
+
+.story-chapter-date {
+  font-size: var(--text-meta);
+  font-weight: 700;
+  color: var(--ink-muted);
+  margin-bottom: var(--space-2);
+}
+
+.story-chapter h3 {
+  margin-bottom: var(--space-3);
+}
+
+/* Record — Editorial list with hover/focus photo reveal */
+.record-list {
+  border-top: 1px solid var(--rule);
+}
+
+.record-row {
+  position: relative;
+  display: grid;
+  grid-template-columns: 96px 1fr;
+  gap: var(--space-4);
+  padding-block: var(--space-6);
+  border-bottom: 1px solid var(--rule);
+  align-items: start;
+  transition: transform 200ms var(--ease-out);
+}
+
+.record-thumb {
+  width: 96px;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 2px;
+  background-color: var(--card);
+}
+
+@media (min-width: 1080px) {
+  .record-row {
+    grid-template-columns: 160px 1fr auto;
+    gap: var(--space-6);
+  }
+  .record-row:hover {
+    transform: translateX(8px);
+  }
+  .record-thumb {
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 180px;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 200ms var(--ease-out);
+  }
+  .record-row:hover .record-thumb,
+  .record-row:focus-within .record-thumb {
+    opacity: 1;
+  }
+}
+
+/* Vision & 32-Ward Index / Map with in-place Ward Panel */
+.wards-layout {
+  display: grid;
+  gap: var(--space-8);
+  align-items: start;
+}
+
+@media (min-width: 1080px) {
+  .wards-layout {
+    grid-template-columns: 6fr 6fr;
+    gap: var(--space-12);
+  }
+}
+
+.ward-mode-toggle {
+  display: inline-flex;
+  border: 1px solid var(--ink);
+  border-radius: 2px;
+  margin-bottom: var(--space-4);
+}
+
+.ward-mode-btn {
+  min-height: 48px;
+  padding: 0 var(--space-4);
+  background: transparent;
+  color: var(--ink);
+  border: 0;
+  font-family: var(--font-body);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.ward-mode-btn[aria-pressed="true"] {
+  background: var(--ink);
+  color: var(--cream);
+}
+
+.ward-tiles-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--space-2);
+}
+
+@media (min-width: 768px) {
+  .ward-tiles-grid {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1080px) {
+  .ward-tiles-grid {
+    grid-template-columns: repeat(8, minmax(0, 1fr));
+  }
+}
+
+.ward-tile {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  background-color: var(--card);
+  color: var(--ink);
+  border: 1px solid var(--rule);
+  border-radius: 2px;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: transform 160ms var(--ease-out), border-color 160ms ease;
+}
+
+.ward-tile:hover,
+.ward-tile:focus-visible {
+  transform: translateY(-4px);
+  border: 2px solid var(--ink);
+}
+
+.ward-tile[aria-pressed="true"] {
+  background-color: var(--orange);
+  border: 2px solid var(--ink);
+}
+
+.ward-panel {
+  margin-top: var(--space-6);
+  padding: var(--space-6);
+  background-color: var(--card);
+  border: 1px solid var(--ink);
+  border-radius: 2px;
+}
+
+.ward-panel-num {
+  font-family: var(--font-heading);
+  font-size: 3rem;
+  font-weight: 800;
+  line-height: 1;
+  color: var(--orange-text);
+  margin-bottom: var(--space-2);
+}
+
+/* News & Events */
+.news-events-grid {
+  display: grid;
+  gap: var(--space-8);
+}
+
+@media (min-width: 1080px) {
+  .news-events-grid {
+    grid-template-columns: 7fr 5fr;
+    gap: var(--space-12);
+  }
+}
+
+.news-row {
+  padding-block: var(--space-4);
+  border-bottom: 1px solid var(--rule);
+}
+
+.news-meta {
+  font-size: var(--text-meta);
+  color: var(--ink-muted);
+  margin-bottom: var(--space-1);
+}
+
+/* Get Involved Band */
+.join-band-grid {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  gap: var(--space-8);
+  align-items: center;
+}
+
+@media (min-width: 1080px) {
+  .join-band-grid {
+    grid-template-columns: 7fr 5fr;
+  }
+}
+
+/* Her Work — Arch-window (akhi jhyal) cards inspired by Brandon for Chicago */
+.work-arch-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-8);
+}
+
+@media (min-width: 768px) {
+  .work-arch-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1080px) {
+  .work-arch-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.work-arch-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.work-arch-media {
+  position: relative;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  border-radius: 999px 999px 0 0;
+  border: 2px solid var(--ink);
+  background-color: var(--ink);
+}
+
+.work-arch-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 350ms var(--ease-out);
+}
+
+.work-arch-card:hover .work-arch-media img {
+  transform: scale(1.04);
+}
+
+.work-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.work-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  border: 1px solid var(--ink);
+  border-radius: 2px;
+  background-color: var(--card);
+  color: var(--ink);
+}
+
+/* Values editorial grid on About page */
+.values-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-6);
+}
+
+@media (min-width: 768px) {
+  .values-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.value-item {
+  padding: var(--space-6);
+  background-color: var(--card);
+  border-left: 4px solid var(--orange);
+  border-top: 1px solid var(--rule);
+  border-right: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
+}
+
+/* SVG 32-Ward Map of Kathmandu (uses /assets/data/wards.geojson) */
+.map-stage {
+  position: relative;
+  background-color: var(--card);
+  border: 1px solid var(--ink);
+  border-radius: 4px;
+  padding: var(--space-4);
+  overflow: hidden;
+}
+
+.ward-svg {
+  width: 100%;
+  height: auto;
+  max-height: 440px;
+  display: block;
+}
+
+.ward-path {
+  fill: #DCEAE7;
+  stroke: var(--ink);
+  stroke-width: 1;
+  cursor: pointer;
+  transition: fill 150ms var(--ease-out);
+}
+
+.ward-path:nth-child(3n) { fill: #C8DED9; }
+.ward-path:nth-child(3n+1) { fill: #B4D2CC; }
+
+.ward-path:hover,
+.ward-path:focus-visible,
+.ward-path.is-active {
+  fill: var(--orange);
+  stroke-width: 1.8;
+}
+
+.ward-label {
+  font-family: var(--font-body);
+  font-size: 9px;
+  font-weight: 700;
+  fill: var(--ink);
+  pointer-events: none;
+  text-anchor: middle;
+  dominant-baseline: central;
+}
+
+.map-tooltip {
+  position: absolute;
+  pointer-events: none;
+  z-index: 20;
+  background-color: var(--ink);
+  color: #FFFFFF;
+  padding: 6px 10px;
+  border-radius: 2px;
+  font-size: var(--text-meta);
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.map-tooltip[hidden] {
+  display: none;
+}
+
+/* Leaflet map container */
+.leaflet-ward-map {
+  width: 100%;
+  height: 440px;
+  border: 1px solid var(--ink);
+  border-radius: 4px;
+  background-color: var(--card);
+  z-index: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .record-row,
+  .record-thumb,
+  .ward-tile {
+    transition: none;
+  }
+}
