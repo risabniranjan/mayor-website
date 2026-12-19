@@ -1,102 +1,77 @@
 /* ==========================================================================
-   DESIGN TOKENS — Sumana Shrestha for Mayor of Kathmandu
-   --------------------------------------------------------------------------
-   Palette source: Sumana Colour Pallette_RGB_Dec 2026.md (no new brand hues)
-   1. Latigo Bay  : RGB(55, 145, 144)  -> #379190 (Primary, 30%)
-   2. Skylight    : RGB(167, 219, 212) -> #A7DBD4 (Secondary)
-   3. Amber Glow  : RGB(220, 121, 62)  -> #DC793E (Accent, 10%)
-   4. Corn Husk   : RGB(243, 213, 173) -> #F3D5AD (Warm surface)
-   5. Black: Natural                   -> #141616 (Text & dark bands)
-
-   60 / 30 / 10 Allocation:
-   - 60% Neutrals & light surfaces (--bg, --surface, --surface-skylight, --surface-cornhusk)
-   - 30% Primary Latigo Bay & deep shades (--primary, --primary-dark, --primary-deep)
-   - 10% Accent Amber Glow (--accent, --accent-dark) for CTAs, active map wards, key numerals
+   STAGE 1 DESIGN TOKENS — Sumana Shrestha for Mayor of Kathmandu
+   Source: ROADMAP_v2.md Section 3 & Campaign Poster Palette
    ========================================================================== */
 
-:root {
-  /* Core Palette Tokens */
-  --primary: #379190;             /* Latigo Bay */
-  --primary-light: #5EA9A8;
-  --primary-tint: #E8F3F2;
-  --primary-dark: #256463;
-  --primary-deep: #173F3E;        /* Dark teal for dramatic bands & gradients */
-
-  --secondary: #A7DBD4;           /* Skylight */
-  --secondary-tint: #ECF7F5;
-  --secondary-dark: #74B9B0;
-
-  --accent: #DC793E;              /* Amber Glow */
-  --accent-tint: #FBF0E8;
-  --accent-dark: #B55C27;
-
-  --cornhusk: #F3D5AD;            /* Corn Husk */
-  --cornhusk-tint: #FDF6EC;
-  --cornhusk-dark: #D9B07B;
-
-  --bg: #FCFAF6;                  /* Warm Natural Paper (60%) */
-  --surface: #F4F1EA;             /* Soft Warm Surface */
-  --surface-elevated: #FFFFFF;
-  --text: #141616;                /* Black: Natural */
-  --muted: #4C5252;               /* Charcoal Muted (7.64:1 on --bg) */
-  --border: #D4D6D1;
-
-  /* Backward-compatible aliases */
-  --color-primary: var(--primary);
-  --color-secondary: var(--secondary);
-  --color-accent: var(--accent);
-  --color-surface-warm: var(--cornhusk);
-  --color-bg: var(--bg);
-  --color-surface: var(--surface);
-  --color-text: var(--text);
-  --color-muted: var(--muted);
-  --color-border: var(--border);
-
-  /* Tinted Shadows (primary-tinted, never flat gray) */
-  --shadow-sm: 0 2px 8px rgba(23, 63, 62, 0.06);
-  --shadow-md: 0 10px 28px rgba(23, 63, 62, 0.10), 0 2px 6px rgba(23, 63, 62, 0.05);
-  --shadow-lg: 0 20px 48px rgba(23, 63, 62, 0.16), 0 4px 12px rgba(23, 63, 62, 0.08);
-
-  /* Typography */
-  --font-display-en: 'Fraunces', 'Anek Devanagari', Georgia, serif;
-  --font-display-ne: 'Anek Devanagari', 'Mukta', system-ui, sans-serif;
-  --font-heading: var(--font-display-en);
-  --font-body: 'Mukta', system-ui, -apple-system, sans-serif;
-
-  /* Fluid Type Scale */
-  --text-display: clamp(2.35rem, 4.5vw, 3.85rem);
-  --text-h2: clamp(1.75rem, 3vw, 2.5rem);
-  --text-h3: clamp(1.25rem, 1.8vw, 1.55rem);
-  --text-lead: clamp(1.125rem, 1.35vw, 1.3125rem);
-  --text-body: clamp(1.0625rem, 1.05vw, 1.125rem);
-  --text-ui: 0.9375rem;
-  --text-meta: 0.875rem;
-
-  /* 8px Spacing Scale & Layout */
-  --space-1: 0.5rem;   /* 8px */
-  --space-2: 1rem;     /* 16px */
-  --space-3: 1.5rem;   /* 24px */
-  --space-4: 2rem;     /* 32px */
-  --space-5: 2.5rem;   /* 40px */
-  --space-6: 3rem;     /* 48px */
-  --space-8: 4rem;     /* 64px */
-  --space-10: 5rem;    /* 80px */
-  --space-section: clamp(3.5rem, 6.5vw, 5.5rem);
-
-  --container-max: 75rem;         /* 1200px */
-  --measure: 66ch;
-  --gutter: clamp(1rem, 4vw, 2.5rem);
-  --radius-sm: 6px;
-  --radius-md: 12px;
-  --radius-lg: 20px;
-  --radius-pill: 999px;
-
-  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
-  --dur-fast: 200ms;
-  --dur-mid: 380ms;
-  --dur-slow: 560ms;
+/* Self-hosted heading font: Anek Devanagari (variable TTF from brand folder) */
+@font-face {
+  font-family: 'Anek Devanagari';
+  src: url('/assets/fonts/AnekDevanagari.ttf') format('truetype');
+  font-weight: 400 800;
+  font-style: normal;
+  font-display: swap;
 }
 
+/* Self-hosted Latin display/tagline font: Anek Latin */
+@font-face {
+  font-family: 'Anek Latin';
+  src: url('/assets/fonts/AnekLatin.ttf') format('truetype');
+  font-weight: 400 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* Poster colour tokens (ROADMAP_v2.md §3.1) */
+  --cream: #FDF6E3;               /* Page background */
+  --card: #FFFBE8;                /* Info card, form surface */
+  --ink: #162F34;                 /* Text, dark bands, primary button */
+  --orange: #EB7B33;              /* Accent fills, key highlights */
+  --orange-text: #AD5B25;         /* Darker orange for text on cream (4.53:1 AA) */
+  --ink-muted: #3F5558;           /* Secondary text, captions (7.34:1 AAA) */
+  --teal-muted: #2B5D63;          /* Icons, pattern tint */
+  --rule: rgba(22, 47, 52, 0.18); /* 1px hairline rules */
+  --rule-dark: rgba(253, 246, 227, 0.22); /* Hairlines on ink bands */
+
+  /* Typography stacks */
+  --font-heading: 'Anek Devanagari', 'Anek Latin', 'Noto Sans Devanagari', system-ui, sans-serif;
+  --font-body: 'Mukta', 'Noto Sans Devanagari', system-ui, -apple-system, sans-serif;
+  --type-scale: 1;
+
+  /* Fluid type scale (ROADMAP_v2.md §3.2) */
+  --text-display: clamp(2.75rem, 7vw, 6rem);
+  --text-h1: clamp(2.25rem, 5vw, 4rem);
+  --text-h2: clamp(1.75rem, 3.2vw, 2.75rem);
+  --text-h3: 1.375rem;
+  --text-lead: clamp(1.125rem, 1.4vw, 1.375rem);
+  --text-body: 1.125rem;          /* 18px */
+  --text-meta: 0.875rem;          /* 14px */
+
+  /* 4px base spacing scale (ROADMAP_v2.md §3.3) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-24: 96px;
+  --space-36: 144px;
+  --section-pad: clamp(4rem, 9vw, 9rem);
+
+  /* Layout & Grid */
+  --container-max: 1280px;
+  --bleed-max: 1600px;
+  --page-margin: clamp(16px, 5vw, 64px);
+  --grid-gap: 24px;
+  --header-h: 72px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Balance Devanagari x-height on Nepali pages */
 html[lang="ne"] {
-  --font-heading: var(--font-display-ne);
+  --type-scale: 1.06;
 }

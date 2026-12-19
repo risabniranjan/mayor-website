@@ -3,6 +3,7 @@ const path = require("path");
 const { renderLayout } = require("./src/templates/layout");
 const { renderHome } = require("./src/templates/home");
 const { renderWard } = require("./src/templates/ward");
+const { renderStyleGuide } = require("./src/templates/style-guide");
 const pages = require("./src/templates/pages");
 
 const ROOT = __dirname;
@@ -95,17 +96,50 @@ function build({ preview = false } = {}) {
     emit("contact/", path.join("contact", "index.html"), "contact", `${ui.footer.contact_label} | ${ui.site_name}`, ui.description_home, pages.renderContact({ lang, ui, links: data.links }));
     emit("privacy/", path.join("privacy", "index.html"), "privacy", `${ui.footer.privacy_label} | ${ui.site_name}`, ui.description_home, pages.renderPrivacy({ lang }));
 
+    if (preview) {
+      emit("style-guide/", path.join("style-guide", "index.html"), "style-guide", `Style Guide | ${ui.site_name}`, ui.description_home, renderStyleGuide({ lang }));
+    }
+
     const workRecords = preview ? data.work.records : data.work.records.filter((r) => r.verified === true);
     for (const item of workRecords) {
       emit(`work/${item.slug}/`, path.join("work", item.slug, "index.html"), "work", `${item.title[lang]} | ${ui.site_name}`, item.summary[lang], pages.renderWorkDetail({ lang, ui, item }));
     }
 
     for (const ward of data.wards.wards) {
-      emit(`wards/${ward.slug}/`, path.join("wards", ward.slug, "index.html"), "vision", `${ward.name[lang]} | ${ui.site_name}`, ward.area_note[lang], renderWard({ lang, ui, ward }));
+      const wardDesc = lang === "ne" ? `काठमाडौं महानगरपालिका ${ward.name[lang]}` : `Kathmandu Metropolitan City ${ward.name[lang]}`;
+      emit(`wards/${ward.slug}/`, path.join("wards", ward.slug, "index.html"), "vision", `${ward.name[lang]} | ${ui.site_name}`, wardDesc, renderWard({ lang, ui, ward }));
     }
   }
 
-  const baseUrl = "https://sumanashrestha.com.np";
+  const baseUrl = process.env.SITE_URL || "https://sumanashrestha.com.np";
+  // Emit 404.html with door mark, plain sentence, and links to Home & Get Involved
+  const html404 = renderLayout({
+    lang: "en",
+    ui: data.uiEn,
+    links: data.links,
+    pageTitle: `Page not found | ${data.uiEn.site_name}`,
+    pageDescription: data.uiEn.description_home,
+    canonicalPath: "/404.html",
+    altNePath: "/",
+    altEnPath: "/en/",
+    activeNavKey: "404",
+    preview,
+    bodyHtml: `
+      <section style="padding-block: var(--space-16);">
+        <div class="container">
+          <img src="/assets/brand/logo/mark-light.webp" alt="" width="64" height="74" style="margin-bottom: var(--space-6);">
+          <h1>Page not found</h1>
+          <p style="margin-top: var(--space-4); color: var(--ink-muted);">The page you requested could not be found.</p>
+          <div style="display:flex;flex-wrap:wrap;gap:16px;margin-top:var(--space-6);">
+            <a class="btn-primary" href="/en/">Home</a>
+            <a class="btn-accent" href="/en/get-involved/">Get Involved</a>
+          </div>
+        </div>
+      </section>
+    `
+  });
+  writePage(outDir, "404.html", html404);
+
   const sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls
     .map((u) => `  <url><loc>${baseUrl}${u}</loc></url>`)
     .join("\n")}\n</urlset>\n`;

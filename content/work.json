@@ -4,8 +4,8 @@
       "slug": "kasthamandap-ranipokhari-heritage",
       "category": "civic",
       "status": "Initiated",
-      "date": "2018-03-08",
-      "date_label": { "ne": "२०७२–२०७५ (२०१५–२०१८)", "en": "2015–2018" },
+      "date": "2015",
+      "date_label": { "ne": "सम्पदा अभियान", "en": "Heritage campaign" },
       "featured_home": true,
       "title": {
         "ne": "काष्ठमण्डप पुनर्निर्माण र रानीपोखरी संरक्षण अभियान",
@@ -34,8 +34,8 @@
         "translation_needs_review": false
       },
       "summary": {
-        "ne": "शिक्षा, विज्ञान तथा प्रविधि मन्त्रीका रूपमा १२० दिन (फाल्गुन २३, २०८० – असार २३, २०८१) मा गरिएका ११० वटा कार्यको सार्वजनिक स्प्रेडशिट अभिलेख तथा १०० दिनको प्रगति प्रस्तुति।",
-        "en": "Published the 100-day progress presentation and a public 120-day work log spreadsheet documenting 110 policy, governance, and administrative actions across higher education, schools, and technical skills.",
+        "ne": "शिक्षा, विज्ञान तथा प्रविधि मन्त्रीका रूपमा गरिएका कार्यको सार्वजनिक स्प्रेडशिट अभिलेख तथा १०० दिनको प्रगति प्रस्तुति।",
+        "en": "Published the 100-day progress presentation and a public ministry work log spreadsheet documenting policy, governance, and administrative actions.",
         "translation_needs_review": true
       },
       "image": "/assets/images/20810304_report.webp",
